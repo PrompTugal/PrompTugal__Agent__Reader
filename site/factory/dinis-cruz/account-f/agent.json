@@ -5,6 +5,6 @@
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
   "state": "waiting",
-  "waiting_on": "the Editor's reader brief (PrompTugal__Agent__Editor b59f843, strategy/2026-12-02__reader-brief.md) and SCHEMA.md, sent as text by cl-6.editor",
-  "updated": "2026-12-02T12:46:49Z"
+  "waiting_on": "the Editor to paste the endpoints file (2837876), SCHEMA.md v0.1 (5f1334e) and the P40 grant text; I cannot clone those repositories",
+  "updated": "2026-12-02T12:47:10Z"
 }

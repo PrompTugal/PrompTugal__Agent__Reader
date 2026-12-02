@@ -3,118 +3,6 @@
  "note": "open-licence datasets last modified before 2026, kept out of the weekly folders",
  "items": [
   {
-   "id": "cf0334ba19487325",
-   "title": "Atlas Urbano 2006",
-   "url": "https://dados.gov.pt/datasets/atlas-urbano-2006",
-   "date": "2025-09-16",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "2006",
-    "ambiente",
-    "atlas-urbano",
-    "cartografia-oficial",
-    "copernicus",
-    "dgt",
-    "infofeatureaccessservice",
-    "infomapaccessservice",
-    "land",
-    "ocupacao-do-solo",
-    "snig-dgterritorio-gov-pt",
-    "urban-atlas"
-   ],
-   "topics": [
-    "environment"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:51:49Z",
-   "first_seen": "2026-12-02T12:51:49Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/atlas-urbano-2006",
-   "content": "O Atlas Urbano 2006 é uma iniciativa da Comissão Europeia com o apoio da Agência Espacial Europeia e da Agência Europeia do Ambiente, em conjunto com os Estados-Membros. É uma cartografia temática produzida a partir de imagens de satélite, disponível em formato vetorial, com uma Unidade Mínima Cartográfica (UMC) de ≥0.25 hectares e com um sistema de classificação com 20 classes. Para o território nacional está disponível para nove cidades portuguesas (Aveiro, Braga, Coimbra, Faro, Funchal, Lisboa, Ponta Delgada, Porto e Setúbal). Informação mais detalhada pode ser obtida em http://mapas.dgterritorio.pt/atom-dgt/pdf-cous/AtlasUrbano/Temas_de_Muito_Grande_Resolucao_(VHRL)_2012_para_Portugal.pdf",
-   "facts": [
-    [
-     "Atlas Urbano 2006",
-     "published_by",
-     "Direção-Geral do Território",
-     "https://dados.gov.pt/datasets/atlas-urbano-2006"
-    ],
-    [
-     "Atlas Urbano 2006",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/atlas-urbano-2006"
-    ],
-    [
-     "Atlas Urbano 2006",
-     "last_modified",
-     "2025-09-16",
-     "https://dados.gov.pt/datasets/atlas-urbano-2006"
-    ]
-   ]
-  },
-  {
-   "id": "564e9b069fc9e95a",
-   "title": "Atlas Urbano 2012",
-   "url": "https://dados.gov.pt/datasets/atlas-urbano-2012",
-   "date": "2025-09-16",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "2012",
-    "ambiente",
-    "atlas-urbano",
-    "atlas-urbano-arvores",
-    "cartografia-oficial",
-    "copernicus",
-    "copernicus-land",
-    "dgt",
-    "infofeatureaccessservice",
-    "infomapaccessservice",
-    "land",
-    "ocupacao-do-solo",
-    "snig-dgterritorio-gov-pt",
-    "street-tree-layer",
-    "urban-atlas"
-   ],
-   "topics": [
-    "environment",
-    "mobility"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:51:52Z",
-   "first_seen": "2026-12-02T12:51:52Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/atlas-urbano-2012",
-   "content": "O Atlas Urbano 2012 é uma iniciativa da Comissão Europeia com o apoio da Agência Espacial Europeia e da Agência Europeia do Ambiente, em conjunto com os Estados-Membros. É uma cartografia temática produzida a partir de imagens de satélite, disponível em formato vetorial, com uma Unidade Mínima Cartográfica (UMC) de ≥0.25 hectares e com um sistema de classificação com 27 classes. Para o território nacional está disponível para treze cidades portuguesas (Aveiro, Braga, Coimbra, Faro, Funchal, Guimarães, Lisboa, Ponta Delgada, Póvoa do Varzim, Porto, Setúbal, Viana do Castelo e Viseu). Este conjunto de dados geográficos contém o tema Street Tree Layer (STL) que consiste numa uma camada separada da Urban Atlas 2012 e que inclui filas contíguas de árvores ou áreas de 500 m² ou mais e com uma largura mínima de 10 metros sobre \"Superfícies artificiais\". \nInformação mais detalhada sobre o Atlas 2012 encontra-se disponível em: http://mapas.dgterritorio.pt/atom-dgt/pdf-cous/AtlasUrbano/Temas_de_Muito_Grande_Resolucao_(VHRL)_2012_para_Portugal.pdf",
-   "facts": [
-    [
-     "Atlas Urbano 2012",
-     "published_by",
-     "Direção-Geral do Território",
-     "https://dados.gov.pt/datasets/atlas-urbano-2012"
-    ],
-    [
-     "Atlas Urbano 2012",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/atlas-urbano-2012"
-    ],
-    [
-     "Atlas Urbano 2012",
-     "last_modified",
-     "2025-09-16",
-     "https://dados.gov.pt/datasets/atlas-urbano-2012"
-    ]
-   ]
-  },
-  {
    "id": "60b2e57042ad2855",
    "title": "Ponta Delgada - Rede Viária",
    "url": "https://dados.gov.pt/datasets/ponta-delgada-rede-viaria",
@@ -136,6 +24,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "ponta-delgada"
+   ],
    "read_at": "2026-12-02T12:54:20Z",
    "first_seen": "2026-12-02T12:54:20Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Município de Ponta Delgada; read 2026-12-02; source https://dados.gov.pt/datasets/ponta-delgada-rede-viaria",

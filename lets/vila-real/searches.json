@@ -19,7 +19,7 @@
    "curl_error": null,
    "bytes": 218890,
    "sha256": "6bff2a6e555e54fb17ce3a93fcefb6f85cadcbb498276ba9551139569b3bdafe",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 0"
   },
   {
    "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ503856%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",

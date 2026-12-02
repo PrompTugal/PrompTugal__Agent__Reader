@@ -27,6 +27,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:59Z",
    "first_seen": "2026-12-02T12:53:59Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/estacionamento-aml",
@@ -76,6 +80,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:13Z",
    "first_seen": "2026-12-02T12:54:13Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/rede-ciclavel-2",
@@ -125,6 +133,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:11Z",
    "first_seen": "2026-12-02T12:54:11Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/paragens-carris-metropolitana",

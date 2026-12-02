@@ -25,6 +25,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:26Z",
    "first_seen": "2026-12-02T12:53:26Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Metropolitano de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa",

@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 191584,
    "sha256": "e867d7880ca0d486cecd18db19d2e6cb2edea64debef5ea42ad5bb25e59ba54a",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 1 (Boletim anual SIT Flexi - CIM RC (Cantanhede/Coimbra))"
   },
   {
    "url": "https://dados.gov.pt/api/1/datasets/6a67a6c3a00932f3ebe9e263/",

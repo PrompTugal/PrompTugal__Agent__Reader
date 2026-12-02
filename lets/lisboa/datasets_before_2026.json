@@ -3,141 +3,6 @@
  "note": "open-licence datasets last modified before 2026, kept out of the weekly folders",
  "items": [
   {
-   "id": "d6696003b20f784e",
-   "title": "Agregados Económico Financeiros",
-   "url": "https://dados.gov.pt/datasets/agregados-economico-financeiros",
-   "date": "2023-06-28",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "custos",
-    "eficiencia",
-    "gestao-financeira",
-    "proveitos",
-    "resultados",
-    "transparencia-sns-gov-pt"
-   ],
-   "topics": [
-    "health",
-    "economy"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:51:47Z",
-   "first_seen": "2026-12-02T12:51:47Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Administração Central do Sistema de Saúde (ACSS), I.P; read 2026-12-02; source https://dados.gov.pt/datasets/agregados-economico-financeiros",
-   "content": "Evolução mensal de valores para agregados económico financeiros.\n\n  \n\n\n **Observações:**\n\n **  \n**\n\n **Dados relativos a dezembro de 2018 para as seguintes instituições foram obtidos através do Relatório de Contas:**\n\n  \n\n\n  * Hospital Distrital S.Maria Maior, EPE - Barcelos\n  * Hospital Garcia de Orta, EPE - Almada\n  * Centro Hospitalar de Lisboa - Zona Ocidental, EPE\n  * Centro Hospitalar de Setúbal, EPE\n  * Centro Hospitalar Vila Nova Gaia/Espinho, EPE\n  * Centro Hospitalar Universitário Lisboa Norte, EPE\n  * Centro Hospitalar de Entre o Douro e Vouga, EPE\n  * Hospital Fernando da Fonseca, EPE\n  * Centro Hospitalar do Barreiro - Montijo, EPE\n\n\n\n  \n\n\nNão se dispondo na presente data de informação relativa ao Instituto de Oftalmologia Dr. Gama Pinto.\n\n **  \n**\n\n **Dados relativos a 2019 estão incompletos, encontrando-se em falta os balancetes da seguinte entidade:**\n\n  \n\n\n  * Para todos os meses: Hospital Fernando da Fonseca, EPE.\n\n\n\n  \n\n\n **O Hospital de Braga, EPE** constitui-se como Entidade Pública Empresarial (EPE) a partir de 1 de setembro de 2019.\n\n **  \n**\n\n **Dados relativos a 2020 estão incompletos, encontrando-se em falta os balancetes da seguinte entidade:**\n\n  \n\n\n  * Para outubro a novembro: Hospital de Braga, EPE.\n\n\n\n  \n\n\n **O** **Hospital de Vila Franca de Xira, EPE** constitui-se como Entidade Pública Empresarial (EPE) a partir de 1 de junho de 2021.\n\n  \n\n\n **O**  Hospital de Loures, EPE constitui-se como Entidade Pública Empresarial (EPE) a partir de 19 de janeiro de 2022.\n\n  \n\n\nAtualização 2023:\n\n  * O Centro Hospitalar Universitário de Santo António, EPE constitui-se como Entidade Pública Empresarial (EPE) a partir de 1 de fevereiro de 2023 por fusão do Centro Hospitalar Universitário do Porto, EPE e do Hospital de Magalhães Lemos, EPE.",
-   "facts": [
-    [
-     "Agregados Económico Financeiros",
-     "published_by",
-     "Administração Central do Sistema de Saúde (ACSS), I.P",
-     "https://dados.gov.pt/datasets/agregados-economico-financeiros"
-    ],
-    [
-     "Agregados Económico Financeiros",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/agregados-economico-financeiros"
-    ],
-    [
-     "Agregados Económico Financeiros",
-     "last_modified",
-     "2023-06-28",
-     "https://dados.gov.pt/datasets/agregados-economico-financeiros"
-    ]
-   ]
-  },
-  {
-   "id": "89943f9dc33b9392",
-   "title": "Carta Geológica da Área Metropolitana de Lisboa à escala 1:100 000",
-   "url": "https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000",
-   "date": "2025-06-02",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "alcochete",
-    "almada",
-    "amadora",
-    "aml",
-    "arruda-dos-vinhos",
-    "azambuja",
-    "barreiro",
-    "cartografia-geologica",
-    "cartografia-oficial",
-    "cascais",
-    "complexo-vulcanico-de-lisboa",
-    "cretacico",
-    "devonico",
-    "falhas",
-    "filoes-e-massas",
-    "geologia",
-    "granito-de-sintra",
-    "informacao-geocientifica",
-    "jurassico",
-    "lgm",
-    "lisboa",
-    "lneg",
-    "local",
-    "loures",
-    "mafra",
-    "moita",
-    "montijo",
-    "neogenico",
-    "odivelas",
-    "oeiras",
-    "paleogenico",
-    "palmela",
-    "quaternario",
-    "rochas-plutonicas",
-    "seixal",
-    "sesimbra",
-    "setubal",
-    "sintra",
-    "snig",
-    "snig-dgterritorio-gov-pt",
-    "sobral-de-monte-agraco",
-    "vila-franca-de-xira"
-   ],
-   "topics": [
-    "tech",
-    "innovation",
-    "mobility"
-   ],
-   "tech": true,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:53:13Z",
-   "first_seen": "2026-12-02T12:53:13Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Laboratório Nacional de Energia e Geologia - LNEG; read 2026-12-02; source https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000",
-   "content": "A Carta Geológica da Área Metropolitana de Lisboa (AML), à escala 1:100 000, foi produzida pelo Instituto Geológico e Mineiro (IGM)/Instituto Nacional de Engenharia, Tecnologia e Inovação (INETI), em 2005, no âmbito do projeto de \"Revisão e Atualização da Cartografia Geológica da Área Metropolitana de Lisboa\".",
-   "facts": [
-    [
-     "Carta Geológica da Área Metropolitana de Lisboa à escala 1:100 000",
-     "published_by",
-     "Laboratório Nacional de Energia e Geologia - LNEG",
-     "https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000"
-    ],
-    [
-     "Carta Geológica da Área Metropolitana de Lisboa à escala 1:100 000",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000"
-    ],
-    [
-     "Carta Geológica da Área Metropolitana de Lisboa à escala 1:100 000",
-     "last_modified",
-     "2025-06-02",
-     "https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000"
-    ]
-   ]
-  },
-  {
    "id": "996dcf8f721532fa",
    "title": "Previsão do estado tempo para 5 dias para Lisboa",
    "url": "https://dados.gov.pt/datasets/previsao-estado-tempo-para-5-dias-para-lisboa",
@@ -163,6 +28,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "spatial",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:31Z",
    "first_seen": "2026-12-02T12:53:31Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: IPMA - Instituto Português do Mar e da Atmosfera; read 2026-12-02; source https://dados.gov.pt/datasets/previsao-estado-tempo-para-5-dias-para-lisboa",
@@ -212,15 +81,19 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:56Z",
    "first_seen": "2026-12-02T12:53:56Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Área Metropolitana de Lisboa ; read 2026-12-02; source https://dados.gov.pt/datasets/atlas-digital",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Área Metropolitana de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/atlas-digital",
    "content": "O Atlas Digital da Área Metropolitana de Lisboa é um projeto desenvolvido em colaboração com o Instituto de Geografia e Ordenamento do Território da Universidade de Lisboa, coordenado pelo Professor Jorge Rocha.\n\nEste projeto foi financiado ao abrigo do contrato celebrado entre Área Metropolitana de Lisboa, a Direção-Geral das Autarquias Locais e a Comissão de Coordenação e Desenvolvimento Regional de Lisboa e Vale do Tejo, no âmbito da integração e partilha de serviços ou competências municipais.\n\nA consulta está disponível em dois blocos de informação. Num primeiro bloco disponibilizam-se os mapas interativos e, num segundo bloco, os textos de enquadramento analítico.\nA Cobertura temporal dos dados é de 2011 a 2016.",
    "facts": [
     [
      "Atlas Digital",
      "published_by",
-     "Área Metropolitana de Lisboa ",
+     "Área Metropolitana de Lisboa",
      "https://dados.gov.pt/datasets/atlas-digital"
     ],
     [
@@ -261,6 +134,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:04Z",
    "first_seen": "2026-12-02T12:54:04Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Associação de Turismo de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/despesa-media-de-turistas-na-cidade",
@@ -338,15 +215,19 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:16Z",
    "first_seen": "2026-12-02T12:54:16Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Área Metropolitana de Lisboa ; read 2026-12-02; source https://dados.gov.pt/datasets/rede-de-monitorizacao-e-de-alerta-meteorologico-metropolitano",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Área Metropolitana de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/rede-de-monitorizacao-e-de-alerta-meteorologico-metropolitano",
    "content": "O projeto CLIMA.AML tem como objetivo a criação de uma solução integrada para a monitorização meteorológica em contexto urbano. Foi concretizado através da implementação de uma rede de 18 estações meteorológicas, localizadas em cada um dos municípios da área metropolitana de Lisboa e uma plataforma online que analisa todos os dados e informações essenciais de suporte à monitorização e avaliação dos dados meteorológicos. A implementação deste projeto faz parte do objetivo estratégico para promover o planeamento, a monitorização e a sensibilização na componente de adaptação às cheias e inundações preconizada no [Plano Metropolitano de Adaptação às Alterações Climáticas da Área Metropolitana de Lisboa - PMAAC](https://www.aml.pt/iniciativas/plano-adaptacao-alteracoes-climaticas/).\n\nEncontram-se disponíveis os seguintes dados: Data, Data/Hora da Leitura, Temperatura (Cº), Temperatura Exterior em Cº, Intensidade de precipitação, Quantidade de chuva, Barómetro (Mb), Pressão atmosférica em Mb, Radiação Solar (watts/m2), Radiação Solar Watts/m2, Humidade Exterior (%), Humidade Exterior %, Velocidade Vento Média (km/h), Media da velocidade do Vento Km/h, Velocidade Máxima Vento (km/h), Velocidade Máxima do Vento Km/h, Direção Vento, Direção do vento º, UV, Index de UV, Radiação Solar (watts/m2), Radiação solar máxima, Máxima UV\n\nOs dados podem ser acedidos através do site do projeto em [https://clima.aml.pt/page/publico](https://clima.aml.pt/page/publico) sendo possível exportar para os formatos txt ou xls, mas também podem ser acedidos através de API, através de credenciação previamente autorizada.\n\nA frequência de atualização real é de 30 minutos.",
    "facts": [
     [
      "Rede de monitorização e de alerta meteorológico metropolitano",
      "published_by",
-     "Área Metropolitana de Lisboa ",
+     "Área Metropolitana de Lisboa",
      "https://dados.gov.pt/datasets/rede-de-monitorizacao-e-de-alerta-meteorologico-metropolitano"
     ],
     [

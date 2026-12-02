@@ -23,6 +23,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "evora"
+   ],
    "read_at": "2026-12-02T12:53:09Z",
    "first_seen": "2026-12-02T12:53:09Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos",
@@ -67,6 +71,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "evora"
+   ],
    "read_at": "2026-12-02T12:53:05Z",
    "first_seen": "2026-12-02T12:53:05Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
@@ -112,6 +120,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "evora"
+   ],
    "read_at": "2026-12-02T12:53:07Z",
    "first_seen": "2026-12-02T12:53:07Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",

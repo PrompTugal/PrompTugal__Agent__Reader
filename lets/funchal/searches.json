@@ -39,7 +39,7 @@
    "curl_error": null,
    "bytes": 19487,
    "sha256": "feeae1ac5817d8627b4de2240bb231ba224a515ce2bab189b9c4498b6dbb40a9",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 0"
   },
   {
    "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Funchal&format=json&formatversion=2",

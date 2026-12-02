@@ -1,0 +1,67 @@
+{
+ "town": "national",
+ "week": "2026-W49",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "c796f3c03866c0a8",
+   "title": "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+   "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "date": "2026-11-30",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arrendamento",
+    "concelhos",
+    "dados-municipais",
+    "habitacao",
+    "habitacao-acessivel",
+    "municipios",
+    "necessidade-de-habitacao",
+    "precos-da-habitacao",
+    "rendas"
+   ],
+   "topics": [
+    "education",
+    "culture",
+    "mobility",
+    "economy",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:52:41Z",
+   "first_seen": "2026-12-02T12:52:41Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Âncora; read 2026-12-02; source https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "content": "O Sonar Âncora é a plataforma de dados da Âncora sobre habitação em Portugal. Este conjunto de dados reúne os indicadores de habitação e o modelo Necessidade para 341 locais: os 308 municípios, as 26 regiões NUTS III, as regiões NUTS I e II, a área metropolitana e Portugal, identificados na coluna «nivel». São 108 colunas, descritas uma a uma no dicionário de dados (definição, unidade, fonte, código do INE, ano de referência e nota).\n\nOs indicadores cobrem população, parque habitacional e condições de alojamento, rendas de novos contratos, preços da habitação, rendimento e esforço de acesso à habitação, emprego e movimentos pendulares, alojamento local e 1.º Direito (com dados do IHRU). A fonte principal é o INE, incluindo os Censos 2021; outras colunas vêm do DataH, do Turismo de Portugal (RNAL), da DGT (CAOP2025), do GEP do MTSSS e do GOVCOPP da Universidade de Aveiro, e as do modelo são cálculos da Âncora. A fonte de cada coluna está no dicionário de dados.\n\nInclui o modelo Necessidade, que estima as casas em falta em cada um dos 308 municípios até 2035 e as reparte entre carenciados e classe média. É uma estimativa de um modelo da Âncora sobre dados do INE, não estatística oficial.\n\nRecursos: Indicadores e modelo por local; Dicionário de dados; Visão 2045 por local; Terminologia. Cada retrato local tem também o seu próprio CSV, acessível a partir de https://sonar.ancora.pt/local/.\n\nPágina de dados: https://sonar.ancora.pt/dados/. Metodologia dos indicadores: https://sonar.ancora.pt/metodologia/. Metodologia do modelo: https://sonar.ancora.pt/necessidade/metodologia/.",
+   "facts": [
+    [
+     "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+     "published_by",
+     "Âncora",
+     "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
+    ],
+    [
+     "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
+    ],
+    [
+     "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+     "last_modified",
+     "2026-11-30",
+     "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho"
+    ]
+   ]
+  }
+ ]
+}

@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 57576,
    "sha256": "2d00e2a4b31b7e0d2d5d3cddb5d9e623703f03fbe69aae201decdfcbb8cad59d",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 0"
   },
   {
    "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ117676%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",

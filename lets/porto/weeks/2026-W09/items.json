@@ -26,6 +26,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "porto"
+   ],
    "read_at": "2026-12-02T12:52:13Z",
    "first_seen": "2026-12-02T12:52:13Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Porto Digital; read 2026-12-02; source https://dados.gov.pt/datasets/urban-platform-weather-observed",

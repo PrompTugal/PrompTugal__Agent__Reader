@@ -55,6 +55,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "ponta-delgada"
+   ],
    "read_at": "2026-12-02T12:54:24Z",
    "first_seen": "2026-12-02T12:54:24Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional da Agricultura e Alimentação / Governo dos Açores; read 2026-12-02; source https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",

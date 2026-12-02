@@ -23,6 +23,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "covilha"
+   ],
    "read_at": "2026-12-02T12:54:19Z",
    "first_seen": "2026-12-02T12:54:19Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Município da Covilhã; read 2026-12-02; source https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",

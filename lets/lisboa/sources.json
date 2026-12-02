@@ -30,7 +30,7 @@
    "home": "https://dados.gov.pt/",
    "host": "dados.gov.pt",
    "status": "usable_feed",
-   "reason": "37 open-licence datasets modified in 2026 matching the town name; 6 older",
+   "reason": "32 datasets modified in 2026 and 4 older assigned by publisher or spatial coverage; text-only and national matches go to lets/national/; 1 matched by name, other place, dropped",
    "method": "api",
    "feeds": [],
    "sitemaps": [],
@@ -41,7 +41,7 @@
     "note": "robots.txt not requested (not in grant)"
    },
    "terms": "rights class A, register 686a463 (CC0, CC BY, OGL, ODbL, CC BY-SA kept)",
-   "items_2026": 37,
+   "items_2026": 32,
    "probed_at": "2026-12-02T12:56:55Z",
    "counted_as": "used"
   },

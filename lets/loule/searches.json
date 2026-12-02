@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 94,
    "sha256": "67adbe2b222394454f221f33f9e9abbcd1be171b86f6ba6ab0b615fc750c9dad",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 0"
   },
   {
    "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Loul%C3%A9&format=json&formatversion=2",

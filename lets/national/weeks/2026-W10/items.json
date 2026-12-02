@@ -1,0 +1,679 @@
+{
+ "town": "national",
+ "week": "2026-W10",
+ "count": 11,
+ "tech": 0,
+ "items": [
+  {
+   "id": "37d8ad0d298ec6c7",
+   "title": "Carta do Regime de Uso do Solo - Aveiro",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "aveiro",
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:52:37Z",
+   "first_seen": "2026-12-02T12:52:37Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro",
+   "content": "Carta do Regime de Uso do Solo - Aveiro. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015 de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Aveiro",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Aveiro",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Aveiro",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro"
+    ]
+   ]
+  },
+  {
+   "id": "5b52d143800e8b5e",
+   "title": "Carta do Regime de Uso do Solo - Porto de Mós",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "porto-de-mos",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:52:11Z",
+   "first_seen": "2026-12-02T12:52:11Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos",
+   "content": "Carta do Regime de Uso do Solo - Porto de Mós. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Porto de Mós",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Porto de Mós",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Porto de Mós",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos"
+    ]
+   ]
+  },
+  {
+   "id": "6107adb52c3bbc72",
+   "title": "Carta do Regime de Uso do Solo - Covilhã",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "covilha",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "covilha"
+   ],
+   "read_at": "2026-12-02T12:54:17Z",
+   "first_seen": "2026-12-02T12:54:17Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha",
+   "content": "Carta do Regime de Uso do Solo - Covilhã. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo adaptada ao Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Covilhã",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Covilhã",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Covilhã",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha"
+    ]
+   ]
+  },
+  {
+   "id": "6536e14713a9ea6d",
+   "title": "Carta do Regime de Uso do Solo - Vila Real",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "norte",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo",
+    "vila-real"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "vila-real"
+   ],
+   "read_at": "2026-12-02T12:54:38Z",
+   "first_seen": "2026-12-02T12:54:38Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real",
+   "content": "Carta do Regime de Uso do Solo - Vila Real. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo adaptada ao Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Vila Real",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Vila Real",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Vila Real",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real"
+    ]
+   ]
+  },
+  {
+   "id": "671f15d802a65b89",
+   "title": "Carta do Regime de Uso do Solo - Coimbra",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "coimbra",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:52:45Z",
+   "first_seen": "2026-12-02T12:52:45Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra",
+   "content": "Carta do Regime de Uso do Solo - Coimbra. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Coimbra",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Coimbra",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Coimbra",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra"
+    ]
+   ]
+  },
+  {
+   "id": "85dc84e6d68929ce",
+   "title": "Carta do Regime de Uso do Solo - Évora",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "alentejo",
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "evora",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "evora"
+   ],
+   "read_at": "2026-12-02T12:53:04Z",
+   "first_seen": "2026-12-02T12:53:04Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora",
+   "content": "Carta do Regime de Uso do Solo - Évora. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Évora",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Évora",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Évora",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora"
+    ]
+   ]
+  },
+  {
+   "id": "ac85ba1431333750",
+   "title": "Carta do Regime de Uso do Solo - Lisboa",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "lisboa",
+    "lisboa-e-vale-do-tejo",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:53:44Z",
+   "first_seen": "2026-12-02T12:53:44Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa",
+   "content": "Carta do Regime de Uso do Solo - Lisboa. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Lisboa",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Lisboa",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "af55f8ef98327c22",
+   "title": "Carta do Regime de Uso do Solo - Faro",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "algarve",
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "faro",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "faro"
+   ],
+   "read_at": "2026-12-02T12:53:10Z",
+   "first_seen": "2026-12-02T12:53:10Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro",
+   "content": "Carta do Regime de Uso do Solo - Faro. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015 de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ]
+   ]
+  },
+  {
+   "id": "c75795926670fd1c",
+   "title": "Carta do Regime de Uso do Solo - Porto",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "norte",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "porto",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:52:10Z",
+   "first_seen": "2026-12-02T12:52:10Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto",
+   "content": "Carta do Regime de Uso do Solo - Porto. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015 de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Porto",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Porto",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Porto",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto"
+    ]
+   ]
+  },
+  {
+   "id": "ea2754533f1b1060",
+   "title": "Carta do Regime de Uso do Solo - Leiria",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "leiria",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "leiria"
+   ],
+   "read_at": "2026-12-02T12:54:35Z",
+   "first_seen": "2026-12-02T12:54:35Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria",
+   "content": "Carta do Regime de Uso do Solo - Leiria. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ]
+   ]
+  },
+  {
+   "id": "eaa1aa4142f4196e",
+   "title": "Carta do Regime de Uso do Solo - Viseu",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo",
+    "viseu"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "viseu"
+   ],
+   "read_at": "2026-12-02T12:54:31Z",
+   "first_seen": "2026-12-02T12:54:31Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu",
+   "content": "Carta do Regime de Uso do Solo - Viseu. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ]
+   ]
+  }
+ ]
+}

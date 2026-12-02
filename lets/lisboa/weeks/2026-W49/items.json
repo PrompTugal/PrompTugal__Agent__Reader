@@ -23,6 +23,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:58Z",
    "first_seen": "2026-12-02T12:53:58Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/dashboard-challenge-resultados",

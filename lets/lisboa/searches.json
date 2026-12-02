@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 404095,
    "sha256": "ccedf8a59fc8014c2af231c1b8c2667bade599def8e7573485ed8fe54b4abdd8",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 1 (PMAACO: Estudo Técnico - Análise Científica: Tomo 1)"
   },
   {
    "url": "https://dados.gov.pt/api/1/datasets/5ae9c692c8d8c9146a44cc66/",

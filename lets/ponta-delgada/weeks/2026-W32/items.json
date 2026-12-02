@@ -32,15 +32,19 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "ponta-delgada"
+   ],
    "read_at": "2026-12-02T12:54:27Z",
    "first_seen": "2026-12-02T12:54:27Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ; read 2026-12-02; source https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores; read 2026-12-02; source https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
    "content": "Cobertura aérea LiDAR da ilha de São Miguel foi executada com densidade media 15 pt/m2. Esta cobertura aérea LiDAR foi realizada com o sistema LiDAR Riegl VQ780II (sn H2225032) aerotransportado juntamente com a câmara digital métrica de grande formato UltraCam Eagle M1 (UC-E-1-30813473-f80), sendo composta por 140 fiadas, foi executada nos meses entre maio e outubro de 2024. Esta informação encontra-se no Sistema de Referência PTRA08-UTM/ITRF93, fuso 26 (Grupo Central) (EPSG:5015), e a referência vertical é o Datum Altimétrico Ponta Delgada (EPSG:6187) (Grupo Central do Arquipélago dos Açores). Modelo do Geoide: GeoidAz2014.",
    "facts": [
     [
      "Cobertura Aérea LiDAR da ilha de São Miguel com 15pt/m2 - Região Autónoma dos Açores (RAA)",
      "published_by",
-     "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ",
+     "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
      "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa"
     ],
     [

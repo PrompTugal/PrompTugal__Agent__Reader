@@ -27,15 +27,19 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:51Z",
    "first_seen": "2026-12-02T12:53:51Z",
-   "licence": "ODbL (Open Database Licence); publisher: Área Metropolitana de Lisboa ; read 2026-12-02; source https://dados.gov.pt/datasets/plano-de-acao-regional-para-os-territorios-inteligentes-da-area-metropolitana-de-lisboa",
+   "licence": "ODbL (Open Database Licence); publisher: Área Metropolitana de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/plano-de-acao-regional-para-os-territorios-inteligentes-da-area-metropolitana-de-lisboa",
    "content": "O Plano de Ação Regional de Territórios Inteligentes da Área Metropolitana de Lisboa (AML) constitui um instrumento estratégico de suporte à transição digital do território metropolitano, alinhado com a Estratégia Nacional de Territórios Inteligentes (ENTI), aprovada pela Resolução do Conselho de Ministros n.º 176/2023. \nA sua elaboração visa consolidar a cooperação intermunicipal e reforçar as capacidades digitais da AML e dos seus 18 municípios, promovendo uma abordagem integrada, colaborativa e centrada nas necessidades dos cidadãos e dos territórios.",
    "facts": [
     [
      "Plano de Ação Regional para os Territórios Inteligentes da Área Metropolitana de Lisboa",
      "published_by",
-     "Área Metropolitana de Lisboa ",
+     "Área Metropolitana de Lisboa",
      "https://dados.gov.pt/datasets/plano-de-acao-regional-para-os-territorios-inteligentes-da-area-metropolitana-de-lisboa"
     ],
     [

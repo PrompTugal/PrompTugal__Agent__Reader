@@ -1,0 +1,65 @@
+{
+ "town": "national",
+ "week": "2026-W40",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "408faa729360586e",
+   "title": "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+   "url": "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "date": "2026-10-01",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "construcao",
+    "dados-abertos",
+    "indicador",
+    "licenciamento",
+    "municipios",
+    "planeamento-e-urbanismo",
+    "urbanismo"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "mobility",
+    "economy",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:54:01Z",
+   "first_seen": "2026-12-02T12:54:01Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Flat In Portugal; read 2026-12-02; source https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "content": "Contagens mensais de processos de obras de edificação entrados nas câmaras municipais portuguesas, por concelho. É um indicador calculado pela flatin.pt a partir das camadas abertas de gestão urbanística das próprias câmaras. Não é uma reprodução dos processos: cada linha é um número, não um processo. Nenhum registo individual, nenhum nome, nenhum NIF e nenhuma morada entram neste conjunto.\n\nPorque existe: ao nível do país o número já existe, no INE e no Eurostat. O que não existe é este detalhe todos os meses e com poucos dias de atraso. O INE publica por concelho os fogos licenciados em construções novas todos os meses, com cerca de 40 dias de atraso; por tipo de obra publica por concelho uma vez por ano, com cerca de seis meses e meio de atraso. O Eurostat publica só ao nível do país.\n\nConteúdo: uma linha por concelho, período e medida. Colunas: municipality_code, municipality, period («2026-06» ou «2025»), granularity (month/year), measure, cases, provisional (verdadeiro nos três últimos meses), vintage (data da captação) e source_url (a camada municipal de onde a contagem foi feita).\n\nCobertura à data desta publicação. Série mensal: Lisboa (1106), Matosinhos (1308) e Lousã (0607). Série anual, além destes: Póvoa de Varzim (1313), Valongo (1315), Ovar (0115), Paredes (1310) e Vila Nova de Gaia (1317). A cobertura é parcial e cresce à medida que mais câmaras abrem dados. Para ler a tendência use o índice de painel fixo publicado na página do barómetro, e não o total bruto: um concelho novo faria subir o total sem que nada tivesse subido.\n\nO que este número não é: um processo não é um edifício — pode ser indeferido, desistido ou nunca construído. Não substitui a estatística oficial. O INE publica fogos e edifícios licenciados, ou seja, licenças concedidas: outra unidade e outro ponto do percurso. Esta série conta entradas.\n\nRevisões: as camadas municipais são reescritas retroativamente — um processo entrado em março pode aparecer na camada em maio, e um processo encerrado pode desaparecer. Por isso cada recolha grava um instantâneo datado e não corrige o anterior. Acrescentando ?vintage=AAAA-MM-DD ao endereço reproduz-se exatamente a série de uma citação anterior.\n\nMetodologia, calendário de publicação, limitações conhecidas e a comparação com as séries do INE e do Eurostat: https://flatin.pt/pt/barometro-construcao/metodologia/\n\nOrigem: camadas abertas de gestão urbanística das câmaras municipais; o endereço exato está na coluna source_url de cada linha. No caso de Lisboa, a camada é a do conjunto «Processos de obras de edificação e demolição abrangidas pelo RJUE», publicado pelo Município de Lisboa neste mesmo portal.\n\nLicença: Creative Commons Atribuição 4.0 (CC BY 4.0). Ao reutilizar, indique a fonte com uma ligação para flatin.pt.\n\nAtualização: mensal, no dia 8 de cada mês, cobrindo até ao mês anterior. O ficheiro publica sempre os últimos cinco anos.",
+   "facts": [
+    [
+     "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+     "published_by",
+     "Flat In Portugal",
+     "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt"
+    ],
+    [
+     "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt"
+    ],
+    [
+     "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+     "last_modified",
+     "2026-10-01",
+     "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt"
+    ]
+   ]
+  }
+ ]
+}

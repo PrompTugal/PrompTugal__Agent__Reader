@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 278494,
    "sha256": "233852b245106079b346fd1a4c7a76892778aacd066d16e503e2af0264f57eba",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 1 (EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos)"
   },
   {
    "url": "https://dados.gov.pt/api/1/datasets/6a594dd9e6ffa912ce1d0a98/",

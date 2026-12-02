@@ -3,120 +3,6 @@
  "note": "open-licence datasets last modified before 2026, kept out of the weekly folders",
  "items": [
   {
-   "id": "8fa1e115644fb6f5",
-   "title": "Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000",
-   "url": "https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000",
-   "date": "2025-12-09",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "carta-geologica",
-    "cartografia-oficial",
-    "cobertura-sedimentar-quaternaria",
-    "filoes",
-    "funchal",
-    "geologia",
-    "ilha-da-madeira",
-    "ilha-do-porto-santo",
-    "infofeatureaccessservice",
-    "infomapaccessservice",
-    "informacao-geocientifica",
-    "inspirecore",
-    "lgm",
-    "lneg",
-    "madeira",
-    "porto-santo",
-    "regional",
-    "rochas-igneas-extrusivas",
-    "rochas-igneas-extrusivas-com-intercalacoes-sedimentares",
-    "rochas-igneas-filonianas",
-    "snig",
-    "snig-dgterritorio-gov-pt"
-   ],
-   "topics": [
-    "environment",
-    "economy"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:52:03Z",
-   "first_seen": "2026-12-02T12:52:03Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Laboratório Nacional de Energia e Geologia - LNEG; read 2026-12-02; source https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000",
-   "content": "A Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000 constitui uma edição conjunta do Laboratório Nacional de Energia e Geologia (LNEG) e da Direção Regional do Comércio, Indústria e Energia da Região Autónoma da Madeira (DRCIERAM), que para além da geologia das Ilhas da Madeira e do Porto Santo, possui também um layer com os principais sítios de interesse geológico-turístico.",
-   "facts": [
-    [
-     "Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000",
-     "published_by",
-     "Laboratório Nacional de Energia e Geologia - LNEG",
-     "https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000"
-    ],
-    [
-     "Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000"
-    ],
-    [
-     "Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000",
-     "last_modified",
-     "2025-12-09",
-     "https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000"
-    ]
-   ]
-  },
-  {
-   "id": "35cc1317a068e67a",
-   "title": "Movimento de mercadorias (t) nos portos",
-   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3",
-   "date": "2025-11-21",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "ine",
-    "mercadorias",
-    "movimento",
-    "transportes-e-comunicacoes",
-    "transportes-por-agua",
-    "www-ine-pt"
-   ],
-   "topics": [
-    "environment",
-    "mobility"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:52:08Z",
-   "first_seen": "2026-12-02T12:52:08Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Nacional de Estatística; read 2026-12-02; source https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3",
-   "content": "Movimento de mercadorias (t) nos portos por Localização geográfica (NUTS - 2013) e Tipo de fluxo das mercadorias; Anual - INE, Inquérito ao transporte marítimo de passageiros e mercadorias\nhttps://www.ine.pt/xurl/indx/0010362",
-   "facts": [
-    [
-     "Movimento de mercadorias (t) nos portos",
-     "published_by",
-     "Instituto Nacional de Estatística",
-     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3"
-    ],
-    [
-     "Movimento de mercadorias (t) nos portos",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3"
-    ],
-    [
-     "Movimento de mercadorias (t) nos portos",
-     "last_modified",
-     "2025-11-21",
-     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3"
-    ]
-   ]
-  },
-  {
    "id": "8587306401b1b936",
    "title": "Localização dos Pontos de Acesso da Rede Porto Free-Wifi",
    "url": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
@@ -134,6 +20,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "porto"
+   ],
    "read_at": "2026-12-02T12:52:14Z",
    "first_seen": "2026-12-02T12:52:14Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Porto Digital; read 2026-12-02; source https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",

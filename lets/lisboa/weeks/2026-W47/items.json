@@ -1,72 +1,9 @@
 {
  "town": "lisboa",
  "week": "2026-W47",
- "count": 27,
- "tech": 3,
+ "count": 26,
+ "tech": 2,
  "items": [
-  {
-   "id": "6bf1135732f8cc02",
-   "title": "Rede HFR - Lisboa",
-   "url": "https://dados.gov.pt/datasets/rede-hfr-lisboa",
-   "date": "2026-11-16",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "correntes-de-superficie",
-    "detecao-remota",
-    "hvd",
-    "ih",
-    "infofeatureaccessservice",
-    "infomapaccessservice",
-    "instalacoes-de-monitorizacao-do-ambiente",
-    "local",
-    "marine-regions-and-units-marine-strategy-framework-directive",
-    "monitorizacao-e-controle-de-qualidade-do-meio-marinho",
-    "monizee",
-    "nodc-pt",
-    "observacao-da-terra-e-do-ambiente",
-    "oceanografia",
-    "oceanografia-fisica",
-    "oceanos",
-    "ondas",
-    "radar-hf",
-    "snig-dgterritorio-gov-pt"
-   ],
-   "topics": [
-    "tech",
-    "environment",
-    "governance"
-   ],
-   "tech": true,
-   "upcoming": false,
-   "companies": [],
-   "read_at": "2026-12-02T12:53:12Z",
-   "first_seen": "2026-12-02T12:53:12Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/rede-hfr-lisboa",
-   "content": "A rede radar de alta frequência HFR - Lisboa é composta por duas estações (EPSM, JLSM) que são usadas ​​para calcular o mapa de vetores das correntes superficiais na área de cobertura sobreposta. \nA rede permite obter registos horários das correntes de superfície e das ondas em todas as estações.\nA antena JLSM emite em uma frequência de funcionamento central de 12,430 MHz e a antena EPSM emite em uma frequência de funcionamento central de 12,923 MHz. \nEsta rede adquire dados horários de correntes radiais com espaçamento de 1,500 km, cobertura radial próxima dos 90 km e cobertura temporal de 75 min.\nA manutenção técnica e operação é assegurada pelo Instituto Hidrográfico (https://www.hidrografico.pt/).\nInformações adicionais sobre esta rede podem ser encontradas  no portal do Nodo Europeu de HFR (https://www.hfrnode.eu/networks/hfr-lisboa/).\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nCitação:\nInstituto Hidrográfico. (2012). High Frequency Radar Lisboa network (HFR-Lisboa). European HFR-Node. https://doi.org/10.57762/v31p-h205",
-   "facts": [
-    [
-     "Rede HFR - Lisboa",
-     "published_by",
-     "Instituto Hidrográfico",
-     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
-    ],
-    [
-     "Rede HFR - Lisboa",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
-    ],
-    [
-     "Rede HFR - Lisboa",
-     "last_modified",
-     "2026-11-16",
-     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
-    ]
-   ]
-  },
   {
    "id": "22110b4084110312",
    "title": "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
@@ -91,6 +28,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:40Z",
    "first_seen": "2026-12-02T12:53:40Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa",
@@ -141,6 +82,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:24Z",
    "first_seen": "2026-12-02T12:53:24Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais",
@@ -189,6 +134,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:23Z",
    "first_seen": "2026-12-02T12:53:23Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho",
@@ -241,6 +190,11 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "spatial",
+   "matched_towns_by_name": [
+    "lisboa",
+    "porto"
+   ],
    "read_at": "2026-12-02T12:52:05Z",
    "first_seen": "2026-12-02T12:52:05Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
@@ -290,6 +244,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:20Z",
    "first_seen": "2026-12-02T12:53:20Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lojas-sociais-de-lisboa",
@@ -341,6 +299,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:39Z",
    "first_seen": "2026-12-02T12:53:39Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa",
@@ -402,6 +364,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:55Z",
    "first_seen": "2026-12-02T12:53:55Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024",
@@ -458,6 +424,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:32Z",
    "first_seen": "2026-12-02T12:53:32Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Lisboa E-Nova; read 2026-12-02; source https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa",
@@ -505,6 +475,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:18Z",
    "first_seen": "2026-12-02T12:53:18Z",
    "licence": "CC BY (Creative Commons Attribution); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/agenda-cultural-de-lisboa",
@@ -553,6 +527,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:17Z",
    "first_seen": "2026-12-02T12:53:17Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-atendimento",
@@ -605,6 +583,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:42Z",
    "first_seen": "2026-12-02T12:53:42Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lis",
@@ -651,6 +633,10 @@
    "tech": true,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:48Z",
    "first_seen": "2026-12-02T12:53:48Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa",
@@ -697,6 +683,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:50Z",
    "first_seen": "2026-12-02T12:53:50Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1",
@@ -750,6 +740,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:47Z",
    "first_seen": "2026-12-02T12:53:47Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa",
@@ -800,6 +794,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:28Z",
    "first_seen": "2026-12-02T12:53:28Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia",
@@ -848,6 +846,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:29Z",
    "first_seen": "2026-12-02T12:53:29Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/espacos-verdes",
@@ -898,6 +900,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:53Z",
    "first_seen": "2026-12-02T12:53:53Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml",
@@ -946,6 +952,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:37Z",
    "first_seen": "2026-12-02T12:53:37Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa",
@@ -995,6 +1005,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:06Z",
    "first_seen": "2026-12-02T12:54:06Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/carta-de-tipo-de-solos",
@@ -1040,6 +1054,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:34Z",
    "first_seen": "2026-12-02T12:53:34Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa",
@@ -1087,6 +1105,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:08Z",
    "first_seen": "2026-12-02T12:54:08Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/desporto-entidadesdesportivas",
@@ -1139,6 +1161,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:45Z",
    "first_seen": "2026-12-02T12:53:45Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa",
@@ -1182,6 +1208,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:36Z",
    "first_seen": "2026-12-02T12:53:36Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920",
@@ -1224,6 +1254,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:15Z",
    "first_seen": "2026-12-02T12:53:15Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/toponimia-de-lisboa",
@@ -1272,6 +1306,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:53:21Z",
    "first_seen": "2026-12-02T12:53:21Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
@@ -1320,6 +1358,10 @@
    "tech": false,
    "upcoming": false,
    "companies": [],
+   "assigned_by": "publisher",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
    "read_at": "2026-12-02T12:54:09Z",
    "first_seen": "2026-12-02T12:54:09Z",
    "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos",

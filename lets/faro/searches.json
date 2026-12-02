@@ -29,7 +29,7 @@
    "curl_error": null,
    "bytes": 69951,
    "sha256": "300d9aadc9a9d8270b509712bb9fb0a458211cb72d5940f5b2fe6efc91566179",
-   "result": "dataset search"
+   "result": "dataset search; matched by name, other place (dropped): 0"
   },
   {
    "url": "https://dados.gov.pt/api/1/datasets/60d2021f0781901dea63328e/",

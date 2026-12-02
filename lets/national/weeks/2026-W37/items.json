@@ -1,0 +1,277 @@
+{
+ "town": "national",
+ "week": "2026-W37",
+ "count": 5,
+ "tech": 2,
+ "items": [
+  {
+   "id": "7daa6c193d94cf4d",
+   "title": "Teatro em Portugal: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "date": "2026-09-10",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arquivo-da-web",
+    "encenadores",
+    "equipamentos-culturais",
+    "teatro",
+    "websites"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:52:54Z",
+   "first_seen": "2026-12-02T12:52:54Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Arquivo.pt - pesquise páginas do passado; read 2026-12-02; source https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "content": "<p>Este conjunto de dados identifica as entidades relacionadas com o teatro em Portugal e os seus websites, fornecendo um link para o histórico preservado no <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a>. </p><p>Veja a <a rel=\"noopener noreferrer nofollow\" href=\"https://sobre.arquivo.pt/pt/colabore/conjuntos-de-dados-para-investigacao/estrutura-de-dados-para-as-listas-tematicas-de-websites-do-arquivo-pt/\"><strong>estrutura de dados</strong></a>.</p><p>A criação de listas de websites do teatro em Portugal tem por objetivo dar visibilidade ao surpreendente acervo temático que se encontra preservado no Arquivo.pt. Além disso, é útil para verificar o seu estado de preservação. Espera-se também que os conteúdos temáticos do teatro sejam úteis para a pesquisa e a investigação. </p><p>As listas deste conjunto são as seguintes: </p><ul><li><p>Diretório — Centro de Dramaturgia da Universidade de Coimbra; </p></li><li><p>Companhias de teatro ativas — resultado de pesquisa genérica na Web; </p></li><li><p>Festivais de teatro — resultado de pesquisa genérica na Web</p></li><li><p>Instituições de Ensino Superior e Investigação para o Teatro; </p></li><li><p>Companhias de teatro em Portugal — lista da Wikipédia; </p></li><li><p>Espaços — lista de equipamentos credenciados — RTCP, Rede de Teatros e Cineteatros Portugueses, e outros; </p></li><li><p>Encenadores em Portugal (lista de nomes para pesquisa de conteúdos web relacionados) — lista da Wikipédia.</p></li></ul><p></p><p><strong>Fontes: </strong></p><ul><li><p>Centro de Dramaturgia, Universidade de Coimbra, Companhias profissionais de teatro em Portugal (1974-) <a rel=\"noopener noreferrer nofollow\" href=\"https://www.uc.pt/org/centrodramaturgia/10/\">https://www.uc.pt/org/centrodramaturgia/10/</a>;   <a rel=\"noopener noreferrer nofollow\" href=\"https://arquivo.pt/wayback/20200309081429/http://www.uc.pt/org/centrodramaturgia/10/\">https://arquivo.pt/wayback/20200309081429/http://www.uc.pt/org/centrodramaturgia/10/</a>; </p></li><li><p>Programadores. <a rel=\"noopener noreferrer nofollow\" href=\"https://www.dgartes.gov.pt/sites/default/files/RTCP_direcaoartistica_programacao_2025.pdf\">https://www.dgartes.gov.pt/sites/default/files/RTCP_direcaoartistica_programacao_2025.pdf</a> </p></li><li><p>Rede de teatros e cineteatros portugueses: <a rel=\"noopener noreferrer nofollow\" href=\"https://www.rtcp.pt/pt/espacos/\">https://www.rtcp.pt/pt/espacos/</a> </p></li><li><p>Wikipedia, Teatro de Portugal: <a rel=\"noopener noreferrer nofollow\" href=\"https://pt.wikipedia.org/wiki/Categoria:Teatros_de_Portugal\">https://pt.wikipedia.org/wiki/Categoria:Teatros_de_Portugal</a> </p></li><li><p>Wikipedia, Companhias de teatro em Portugal: <a rel=\"noopener noreferrer nofollow\" href=\"https://pt.wikipedia.org/wiki/Categoria:Companhias_de_teatro_de_Portugal\">https://pt.wikipedia.org/wiki/Categoria:Companhias_de_teatro_de_Portugal</a>  </p></li></ul><p></p>",
+   "facts": [
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "published_by",
+     "Arquivo.pt - pesquise páginas do passado",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "last_modified",
+     "2026-09-10",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ]
+   ]
+  },
+  {
+   "id": "8dbfde95941189ea",
+   "title": "Proporção de mercadorias movimentadas (%) nos portos",
+   "url": "https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos",
+   "date": "2026-09-10",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ine",
+    "mercadorias",
+    "proporcao",
+    "transportes-e-comunicacoes",
+    "transportes-por-agua",
+    "www-ine-pt"
+   ],
+   "topics": [
+    "environment",
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:55Z",
+   "first_seen": "2026-12-02T12:51:55Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Nacional de Estatística; read 2026-12-02; source https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos",
+   "content": "Proporção de mercadorias movimentadas (%) nos portos por Porto declarante, Tipo de carga e Tipo de fluxo das mercadorias; Anual - INE, Inquérito ao transporte marítimo de passageiros e mercadorias\nhttps://www.ine.pt/xurl/indx/0002137",
+   "facts": [
+    [
+     "Proporção de mercadorias movimentadas (%) nos portos",
+     "published_by",
+     "Instituto Nacional de Estatística",
+     "https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos"
+    ],
+    [
+     "Proporção de mercadorias movimentadas (%) nos portos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos"
+    ],
+    [
+     "Proporção de mercadorias movimentadas (%) nos portos",
+     "last_modified",
+     "2026-09-10",
+     "https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos"
+    ]
+   ]
+  },
+  {
+   "id": "dc21b5829344a3c1",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1",
+   "date": "2026-09-10",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ine",
+    "mercadorias",
+    "movimento",
+    "transportes-e-comunicacoes",
+    "transportes-por-agua",
+    "www-ine-pt"
+   ],
+   "topics": [
+    "environment",
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:58Z",
+   "first_seen": "2026-12-02T12:51:58Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Nacional de Estatística; read 2026-12-02; source https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1",
+   "content": "Movimento de mercadorias (t) nos portos por Porto declarante, Tipo de movimento e Tipo de fluxo das mercadorias; Mensal - INE, Inquérito ao transporte marítimo de passageiros e mercadorias\nhttps://www.ine.pt/xurl/indx/0001898",
+   "facts": [
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "published_by",
+     "Instituto Nacional de Estatística",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "last_modified",
+     "2026-09-10",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1"
+    ]
+   ]
+  },
+  {
+   "id": "ed21b2f4c61df329",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos",
+   "date": "2026-09-10",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ine",
+    "mercadorias",
+    "movimento",
+    "transportes-e-comunicacoes",
+    "transportes-por-agua",
+    "www-ine-pt"
+   ],
+   "topics": [
+    "environment",
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:57Z",
+   "first_seen": "2026-12-02T12:51:57Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Nacional de Estatística; read 2026-12-02; source https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos",
+   "content": "Movimento de mercadorias (t) nos portos por Porto declarante, Tipo de movimento e Tipo de fluxo das mercadorias; Anual - INE, Inquérito ao transporte marítimo de passageiros e mercadorias\nhttps://www.ine.pt/xurl/indx/0001899",
+   "facts": [
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "published_by",
+     "Instituto Nacional de Estatística",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "last_modified",
+     "2026-09-10",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos"
+    ]
+   ]
+  },
+  {
+   "id": "0fd2c0d37a87193b",
+   "title": "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "date": "2026-09-11",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "curadoria-digital",
+    "ensino-superior",
+    "politecnico",
+    "preservacao-digital",
+    "sitios-web",
+    "universidades",
+    "web-archive"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "leiria"
+   ],
+   "read_at": "2026-12-02T12:54:36Z",
+   "first_seen": "2026-12-02T12:54:36Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Arquivo.pt - pesquise páginas do passado; read 2026-12-02; source https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "content": "<p>Este conjunto de dados identifica os websites das instituições de ensino superior em Portugal e fornece uma ligação para o histórico preservado no <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a>.</p><p>Ver a <a rel=\"noopener noreferrer nofollow\" href=\"https://sobre.arquivo.pt/pt/colabore/conjuntos-de-dados-para-investigacao/estrutura-de-dados-para-as-listas-tematicas-de-websites-do-arquivo-pt/\"><strong>estrutura de dados</strong></a>.</p><p>A lista foi atualizada em agosto de 2026 com as novas designações dos institutos politécnicos que passaram a ser universidades politécnicas.</p><p>A mudança dos nomes não significou a alteração dos endereços dos websites, exceto em alguns casos, como Setúbal e Leiria.</p><p>O objetivo das listas de websites do <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a> é divulgar a preservação digital dos conteúdos publicados online, especialmente os das instituições de produção científica, como é o caso das universidades, dos institutos e das escolas do ensino politécnico.</p><p></p><p><strong>Fontes:</strong></p><p>DGEEC, Instituições do Ensino Superior (2026): <a rel=\"noopener noreferrer nofollow\" href=\"https://www.dgeec.medu.pt/p/ensino-superior\">https://www.dgeec.medu.pt/p/ensino-superior</a></p><p>Agência de Avaliação e Acreditação do Ensino Superior (A3ES), Ensino Superior (2020): <a rel=\"noopener noreferrer nofollow\" href=\"https://arquivo.pt/wayback/20200904045209/https://www.a3es.pt/pt/ligacoes\">https://arquivo.pt/wayback/20200904045209/https://www.a3es.pt/pt/ligacoes</a></p><p></p>",
+   "facts": [
+    [
+     "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+     "published_by",
+     "Arquivo.pt - pesquise páginas do passado",
+     "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+     "last_modified",
+     "2026-09-11",
+     "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt"
+    ]
+   ]
+  }
+ ]
+}

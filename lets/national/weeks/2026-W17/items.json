@@ -1,0 +1,78 @@
+{
+ "town": "national",
+ "week": "2026-W17",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "e7e39bc91deacccf",
+   "title": "Para Sempre: Arte Contemporânea no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+   "date": "2026-04-23",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arquivo-digital",
+    "arquivos",
+    "arquivos-da-web",
+    "arte",
+    "arte-contemporanea",
+    "artistas",
+    "blogosfera",
+    "conservacao",
+    "cultura",
+    "curadoria-digital",
+    "digital",
+    "galerias-de-arte",
+    "internet",
+    "memoria-digital",
+    "patrimonio-cultural",
+    "preservacao-digital",
+    "redes-sociais",
+    "sitios-web",
+    "website",
+    "websites"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "environment",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "text_only",
+   "matched_towns_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:54:03Z",
+   "first_seen": "2026-12-02T12:54:03Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Arquivo.pt - pesquise páginas do passado; read 2026-12-02; source https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+   "content": "Este conjunto de dados documenta a recolha, estruturação e análise de conteúdos web associados à produção cultural contemporânea em Portugal, desenvolvida no âmbito do projecto Para Sempre - Preservação da Memória Digital da Arte Portuguesa Contemporânea na Web. \n\nEste é um projecto de curadoria digital que resulta do encontro de missões de duas organizações: o Arquivo.pt e a Biblioteca de Arte e Arquivos da Fundação Calouste Gulbenkian (FCG).\n\nIncide sobre websites e blogues de artistas, galerias e espaços culturais, preservados através da infraestrutura de arquivo da web portuguesa em 2021.\n\nInclui:\n1. um conjunto de dados (CSV) que descreve os websites e blogues de artistas preservados numa primeira fase, reunindo informação sobre diversas das suas características, incluindo a presença de copyright, domínios, as datas da primeira e da última captura no Arquivo.pt, bem como a frequência, quantidade e grau de completude das mesmas; integra ainda indicadores de alterações estruturais e visuais ao longo do tempo, a disponibilização no Internet Archive e respectivos endereços. EN.\n2. um conjunto de dados (XLSX) equivalente ao dataset em CSV descrito acima, fornecendo a mesma informação sobre os websites e blogues de artistas preservados na fase inicial. EN.\n3. documentação visual (PNG): capturas de ecrã de secções seleccionadas dos websites e blogues de artistas preservados numa primeira fase, no Arquivo.pt (página inicial, biografia, obras e exposições)\n4. um documento metodológico (README) que explicita os critérios de selecção, os procedimentos de recolha e o quadro tipológico utilizado na classificação do segundo conjunto de dados. EN.\n5. um conjunto de dados (XLSX) que comporta a lista de websites, blogues e redes sociais recolhidos pelo Arquivo.pt - URL original e preservado - entre 29 de Abril e 5 de Dezembro de 2021, bem como a indicação da ferramenta de recolha. PT.\n\nEstes recursos apoiam a investigação em humanidades digitais, estudos de media e arte contemporânea, permitindo uma análise diacrónica da presença cultural online, da evolução das respectivas interfaces e das estratégias de auto-representação no ambiente web.\n\nO projecto inscreve-se no âmbito da Infraestrutura ROSSIO - Ciências Sociais, Artes e Humanidades, cujo consórcio é coordenado pela Faculdade de Ciências Sociais e Humanas da Universidade NOVA de Lisboa (NOVA FCSH) e integra o Roteiro Nacional de Infraestruturas de Interesse Estratégico da Fundação para a Ciência e a Tecnologia.\n\nContou com a orientação científica da Doutora Amélia Aurora de Aguiar Andrade (NOVA FCSH), coordenação do Doutor Paulo Leitão e da Doutora Filipa Medeiros (FCG), bem como com a preciosa ajuda do Doutor Daniel Gomes e do Doutor Ricardo Basílio (Arquivo.pt). \n\nEste trabalho foi desenvolvido entre Junho de 2020 e Dezembro de 2021, no âmbito de uma Bolsa de Gestão de Ciência e Tecnologia com a referência ROSSIO_BI2019_7. A pesquisa foi levada a cabo pela investigadora Rita Cêpa, com afiliação ao IHA-NOVA FCSH/IN2PAST (ID ORCID: 0000-0003-2113-5484 | Ciência ID: 2118-A60F-C035).\n\nO financiamento foi assegurado pelo Programa Operacional de Lisboa, com apoio do Fundo Europeu de Desenvolvimento Regional e da FCT, através de fundos nacionais. \n\nApesar do seu término, o projecto Para Sempre mantém-se activo, procurando aprofundar e expandir a presente investigação a outros agentes do panorama artístico português.\n\nOutputs:\n- Webinar Arquivar a Web: faça-você-mesmo! Ciclo \"Arte para sempre na Web\" (PT, 2021-06-01, ZOOM) | https://youtu.be/mFgYc1RkWW8\n- Slides Arquivar a Web: faça-você-mesmo! Ciclo \"Arte para sempre na Web\" (PT) | https://sobre.arquivo.pt/wp-content/uploads/curadoria-sobre-arte-portuguesa-contemporanea-rita-cepa.pdf\n- Exposição Digital Memória de Festivais e Eventos de Arte (PT) | https://sobre.arquivo.pt/pt/memoria-de-festivais-e-eventos-de-arte-para-sempre/\n- Cronologia Festivais e Eventos de Arte (PT) | https://arquivo.pt/festivaisdearte/\n- Abstract Encontro Novos Caminhos para a Preservação e o Acesso à Informação (PT) | https://sobre.arquivo.pt/wp-content/uploads/02-wdpd-rita-cepa-nova-fcsh.pdf\n- Apresentação Encontro Novos Caminhos para a Preservação e o Acesso à Informação (PT, 2024-11-07, Torre do Tombo - Lisboa) | https://comum.rcaap.pt/entities/publication/e81e215c-a65a-4d3a-81aa-5fb153b621a4\n- Abstract BDCAM25: Born-Digital Collections, Archives and Memory (EN, 2025-04-03, Senate House - University of London) | https://easychair.org/smart-program/BDCAM25/2025-04-03.html#talk:272721\n- Dataset @ Zenodo |",
+   "facts": [
+    [
+     "Para Sempre: Arte Contemporânea no Arquivo.pt",
+     "published_by",
+     "Arquivo.pt - pesquise páginas do passado",
+     "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt"
+    ],
+    [
+     "Para Sempre: Arte Contemporânea no Arquivo.pt",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt"
+    ],
+    [
+     "Para Sempre: Arte Contemporânea no Arquivo.pt",
+     "last_modified",
+     "2026-04-23",
+     "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt"
+    ]
+   ]
+  }
+ ]
+}

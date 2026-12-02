@@ -5,6 +5,6 @@
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
   "state": "waiting: run 1 done, rest refused or waiting for confirmation",
-  "waiting_on": "Editor: About page live and 14:00Z for the Wikipedia retry; cl-6.rights: CORDIS zips (robots Disallow /data/ vs 5833e88); cl-6.abp: overpass-api.de/robots.txt",
-  "updated": "2026-12-02T13:01:06Z"
+  "waiting_on": "cl-6.abp: lets/** write path and overpass-api.de/robots.txt; Editor: About page live for Wikipedia retry; Dinis: CORDIS zips route",
+  "updated": "2026-12-02T13:01:49Z"
 }

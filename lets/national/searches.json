@@ -1,0 +1,185 @@
+{
+ "town": "national",
+ "searches": [
+  {
+   "url": "https://cordis.europa.eu/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:57:57Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 365,
+   "sha256": "cabf301b2b0d9c5ef953113a96bbace3e2215936b098b3659e720a9d9ac25c9b",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://kohesio.ec.europa.eu/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:57:58Z",
+   "status": 302,
+   "curl_error": null,
+   "bytes": 25,
+   "sha256": "aed69c2c685ce5e0c1b73ea9f1420780a80e38efed637ff4f420719e5612c90d",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://diariodarepublica.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:57:59Z",
+   "status": 301,
+   "curl_error": null,
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorium.sdum.uminho.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:57:59Z",
+   "status": 0,
+   "curl_error": "curl: (35) Recv failure: Connection reset by peer",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorio-aberto.up.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:09Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5616,
+   "sha256": "6bd511c245795be1e816de9eaf9d8f084ae21fa4f1e6fb54ad85ff1ef7a75a7c",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://ria.ua.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:10Z",
+   "status": 0,
+   "curl_error": "curl: (35) Recv failure: Connection reset by peer",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://estudogeral.uc.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:13Z",
+   "status": 302,
+   "curl_error": null,
+   "bytes": 138,
+   "sha256": "753e0dd54f28c4f7009b9c0b18a68aed175416bd8b7d134858264586eaac56f0",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://dspace.uevora.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:21Z",
+   "status": 0,
+   "curl_error": "curl: (60) SSL certificate problem: unable to get local issuer certificate\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the web page mentioned above.",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://sapientia.ualg.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:22Z",
+   "status": 0,
+   "curl_error": "curl: (35) Recv failure: Connection reset by peer",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorio.ul.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:32Z",
+   "status": 0,
+   "curl_error": "curl: (35) Recv failure: Connection reset by peer",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://run.unl.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:43Z",
+   "status": 0,
+   "curl_error": "curl: (35) Recv failure: Connection reset by peer",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://ubibliorum.ubi.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:53Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7718,
+   "sha256": "75461a4012c81df668b8c7712122bdc56391b400def0d642d3f8173858596036",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://digituma.uma.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:54Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7714,
+   "sha256": "65b38c241249789bdb5e299c8776ec340ad51f6c3536fae098d83b0dbdaa31da",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorio.uac.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:56Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7720,
+   "sha256": "ef2b044d7c53565a257c6f6e9163edcd48afd429dd7ef6f865ae50716f15f563",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorio.ipv.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:56Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7720,
+   "sha256": "586b76ed861cc01dfc89a4e6a766f7b673b029aed44b0273018c1e236cf52238",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://iconline.ipleiria.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:57Z",
+   "status": 301,
+   "curl_error": null,
+   "bytes": 369,
+   "sha256": "3397bc39b73be06d122e0c72eff53218651ac51bb00165d44d8d2b736424253f",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://repositorio.utad.pt/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-02T12:58:58Z",
+   "status": 0,
+   "curl_error": "curl: (60) SSL certificate problem: self-signed certificate\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the web page mentioned above.",
+   "bytes": 0,
+   "sha256": "",
+   "result": "robots.txt"
+  },
+  {
+   "url": "https://kohesio.ec.europa.eu/en/data",
+   "purpose": "download",
+   "at": "2026-12-02T12:59:23Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 2651,
+   "sha256": "dd5d7f656d371e974bad66b67d35473bb8e4aedda0b9a8d5bd2b64f3e106a8e1",
+   "result": "data page"
+  }
+ ]
+}

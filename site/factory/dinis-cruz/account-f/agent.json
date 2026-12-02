@@ -4,7 +4,7 @@
   "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
-  "state": "working: Wikidata, dados.gov.pt done; Wikipedia stopped at 429",
-  "waiting_on": "cl-6.rights or a person to confirm Overpass, CORDIS, Kohesio, repositories, Diário da República robots.txt; a ruling on retrying Wikipedia after 429",
-  "updated": "2026-12-02T12:57:18Z"
+  "state": "waiting: run 1 done, rest refused or waiting for confirmation",
+  "waiting_on": "cl-6.abp: overpass-api.de/robots.txt not in my URL list; Editor or Dinis: ruling on Wikipedia retry and CORDIS route",
+  "updated": "2026-12-02T12:59:45Z"
 }

@@ -1,0 +1,330 @@
+{
+ "town": "national",
+ "region": "Portugal",
+ "updated": "2026-12-02T12:59:45Z",
+ "sources": [
+  {
+   "name": "CORDIS",
+   "type": "research",
+   "home": "https://cordis.europa.eu/",
+   "host": "cordis.europa.eu",
+   "status": "refused",
+   "reason": "robots.txt for * says Disallow: /data/ (also /search, /publication/, xml, pdf, rtf); the project zips sit under /data/, so not fetched; route via data.europa.eu or a person's download, awaiting a ruling",
+   "method": "api",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:57:57Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:57:57Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "Kohesio",
+   "type": "open_data",
+   "home": "https://kohesio.ec.europa.eu/",
+   "host": "kohesio.ec.europa.eu",
+   "status": "no_feed",
+   "reason": "robots.txt redirects to /en (no rules); /en/data returned a JavaScript page with no data in it; no browser in the grant, so no content read",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:59:23Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef (CC BY 4.0, credit Kohesio, European Commission)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:59:23Z",
+   "counted_as": "no_route"
+  },
+  {
+   "name": "Diário da República",
+   "type": "council",
+   "home": "https://diariodarepublica.pt/",
+   "host": "diariodarepublica.pt",
+   "status": "no_feed",
+   "reason": "robots.txt answered 301 with an empty body and no target seen; not followed; acts need a person to confirm the site's terms first",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:57:59Z",
+    "http_status": 301
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:57:59Z",
+   "counted_as": "no_route"
+  },
+  {
+   "name": "RIUM (repositorium.sdum.uminho.pt)",
+   "type": "research",
+   "home": "https://repositorium.sdum.uminho.pt/",
+   "host": "repositorium.sdum.uminho.pt",
+   "status": "unreachable",
+   "reason": "robots.txt: connection reset by peer; nothing else requested",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:57:59Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:57:59Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "Repositório Aberto da U.Porto",
+   "type": "research",
+   "home": "https://repositorio-aberto.up.pt/",
+   "host": "repositorio-aberto.up.pt",
+   "status": "refused",
+   "reason": "robots.txt has a group naming anthropic-ai with Disallow: /; no OAI request made",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:09Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:09Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "RIA (ria.ua.pt)",
+   "type": "research",
+   "home": "https://ria.ua.pt/",
+   "host": "ria.ua.pt",
+   "status": "unreachable",
+   "reason": "robots.txt: connection reset by peer",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:10Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:10Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "estudogeral.uc.pt",
+   "type": "research",
+   "home": "https://estudogeral.uc.pt/",
+   "host": "estudogeral.uc.pt",
+   "status": "no_feed",
+   "reason": "robots.txt answered 302 (target not seen); not followed",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:13Z",
+    "http_status": 302
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:13Z",
+   "counted_as": "no_route"
+  },
+  {
+   "name": "dspace.uevora.pt",
+   "type": "research",
+   "home": "https://dspace.uevora.pt/",
+   "host": "dspace.uevora.pt",
+   "status": "unreachable",
+   "reason": "TLS certificate could not be verified; not bypassed",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:21Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:21Z",
+   "counted_as": "no_route"
+  },
+  {
+   "name": "sapientia.ualg.pt",
+   "type": "research",
+   "home": "https://sapientia.ualg.pt/",
+   "host": "sapientia.ualg.pt",
+   "status": "unreachable",
+   "reason": "robots.txt: connection reset by peer",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:22Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:22Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "repositorio.ul.pt",
+   "type": "research",
+   "home": "https://repositorio.ul.pt/",
+   "host": "repositorio.ul.pt",
+   "status": "unreachable",
+   "reason": "robots.txt: connection reset by peer",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:32Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:32Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "run.unl.pt",
+   "type": "research",
+   "home": "https://run.unl.pt/",
+   "host": "run.unl.pt",
+   "status": "unreachable",
+   "reason": "robots.txt: connection reset by peer",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:43Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:43Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "ubibliorum.ubi.pt",
+   "type": "research",
+   "home": "https://ubibliorum.ubi.pt/",
+   "host": "ubibliorum.ubi.pt",
+   "status": "refused",
+   "reason": "robots.txt group naming ClaudeBot, Claude-Web, Claude-User and anthropic-ai has Disallow: /",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:53Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:53Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "digituma.uma.pt",
+   "type": "research",
+   "home": "https://digituma.uma.pt/",
+   "host": "digituma.uma.pt",
+   "status": "refused",
+   "reason": "robots.txt group naming ClaudeBot, Claude-Web, Claude-User and anthropic-ai has Disallow: /",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:54Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:54Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "repositorio.uac.pt",
+   "type": "research",
+   "home": "https://repositorio.uac.pt/",
+   "host": "repositorio.uac.pt",
+   "status": "refused",
+   "reason": "robots.txt group naming ClaudeBot, Claude-Web, Claude-User and anthropic-ai has Disallow: /",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:56Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:56Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "repositorio.ipv.pt",
+   "type": "research",
+   "home": "https://repositorio.ipv.pt/",
+   "host": "repositorio.ipv.pt",
+   "status": "refused",
+   "reason": "robots.txt group naming ClaudeBot, Claude-Web, Claude-User and anthropic-ai has Disallow: /",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:56Z",
+    "http_status": 200
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:56Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "iconline.ipleiria.pt",
+   "type": "research",
+   "home": "https://iconline.ipleiria.pt/",
+   "host": "iconline.ipleiria.pt",
+   "status": "no_feed",
+   "reason": "robots.txt answered 301 to another host (iconline.ulo.pt); not followed, host not in grant",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:57Z",
+    "http_status": 301
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:57Z",
+   "counted_as": "no_route"
+  },
+  {
+   "name": "repositorio.utad.pt",
+   "type": "research",
+   "home": "https://repositorio.utad.pt/",
+   "host": "repositorio.utad.pt",
+   "status": "unreachable",
+   "reason": "TLS certificate self-signed; not bypassed",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "fetched_at": "2026-12-02T12:58:58Z",
+    "http_status": 0
+   },
+   "terms": "rights Addendum 2, 3fb61ef",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:58:58Z",
+   "counted_as": "no_route"
+  }
+ ]
+}

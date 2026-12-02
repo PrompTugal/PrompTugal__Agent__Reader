@@ -1,70 +1,9 @@
 {
  "town": "national",
  "week": "2026-W28",
- "count": 3,
+ "count": 2,
  "tech": 0,
  "items": [
-  {
-   "id": "0bd7ff51bf3c2851",
-   "title": "Carta do Regime de Uso do Solo - Braga",
-   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga",
-   "date": "2026-07-06",
-   "date_kind": "dataset_modified",
-   "source": "dados.gov.pt",
-   "source_name": "dados.gov.pt (Portugal open data portal)",
-   "source_type": "open_data",
-   "categories": [
-    "braga",
-    "cartografia-oficial",
-    "crus",
-    "dgt",
-    "igt",
-    "infofeatureaccessservice",
-    "infomapaccessservice",
-    "land-use",
-    "municipal",
-    "norte",
-    "ordenamento",
-    "planeamento-e-cadastro",
-    "point",
-    "snig-dgterritorio-gov-pt",
-    "uso-do-solo"
-   ],
-   "topics": [
-    "governance"
-   ],
-   "tech": false,
-   "upcoming": false,
-   "companies": [],
-   "assigned_by": "text_only",
-   "matched_towns_by_name": [
-    "braga"
-   ],
-   "read_at": "2026-12-02T12:51:45Z",
-   "first_seen": "2026-12-02T12:51:45Z",
-   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga",
-   "content": "Carta do Regime de Uso do Solo - Braga. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015 de 19 de agosto. Gestão efetuada pela DGT.",
-   "facts": [
-    [
-     "Carta do Regime de Uso do Solo - Braga",
-     "published_by",
-     "Direção-Geral do Território",
-     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga"
-    ],
-    [
-     "Carta do Regime de Uso do Solo - Braga",
-     "licensed_under",
-     "CC BY (Creative Commons Attribution)",
-     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga"
-    ],
-    [
-     "Carta do Regime de Uso do Solo - Braga",
-     "last_modified",
-     "2026-07-06",
-     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga"
-    ]
-   ]
-  },
   {
    "id": "bc6143c07fe12fe4",
    "title": "Pescadores matriculados em 31 de Dezembro em portos nacionais (N.º)",

@@ -1,0 +1,69 @@
+{
+ "town": "leiria",
+ "week": "2026-W10",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "ea2754533f1b1060",
+   "title": "Carta do Regime de Uso do Solo - Leiria",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "leiria",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "title_coverage",
+   "matched_towns_by_name": [
+    "leiria"
+   ],
+   "read_at": "2026-12-02T12:54:35Z",
+   "first_seen": "2026-12-02T12:54:35Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria",
+   "content": "Carta do Regime de Uso do Solo - Leiria. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Leiria",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria"
+    ]
+   ]
+  }
+ ]
+}

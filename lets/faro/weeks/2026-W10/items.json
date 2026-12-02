@@ -1,0 +1,69 @@
+{
+ "town": "faro",
+ "week": "2026-W10",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "af55f8ef98327c22",
+   "title": "Carta do Regime de Uso do Solo - Faro",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "algarve",
+    "cartografia-oficial",
+    "crus",
+    "dgt",
+    "faro",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "assigned_by": "title_coverage",
+   "matched_towns_by_name": [
+    "faro"
+   ],
+   "read_at": "2026-12-02T12:53:10Z",
+   "first_seen": "2026-12-02T12:53:10Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro",
+   "content": "Carta do Regime de Uso do Solo - Faro. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015 de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Faro",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro"
+    ]
+   ]
+  }
+ ]
+}

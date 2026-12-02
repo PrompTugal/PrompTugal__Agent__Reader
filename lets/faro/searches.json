@@ -1,0 +1,65 @@
+{
+ "town": "faro",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ159457%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:05Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 686,
+   "sha256": "bae8ff5980761b72f909c1a6b1ba3a6adfbf7c9934b2e8180a507de5d667f33a",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ159457%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:10Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4336,
+   "sha256": "d0dc8b90220a2ea174261bda0c6a8e4acde788886d6f238a6128073b155f7a3f",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Faro&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:17Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 69951,
+   "sha256": "300d9aadc9a9d8270b509712bb9fb0a458211cb72d5940f5b2fe6efc91566179",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d2021f0781901dea63328e/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:10Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7234,
+   "sha256": "6800464595c57d4045ad6e36dbd727ac5a598770d3d011ea7c098ec3bafee07e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Faro&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:39Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "8a29f53255c01f9b0b2910eb5f9c51ad5d7b1f61c9a4c0d0207b34a623f4f9b4",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Faro%2C%20Portugal&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:39Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "5ac9fb031593102f5df90e8af06e93bfb54a9256cdb22815407b19fae2563df6",
+   "result": "town article"
+  }
+ ]
+}

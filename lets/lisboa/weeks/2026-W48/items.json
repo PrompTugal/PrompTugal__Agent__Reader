@@ -1,0 +1,154 @@
+{
+ "town": "lisboa",
+ "week": "2026-W48",
+ "count": 3,
+ "tech": 2,
+ "items": [
+  {
+   "id": "5730d7b83b08a597",
+   "title": "Estacionamento amL",
+   "url": "https://dados.gov.pt/datasets/estacionamento-aml",
+   "date": "2026-11-23",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-gov",
+    "geoportal-tmlmobilidade-pt",
+    "municipios",
+    "portugal",
+    "tml"
+   ],
+   "topics": [
+    "mobility",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:59Z",
+   "first_seen": "2026-12-02T12:53:59Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/estacionamento-aml",
+   "content": "O presente tema reúne e caracteriza a oferta de estacionamento existente nos 18 municípios que compõem a Área Metropolitana de Lisboa (AML), constituindo uma componente essencial para a avaliação integrada das condições de acessibilidade e mobilidade urbana no contexto metropolitano. A informação foi fornecida diretamente pelos municípios da AML e posteriormente tratada, harmonizada e estruturada pela Transportes Metropolitanos de Lisboa (TML) no âmbito da elaboração do Plano Metropolitano de Mobilidade Urbana Sustentável (PMMUS). O tema apresenta-se sob formato vetorial poligonal, representando as áreas territoriais dos municípios, e inclui atributos relativos à capacidade e tipologia de estacionamento disponível A representação espacial foi elaborada através de ferramentas de análise espacial e categorização temática, aplicando-se uma rule-based expression com gradiente de cor, que permite distinguir visualmente os municípios com maior ou menor número de licenças de táxi, facilitando a interpretação dos níveis de oferta no território. A informação foi obtida a partir do portal dados.gov, tendo como entidades produtoras os municípios da AML, e posteriormente harmonizada e integrada pela Transportes Metropolitanos de Lisboa (TML) no âmbito do Plano Metropolitano de Mobilidade Urbana Sustentável (PMMUS), assegurando a uniformização estrutural e espacial dos dados. A categorização visual foi efetuada com base num gradiente de cor, representando os níveis de oferta de estacionamento — do menor ao maior número de lugares — permitindo uma leitura comparativa entre os diferentes municípios. Esta camada constitui um instrumento de análise estratégica para o planeamento da mobilidade e gestão do espaço público, permitindo identificar zonas com défice ou excesso de capacidade de estacionamento, apoiar políticas de intermodalidade e contribuir para a definição de soluções sustentáveis de estacionamento urbano e de interface com os transportes públicos.",
+   "facts": [
+    [
+     "Estacionamento amL",
+     "published_by",
+     "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+     "https://dados.gov.pt/datasets/estacionamento-aml"
+    ],
+    [
+     "Estacionamento amL",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/estacionamento-aml"
+    ],
+    [
+     "Estacionamento amL",
+     "last_modified",
+     "2026-11-23",
+     "https://dados.gov.pt/datasets/estacionamento-aml"
+    ]
+   ]
+  },
+  {
+   "id": "9bbb9add1d0a2ecd",
+   "title": "Rede Ciclável",
+   "url": "https://dados.gov.pt/datasets/rede-ciclavel-2",
+   "date": "2026-11-23",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-gov",
+    "geoportal-tmlmobilidade-pt",
+    "municipios",
+    "portugal",
+    "tml"
+   ],
+   "topics": [
+    "tech",
+    "mobility",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:13Z",
+   "first_seen": "2026-12-02T12:54:13Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/rede-ciclavel-2",
+   "content": "O presente conjunto de dados representa a rede ciclável existente na Área Metropolitana de Lisboa (AML), reunindo a informação proveniente dos 18 municípios que a compõem. O tema foi desenvolvido no âmbito da elaboração do Plano Metropolitano de Mobilidade Urbana Sustentável (PMMUS) e integra-se na Infraestrutura de Dados Espaciais (IDE) da Transportes Metropolitanos de Lisboa (TML). A informação teve origem em múltiplas fontes municipais e foi alvo de um processo de harmonização e integração espacial rigoroso, que permitiu consolidar num único tema a rede ciclável actualmente existente na AML. O procedimento envolveu a análise comparativa e crítica de diversos dados geográficos fornecidas pelos municípios, identificando os atributos comuns, validando a coerência geométrica e topológica das infraestruturas e garantindo a consistência semântica e descritiva dos dados. O resultado final traduz-se num unico tema geográfico unificado, que representa a totalidade da rede ciclável metropolitana, distinguindo os diferentes tipos de vias cicláveis, os níveis de continuidade entre municípios. Este conjunto de dados constitui um elemento estruturante do sistema metropolitano de mobilidade, permitindo apoiar o planeamento, a monitorização e a promoção de políticas de deslocação sustentável.",
+   "facts": [
+    [
+     "Rede Ciclável",
+     "published_by",
+     "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+     "https://dados.gov.pt/datasets/rede-ciclavel-2"
+    ],
+    [
+     "Rede Ciclável",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/rede-ciclavel-2"
+    ],
+    [
+     "Rede Ciclável",
+     "last_modified",
+     "2026-11-23",
+     "https://dados.gov.pt/datasets/rede-ciclavel-2"
+    ]
+   ]
+  },
+  {
+   "id": "d544c51fa167ab2b",
+   "title": "Paragens Carris Metropolitana",
+   "url": "https://dados.gov.pt/datasets/paragens-carris-metropolitana",
+   "date": "2026-11-23",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-gov",
+    "geoportal-tmlmobilidade-pt",
+    "municipios",
+    "portugal",
+    "tml"
+   ],
+   "topics": [
+    "tech",
+    "mobility",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:11Z",
+   "first_seen": "2026-12-02T12:54:11Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.; read 2026-12-02; source https://dados.gov.pt/datasets/paragens-carris-metropolitana",
+   "content": "O conjunto de dados corresponde à localização geográfica e identificação das paragens da rede da Carris Metropolitana, abrangendo os 18 municípios da Área Metropolitana de Lisboa (AML). A informação original encontra-se em formato GTFS (General Transit Feed Specification) e foi transposta para uma base de dados PostgreSQL/PostGIS no âmbito do projeto de desenvolvimento da Infraestrutura de Dados Espaciais (IDE) da Transportes Metropolitanos de Lisboa (TML). A disponibilização desta informação é da responsabilidade do Departamento de Gestão de Contratos (DgC) da TML, assegurando a sua atualização e coerência no contexto da gestão e planeamento da rede de transportes públicos rodoviários metropolitanos.",
+   "facts": [
+    [
+     "Paragens Carris Metropolitana",
+     "published_by",
+     "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+     "https://dados.gov.pt/datasets/paragens-carris-metropolitana"
+    ],
+    [
+     "Paragens Carris Metropolitana",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/paragens-carris-metropolitana"
+    ],
+    [
+     "Paragens Carris Metropolitana",
+     "last_modified",
+     "2026-11-23",
+     "https://dados.gov.pt/datasets/paragens-carris-metropolitana"
+    ]
+   ]
+  }
+ ]
+}

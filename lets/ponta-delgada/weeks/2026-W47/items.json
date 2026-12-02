@@ -1,0 +1,76 @@
+{
+ "town": "ponta-delgada",
+ "week": "2026-W47",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "e31cb3f0ca1dad6d",
+   "title": "Modelo Batimétrico - Ponta Delgada",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+   "date": "2026-11-16",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "altimetria-batimetria",
+    "altitude",
+    "bathymetric-model",
+    "bathymetry",
+    "batimetria",
+    "depth",
+    "elevation",
+    "geomorfologia-marinha",
+    "hidrografia",
+    "hvd",
+    "hydrographic-survey",
+    "ih",
+    "infocoverageaccessservice",
+    "infomapaccessservice",
+    "informacao-geocientifica",
+    "levantamento-hidrografico",
+    "local",
+    "marine-assessment-units-marine-strategy-framework-directive",
+    "modelo-batimetrico",
+    "nodc-pt",
+    "observacao-da-terra-e-do-ambiente",
+    "profundidade",
+    "regular-depth-grid",
+    "snig-dgterritorio-gov-pt"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:22Z",
+   "first_seen": "2026-12-02T12:54:22Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+   "content": "Modelo batimétrico construído com base na informação de sondagem do Instituto Hidrográfico (IH).\nAno(s): 2008\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.",
+   "facts": [
+    [
+     "Modelo Batimétrico - Ponta Delgada",
+     "published_by",
+     "Instituto Hidrográfico",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada"
+    ],
+    [
+     "Modelo Batimétrico - Ponta Delgada",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada"
+    ],
+    [
+     "Modelo Batimétrico - Ponta Delgada",
+     "last_modified",
+     "2026-11-16",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada"
+    ]
+   ]
+  }
+ ]
+}

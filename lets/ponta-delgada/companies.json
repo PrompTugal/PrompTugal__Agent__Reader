@@ -1,0 +1,203 @@
+{
+ "town": "ponta-delgada",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Clube Naval de Ponta Delgada",
+   "wikidata": "https://www.wikidata.org/entity/Q17318704",
+   "website": "http://www.cnpdl.pt/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q17318704",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Clube Kairós",
+   "wikidata": "https://www.wikidata.org/entity/Q110818704",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q110818704",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Jardim António Borges",
+   "wikidata": "https://www.wikidata.org/entity/Q10305456",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10305456",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Estação Sísmica de Ponta Delgada",
+   "wikidata": "https://www.wikidata.org/entity/Q118523903",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q118523903",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Antero de Quental",
+   "wikidata": "https://www.wikidata.org/entity/Q10274414",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274414",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia das Artes dos Açores",
+   "wikidata": "https://www.wikidata.org/entity/Q62523026",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q62523026",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Filarmónica União Musical Nossa Senhora da Saúde",
+   "wikidata": "https://www.wikidata.org/entity/Q105528888",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105528888",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica Lira Nossa Senhora da Estrela",
+   "wikidata": "https://www.wikidata.org/entity/Q105450376",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105450376",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica Minerva dos Ginetes",
+   "wikidata": "https://www.wikidata.org/entity/Q105450735",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105450735",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Recreativa Filarmónica Nossa Senhora dos Remédios",
+   "wikidata": "https://www.wikidata.org/entity/Q105492198",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105492198",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica Lira Nossa Senhora Oliveira",
+   "wikidata": "https://www.wikidata.org/entity/Q105426904",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105426904",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda União dos Amigos",
+   "wikidata": "https://www.wikidata.org/entity/Q105433855",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105433855",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Recreativa Filarmónica Fundação Brasileira",
+   "wikidata": "https://www.wikidata.org/entity/Q105541243",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105541243",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Harmonia Mosteirense",
+   "wikidata": "https://www.wikidata.org/entity/Q105550859",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105550859",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Nossa Senhora da Luz",
+   "wikidata": "https://www.wikidata.org/entity/Q105424039",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105424039",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

@@ -1,0 +1,649 @@
+{
+ "town": "coimbra",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Active Space Technologies",
+   "wikidata": "https://www.wikidata.org/entity/Q4677531",
+   "website": "http://www.activespacetech.com/",
+   "industry": [
+    "indústria aeroespacial"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q4677531",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Critical Software",
+   "wikidata": "https://www.wikidata.org/entity/Q5186680",
+   "website": "http://www.criticalsoftware.com/",
+   "industry": [
+    "indústria de software"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5186680",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Académica de Coimbra hóckey a patíns",
+   "wikidata": "https://www.wikidata.org/entity/Q12383888",
+   "website": "https://academica.pt/orgaos/seccoes-desportivas/seccao-de-patinagem/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q12383888",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Livraria Almedina",
+   "wikidata": "https://www.wikidata.org/entity/Q135238263",
+   "website": "https://www.almedina.net/",
+   "industry": [
+    "comércio"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135238263",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Host TugaTech",
+   "wikidata": "https://www.wikidata.org/entity/Q139936313",
+   "website": "https://host.tugatech.com.pt/",
+   "industry": [
+    "alojamento de sites"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139936313",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "ReviraVolta",
+   "wikidata": "https://www.wikidata.org/entity/Q140166435",
+   "website": "https://reviravolta.pt",
+   "industry": [
+    "maid service"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q140166435",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "iOutlet",
+   "wikidata": "https://www.wikidata.org/entity/Q141306528",
+   "website": "https://ioutlet.it/",
+   "industry": [
+    "Restauração",
+    "varejo"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141306528",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "BAD Digital Marketing",
+   "wikidata": "https://www.wikidata.org/entity/Q141474266",
+   "website": "https://www.bdm.pt/",
+   "industry": [
+    "indústria de software"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141474266",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Smart City Concierge",
+   "wikidata": "https://www.wikidata.org/entity/Q141704060",
+   "website": "https://smartcityconcierge.com/",
+   "industry": [
+    "Travel technology",
+    "indústria do turismo"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141704060",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica União Taveirense",
+   "wikidata": "https://www.wikidata.org/entity/Q377365",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q377365",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio de São Bento",
+   "wikidata": "https://www.wikidata.org/entity/Q136309950",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q136309950",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária Central",
+   "wikidata": "https://www.wikidata.org/entity/Q135877226",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135877226",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia de Música de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q104717729",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104717729",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Recreativa e Musical de Ceira",
+   "wikidata": "https://www.wikidata.org/entity/Q104739997",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104739997",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "CELGA-ILTEC",
+   "wikidata": "https://www.wikidata.org/entity/Q18465556",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18465556",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de História da Sociedade e da Cultura",
+   "wikidata": "https://www.wikidata.org/entity/Q18484650",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18484650",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Universitária Vasco da Gama",
+   "wikidata": "https://www.wikidata.org/entity/Q29522874",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29522874",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Jardim Botânico da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q66942450",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66942450",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Laboratório Químico da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q66942863",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66942863",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio das Ordens Militares",
+   "wikidata": "https://www.wikidata.org/entity/Q28678341",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q28678341",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Enfermagem de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q16965873",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q16965873",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Tecnologia da Saúde de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q30282960",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30282960",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Conservatório de Música de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q30263757",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30263757",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Técnico Artístico e Profissional de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q30263833",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30263833",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Universitária das Artes de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q29522856",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29522856",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Magistério Primário e escolas anexas",
+   "wikidata": "https://www.wikidata.org/entity/Q98837585",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q98837585",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior Miguel Torga",
+   "wikidata": "https://www.wikidata.org/entity/Q10302678",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302678",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Contabilidade e Administração de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10302691",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302691",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Economia da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10279432",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279432",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Letras da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10279508",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279508",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q368643",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q368643",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Politécnica de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q2103165",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q2103165",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Coimbra iParque",
+   "wikidata": "https://www.wikidata.org/entity/Q5141521",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5141521",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Engenharia de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10302699",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302699",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Antiga Escola Industrial e Comercial de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q98801399",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q98801399",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Igreja da Graça",
+   "wikidata": "https://www.wikidata.org/entity/Q66942136",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66942136",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Hospitais da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10298332",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10298332",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Ciências e Tecnologia da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10279395",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279395",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "TUMO Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q139497534",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139497534",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu Misto em Coimbra (Escola Secundária de D. Duarte)",
+   "wikidata": "https://www.wikidata.org/entity/Q96623572",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96623572",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Farmácia da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q139883787",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139883787",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Ciências do Desporto e Educação Física",
+   "wikidata": "https://www.wikidata.org/entity/Q139884351",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139884351",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio das Artes",
+   "wikidata": "https://www.wikidata.org/entity/Q10357812",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10357812",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "MARE - Marine and Environmental Sciences Centre",
+   "wikidata": "https://www.wikidata.org/entity/Q134469505",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q134469505",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Investigação Interdisciplinar da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q136458085",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q136458085",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Ciências Nucleares Aplicadas à Saúde",
+   "wikidata": "https://www.wikidata.org/entity/Q139884242",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139884242",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Maior de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q56650348",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q56650348",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Medicina da Universidade de Coimbra",
+   "wikidata": "https://www.wikidata.org/entity/Q10279530",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279530",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

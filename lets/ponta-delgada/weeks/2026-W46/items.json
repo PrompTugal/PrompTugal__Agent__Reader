@@ -1,0 +1,84 @@
+{
+ "town": "ponta-delgada",
+ "week": "2026-W46",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "c5cd1ac290701167",
+   "title": "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "date": "2026-11-11",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "acores",
+    "areas-agricolas-florestais-e-outros-usos",
+    "areas-de-aptidao-balnear",
+    "areas-de-especial-interesse-natural-cultural-e-paisagistico",
+    "areas-edificadas",
+    "areas-edificadas-em-zona-de-risco",
+    "areas-naturais-e-culturais",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "instrumentos-de-gestao-territorial",
+    "local",
+    "localizacao",
+    "mapas-de-base-coberturas-aereas-imagens-de-satelite",
+    "ocupacao-do-solo",
+    "ordenamento-do-territorio",
+    "orla-costeira",
+    "outra-cartografia",
+    "peot",
+    "planeamento-e-cadastro",
+    "planos-de-ordenamento-da-orla-costeira",
+    "planos-especiais-de-ordenamento-do-territorio",
+    "pooc-sao-miguel",
+    "portugal",
+    "raa",
+    "sao-miguel",
+    "snig-dgterritorio-gov-pt",
+    "solo",
+    "sraa-gra",
+    "zona-a",
+    "zona-b",
+    "zonas-de-gestao-restricao-regulamentacao-e-unidades-de-referencia",
+    "zonas-de-risco-natural"
+   ],
+   "topics": [
+    "environment",
+    "culture",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:24Z",
+   "first_seen": "2026-12-02T12:54:24Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional da Agricultura e Alimentação / Governo dos Açores; read 2026-12-02; source https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "content": "Alteração do Plano de Ordenamento da Orla Costeira (POOC) da Ilha de São Miguel, publicada através do Decreto Regulamentar Regional n.º 9/2025/A, de 20 de fevereiro. A área de intervenção do Plano de Ordenamento da Orla Costeira da Ilha de São Miguel inclui a faixa costeira da ilha de São Miguel, abrangendo os municípios de Ponta Delgada, Lagoa, Vila Franca do Campo, Ribeira Grande, Povoação e Nordeste.",
+   "facts": [
+    [
+     "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+     "published_by",
+     "Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+     "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+     "last_modified",
+     "2026-11-11",
+     "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "town": "vila-real",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Vila%20Real%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:54Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 196,
+   "sha256": "b01092c89a93ebfc9efa8dbb5d43c37b91332d9a9829ef89d3a313941eccf981",
+   "result": "resolve municipality"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Vila%20Real&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:31Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 218890,
+   "sha256": "6bff2a6e555e54fb17ce3a93fcefb6f85cadcbb498276ba9551139569b3bdafe",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ503856%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:49Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 737,
+   "sha256": "ded0515d65c31c71ca186365f8b07b6ae3f0eaf8b79f12817ac7e4caebe1aa67",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ503856%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:54Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5465,
+   "sha256": "e25beb18254202f6492f8534ef3d958128f20312ba590c729a0f84e78fd103de",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201c90781901de8633272/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:38Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7268,
+   "sha256": "203c93ae2beb25de4ee0e90e837256c7ae8a295a20c851f2162c9afaf8a5c7ba",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Vila%20Real&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:21Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 3223,
+   "sha256": "e55ab9dab3b8b14f54b1f8bbdbaed4e013f9863c21652529d5079090d3d156eb",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Vila%20Real%2C%20Portugal&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:21Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "af41c5fdae7975faa581e922f5a17ae41b1cc536cc37bdc64fc51f922dd6581b",
+   "result": "town article"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "town": "viseu",
+ "week": "2026-W10",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "eaa1aa4142f4196e",
+   "title": "Carta do Regime de Uso do Solo - Viseu",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu",
+   "date": "2026-03-06",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "centro",
+    "crus",
+    "dgt",
+    "igt",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "land-use",
+    "municipal",
+    "ordenamento",
+    "planeamento-e-cadastro",
+    "point",
+    "snig-dgterritorio-gov-pt",
+    "uso-do-solo",
+    "viseu"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:31Z",
+   "first_seen": "2026-12-02T12:54:31Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território; read 2026-12-02; source https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu",
+   "content": "Carta do Regime de Uso do Solo - Viseu. Informação extraída da Planta de Ordenamento do PDM em vigor com aplicação da classificação e qualificação do solo estabelecida no Decreto Regulamentar n.º 15/2015, de 19 de agosto. Gestão efetuada pela DGT.",
+   "facts": [
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "published_by",
+     "Direção-Geral do Território",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ],
+    [
+     "Carta do Regime de Uso do Solo - Viseu",
+     "last_modified",
+     "2026-03-06",
+     "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu"
+    ]
+   ]
+  }
+ ]
+}

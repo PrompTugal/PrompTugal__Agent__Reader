@@ -1,0 +1,52 @@
+{
+ "town": "covilha",
+ "note": "open-licence datasets last modified before 2026, kept out of the weekly folders",
+ "items": [
+  {
+   "id": "6c404ac0c9a1dfc9",
+   "title": "Eixos de Via do Concelho da Covilhã",
+   "url": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+   "date": "2025-10-09",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "eixos-de-via",
+    "vias"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:19Z",
+   "first_seen": "2026-12-02T12:54:19Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Município da Covilhã; read 2026-12-02; source https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+   "content": "Este conjunto de dados contém a representação geográfica dos eixos de via do concelho da Covilhã. Inclui informações sobre a rede viária municipal, como identificação dos segmentos, classificação funcional, extensão e geometria. Os dados destinam-se a apoiar iniciativas de planeamento urbano, mobilidade, gestão territorial e projetos de investigação, estando disponíveis para reutilização no âmbito da política de dados abertos.",
+   "facts": [
+    [
+     "Eixos de Via do Concelho da Covilhã",
+     "published_by",
+     "Município da Covilhã",
+     "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha"
+    ],
+    [
+     "Eixos de Via do Concelho da Covilhã",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha"
+    ],
+    [
+     "Eixos de Via do Concelho da Covilhã",
+     "last_modified",
+     "2025-10-09",
+     "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha"
+    ]
+   ]
+  }
+ ]
+}

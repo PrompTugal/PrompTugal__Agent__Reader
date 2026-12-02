@@ -1,0 +1,126 @@
+{
+ "town": "faro",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Alpha Club",
+   "wikidata": "https://www.wikidata.org/entity/Q29934902",
+   "website": "http://thealphaclub.com",
+   "industry": [
+    "cartão de fidelização"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29934902",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Antiga Escola Normal Primária de Faro",
+   "wikidata": "https://www.wikidata.org/entity/Q66813844",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66813844",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu João de Deus",
+   "wikidata": "https://www.wikidata.org/entity/Q96625673",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96625673",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Filarmónica de Faro",
+   "wikidata": "https://www.wikidata.org/entity/Q104873309",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104873309",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "UATI - Universidade do Algarve para a Terceira Idade",
+   "wikidata": "https://www.wikidata.org/entity/Q90828351",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q90828351",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Investigação em Artes e Comunicação",
+   "wikidata": "https://www.wikidata.org/entity/Q29572084",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29572084",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade do Algarve",
+   "wikidata": "https://www.wikidata.org/entity/Q1972136",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1972136",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Ciências do Mar",
+   "wikidata": "https://www.wikidata.org/entity/Q64346559",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q64346559",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Gestão, Hotelaria e Turismo da Universidade do Algarve",
+   "wikidata": "https://www.wikidata.org/entity/Q135392469",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135392469",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

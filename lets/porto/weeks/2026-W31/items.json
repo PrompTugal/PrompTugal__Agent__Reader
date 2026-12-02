@@ -1,0 +1,51 @@
+{
+ "town": "porto",
+ "week": "2026-W31",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "f1bf106a0b00cab2",
+   "title": "EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos",
+   "url": "https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno",
+   "date": "2026-07-28",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "areas-inundaveis",
+    "oeirasinterativa-oeiras-pt",
+    "periodo-retorno"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:16Z",
+   "first_seen": "2026-12-02T12:52:16Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Câmara Municipal de Oeiras; read 2026-12-02; source https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno",
+   "content": "As plantas das Áreas Inundáveis, por secções, da Ribeira de Porto Salvo para os períodos de retorno de 20, 50, 100 e 500 anos, fazem parte integrante do volume 8 - peças desenhadas do Estudo Hidrológico e Hidráulico (EHH).",
+   "facts": [
+    [
+     "EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos",
+     "published_by",
+     "Câmara Municipal de Oeiras",
+     "https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno"
+    ],
+    [
+     "EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno"
+    ],
+    [
+     "EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos",
+     "last_modified",
+     "2026-07-28",
+     "https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno"
+    ]
+   ]
+  }
+ ]
+}

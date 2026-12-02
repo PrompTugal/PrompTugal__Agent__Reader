@@ -1,0 +1,55 @@
+{
+ "town": "coimbra",
+ "week": "2026-W45",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "68ebae4696f0c62a",
+   "title": "SMTUC SIRI",
+   "url": "https://dados.gov.pt/datasets/smtuc-siri",
+   "date": "2026-11-02",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "realtime",
+    "siri",
+    "smtuc",
+    "transmodal"
+   ],
+   "topics": [
+    "tech",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:52Z",
+   "first_seen": "2026-12-02T12:52:52Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/smtuc-siri",
+   "content": "Bem-vindo à documentação oficial e pontos de acesso para os dados operacionais em tempo real do sistema de transportes públicos dos Serviços Municipalizados de Transportes Urbanos de Coimbra (SMTUC) / AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra).\n\nEste conjunto de dados disponibiliza o estado operacional e os dados de circulação em tempo real, formatados de acordo com a norma europeia SIRI. Concebido para motores de integração de transportes, planeadores de viagem, painéis digitais de informação ao passageiro e aplicações móveis, este serviço fornece visibilidade instantânea sobre a operação da rede urbana.\n\nÂmbito do Conjunto de Dados e Serviços Incluídos\nAtravés destes pontos de acesso (endpoints), os utilizadores e programadores podem aceder às seguintes transmissões de dados em tempo real:\n\n- Horários Estimados (SIRI-ET / Estimated Timetable): Previsões de chegada e partida em tempo real ao nível da paragem, atualizações de atrasos e acompanhamento do progresso das viagens em comparação com a oferta planeada (NeTEx).\n\n- Monitorização de Veículos (SIRI-VM / Vehicle Monitoring): Coordenadas GPS em direto, rumo, linha em operação, estado do serviço e nível de lotação dos veículos em circulação na frota.",
+   "facts": [
+    [
+     "SMTUC SIRI",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/smtuc-siri"
+    ],
+    [
+     "SMTUC SIRI",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/smtuc-siri"
+    ],
+    [
+     "SMTUC SIRI",
+     "last_modified",
+     "2026-11-02",
+     "https://dados.gov.pt/datasets/smtuc-siri"
+    ]
+   ]
+  }
+ ]
+}

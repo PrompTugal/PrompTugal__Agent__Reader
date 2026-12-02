@@ -1,0 +1,123 @@
+{
+ "town": "ponta-delgada",
+ "week": "2026-W35",
+ "count": 2,
+ "tech": 2,
+ "items": [
+  {
+   "id": "51529299c1193ecd",
+   "title": "Ortofotomapas com resolução 10 cm da ilha de São Miguel - 2024 - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa",
+   "date": "2026-08-26",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "acores",
+    "cartografia-oficial",
+    "hvd",
+    "infomapaccessservice",
+    "local",
+    "mapas-de-base-coberturas-aereas-imagens-de-satelite",
+    "observacao-da-terra-e-do-ambiente",
+    "ortofotomapas",
+    "ortoimagens",
+    "raa",
+    "sao-miguel",
+    "snig-dgterritorio-gov-pt",
+    "sraac-gra"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:30Z",
+   "first_seen": "2026-12-02T12:54:30Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ; read 2026-12-02; source https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa",
+   "content": "Cartografia Topográfica de Imagem com 10 cm da ilha de São Miguel, cerca de 550 ortofotomapas com 4 bandas (RGB-IV). Executados a partir de uma cobertura aerofotogramétrica com resolução espacial aproximada de 8 cm (GSD). Esta cobertura foi efetuada nos meses XXXXX do ano 2024. Esta informação encontra-se no Sistema de Referência PTRA08-UTM/ITRF93, fuso 26 (Grupo Oriental), e a referência vertical é o Datum Altimétrico Ponta Delgada (Grupo Oriental do Arquipélago dos Açores).\n\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.",
+   "facts": [
+    [
+     "Ortofotomapas com resolução 10 cm da ilha de São Miguel - 2024 - Região Autónoma dos Açores (RAA)",
+     "published_by",
+     "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Ortofotomapas com resolução 10 cm da ilha de São Miguel - 2024 - Região Autónoma dos Açores (RAA)",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Ortofotomapas com resolução 10 cm da ilha de São Miguel - 2024 - Região Autónoma dos Açores (RAA)",
+     "last_modified",
+     "2026-08-26",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa"
+    ]
+   ]
+  },
+  {
+   "id": "f40d3ade6cc80c76",
+   "title": "Ortofotomapas com resolução 10 cm da área envolvente da Lagoa do Fogo (ilha de São Miguel) - 2021/2024 - Região Autónoma dos Açores",
+   "url": "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores",
+   "date": "2026-08-26",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "acores",
+    "cartografia-oficial",
+    "hvd",
+    "infomapaccessservice",
+    "lagoa-do-fogo",
+    "local",
+    "mapas-de-base-coberturas-aereas-imagens-de-satelite",
+    "observacao-da-terra-e-do-ambiente",
+    "ortofotomapas",
+    "ortoimagens",
+    "raa",
+    "sao-miguel",
+    "snig-dgterritorio-gov-pt",
+    "sraac-gra"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:28Z",
+   "first_seen": "2026-12-02T12:54:28Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ; read 2026-12-02; source https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores",
+   "content": "Cartografia Topográfica de Imagem com 10 cm da ilha da São Miguel, cerca de 14 ortofotomapas com 4 bandas (RGB-IV). Executados a partir de uma cobertura aerofotogramétrica com resolução espacial aproximada de 20 cm (GSD). Esta cobertura foi efetuada no mês de agosto do ano 2021. Esta informação encontra-se no Sistema de Referência PTRA08-UTM/ITRF93, fuso 26 (Grupo Oriental), e a referência vertical é o Datum Altimétrico Ponta Delgada (Grupo Oriental do Arquipélago dos Açores).\n\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.",
+   "facts": [
+    [
+     "Ortofotomapas com resolução 10 cm da área envolvente da Lagoa do Fogo (ilha de São Miguel) - 2021/2024 - Região Autónoma dos Açores",
+     "published_by",
+     "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores"
+    ],
+    [
+     "Ortofotomapas com resolução 10 cm da área envolvente da Lagoa do Fogo (ilha de São Miguel) - 2021/2024 - Região Autónoma dos Açores",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores"
+    ],
+    [
+     "Ortofotomapas com resolução 10 cm da área envolvente da Lagoa do Fogo (ilha de São Miguel) - 2021/2024 - Região Autónoma dos Açores",
+     "last_modified",
+     "2026-08-26",
+     "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores"
+    ]
+   ]
+  }
+ ]
+}

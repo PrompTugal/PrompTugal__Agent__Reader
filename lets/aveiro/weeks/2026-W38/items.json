@@ -1,0 +1,79 @@
+{
+ "town": "aveiro",
+ "week": "2026-W38",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "4e77789f04db7994",
+   "title": "Isobatimetria Costeira",
+   "url": "https://dados.gov.pt/datasets/isobatimetria-costeira",
+   "date": "2026-09-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "altimetria-batimetria",
+    "altitude",
+    "bathymetry",
+    "batimetria",
+    "carta-nautica",
+    "chart-datum",
+    "depth",
+    "geomorfologia-marinha",
+    "hidrografia",
+    "hvd",
+    "ih",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "inspirecore",
+    "isobata",
+    "isobaths",
+    "isobathymetric-lines",
+    "local",
+    "marine-regions-and-units-marine-strategy-framework-directive",
+    "nauthical-chart",
+    "nodc-pt",
+    "observacao-da-terra-e-do-ambiente",
+    "oceanografia",
+    "oceanos",
+    "profundidade",
+    "snig-dgterritorio-gov-pt",
+    "sonda"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:38Z",
+   "first_seen": "2026-12-02T12:52:38Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/isobatimetria-costeira",
+   "content": "Este conjunto de dados contém linhas isobatimétricas extraídas das cartas náuticas costeiras ou de aproximação - escala 1:150000: cartas 24201 a 24206 - de Caminha à Foz do Guadiana.\nAs linhas isobatimétricas representadas a esta escala são: 0, 10, 20, 30, 50, 100, 200, 500, 1000, 2000, 3000 e 4000m.\nLinhas representadas nas últimas edições das cartas náuticas da Série Costeira ou de Aproximação:\n&gt;&gt; 24201 - Caminha a Aveiro;\n&gt;&gt; 24202 - Aveiro a Peniche;\n&gt;&gt; 24203 - Nazaré a Lisboa;\n&gt;&gt; 24204 - Cabo da Roca ao Cabo de Sines;\n&gt;&gt; 24205 - Cabo de Sines a Lagos; e\n&gt;&gt; 24206 - Cabo de S. Vicente à foz do Guadiana.\nOs valores de profundidade são referidos ao Zero Hidrográfico (ZH).\nO ZH é um plano de referência convencionado, situado abaixo do Nível da Maré Astronómica Mais Baixa, ao qual estão referidas as sondas e as linhas isobatimétricas representadas nas cartas náuticas. Em Portugal continental o ZH está estabelecido 2,00 m abaixo do nível médio do mar adotado (NMA) - Cascais 1938.\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público",
+   "facts": [
+    [
+     "Isobatimetria Costeira",
+     "published_by",
+     "Instituto Hidrográfico",
+     "https://dados.gov.pt/datasets/isobatimetria-costeira"
+    ],
+    [
+     "Isobatimetria Costeira",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/isobatimetria-costeira"
+    ],
+    [
+     "Isobatimetria Costeira",
+     "last_modified",
+     "2026-09-18",
+     "https://dados.gov.pt/datasets/isobatimetria-costeira"
+    ]
+   ]
+  }
+ ]
+}

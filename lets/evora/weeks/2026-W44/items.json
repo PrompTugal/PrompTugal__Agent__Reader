@@ -1,0 +1,141 @@
+{
+ "town": "evora",
+ "week": "2026-W44",
+ "count": 3,
+ "tech": 0,
+ "items": [
+  {
+   "id": "6654636fa87f1bbe",
+   "title": "Gestão de resíduos - Recolha de resíduos",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos",
+   "date": "2026-10-28",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "residuos-e-reciclagem"
+   ],
+   "topics": [
+    "environment",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:09Z",
+   "first_seen": "2026-12-02T12:53:09Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos",
+   "content": "<p>O conjunto de dados inclui as quantidades recolhidas nos ecopontos (papel/cartão, plástico/metal e vidro) nos municípios de Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mora, Mourão, Redondo, Reguengos de Monsaraz, Vendas Novas e Vila Viçosa</p>",
+   "facts": [
+    [
+     "Gestão de resíduos - Recolha de resíduos",
+     "published_by",
+     "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos"
+    ],
+    [
+     "Gestão de resíduos - Recolha de resíduos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos"
+    ],
+    [
+     "Gestão de resíduos - Recolha de resíduos",
+     "last_modified",
+     "2026-10-28",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos"
+    ]
+   ]
+  },
+  {
+   "id": "c4e62036c797bc6d",
+   "title": "Gestão de resíduos - contentores e ecopontos",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
+   "date": "2026-10-28",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "residuos-e-reciclagem"
+   ],
+   "topics": [
+    "environment",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:05Z",
+   "first_seen": "2026-12-02T12:53:05Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
+   "content": "O conjunto de dados inclui a localização de ecopontos e contentores (papel/cartão, plástico/metal e vidro) nos municípios de Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mora, Mourão, Redondo, Reguengos de Monsaraz, Vendas Novas e Vila Viçosa",
+   "facts": [
+    [
+     "Gestão de resíduos - contentores e ecopontos",
+     "published_by",
+     "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos"
+    ],
+    [
+     "Gestão de resíduos - contentores e ecopontos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos"
+    ],
+    [
+     "Gestão de resíduos - contentores e ecopontos",
+     "last_modified",
+     "2026-10-28",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos"
+    ]
+   ]
+  },
+  {
+   "id": "fb7c057aaac8e331",
+   "title": "Gestão de resíduos - Níveis de enchimento",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
+   "date": "2026-10-28",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "reciclagem",
+    "residuos"
+   ],
+   "topics": [
+    "environment",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:07Z",
+   "first_seen": "2026-12-02T12:53:07Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM; read 2026-12-02; source https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
+   "content": "O conjunto de dados inclui os níveis de enchimento dos ecopontos (papel/cartão, plástico/metal e vidro) nos municípios de Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mora, Mourão, Redondo, Reguengos de Monsaraz, Vendas Novas e Vila Viçosa",
+   "facts": [
+    [
+     "Gestão de resíduos - Níveis de enchimento",
+     "published_by",
+     "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento"
+    ],
+    [
+     "Gestão de resíduos - Níveis de enchimento",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento"
+    ],
+    [
+     "Gestão de resíduos - Níveis de enchimento",
+     "last_modified",
+     "2026-10-28",
+     "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "town": "coimbra",
+ "week": "2026-W37",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "7daa6c193d94cf4d",
+   "title": "Teatro em Portugal: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "date": "2026-09-10",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arquivo-da-web",
+    "encenadores",
+    "equipamentos-culturais",
+    "teatro",
+    "websites"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "education",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:54Z",
+   "first_seen": "2026-12-02T12:52:54Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Arquivo.pt - pesquise páginas do passado; read 2026-12-02; source https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "content": "<p>Este conjunto de dados identifica as entidades relacionadas com o teatro em Portugal e os seus websites, fornecendo um link para o histórico preservado no <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a>. </p><p>Veja a <a rel=\"noopener noreferrer nofollow\" href=\"https://sobre.arquivo.pt/pt/colabore/conjuntos-de-dados-para-investigacao/estrutura-de-dados-para-as-listas-tematicas-de-websites-do-arquivo-pt/\"><strong>estrutura de dados</strong></a>.</p><p>A criação de listas de websites do teatro em Portugal tem por objetivo dar visibilidade ao surpreendente acervo temático que se encontra preservado no Arquivo.pt. Além disso, é útil para verificar o seu estado de preservação. Espera-se também que os conteúdos temáticos do teatro sejam úteis para a pesquisa e a investigação. </p><p>As listas deste conjunto são as seguintes: </p><ul><li><p>Diretório — Centro de Dramaturgia da Universidade de Coimbra; </p></li><li><p>Companhias de teatro ativas — resultado de pesquisa genérica na Web; </p></li><li><p>Festivais de teatro — resultado de pesquisa genérica na Web</p></li><li><p>Instituições de Ensino Superior e Investigação para o Teatro; </p></li><li><p>Companhias de teatro em Portugal — lista da Wikipédia; </p></li><li><p>Espaços — lista de equipamentos credenciados — RTCP, Rede de Teatros e Cineteatros Portugueses, e outros; </p></li><li><p>Encenadores em Portugal (lista de nomes para pesquisa de conteúdos web relacionados) — lista da Wikipédia.</p></li></ul><p></p><p><strong>Fontes: </strong></p><ul><li><p>Centro de Dramaturgia, Universidade de Coimbra, Companhias profissionais de teatro em Portugal (1974-) <a rel=\"noopener noreferrer nofollow\" href=\"https://www.uc.pt/org/centrodramaturgia/10/\">https://www.uc.pt/org/centrodramaturgia/10/</a>;   <a rel=\"noopener noreferrer nofollow\" href=\"https://arquivo.pt/wayback/20200309081429/http://www.uc.pt/org/centrodramaturgia/10/\">https://arquivo.pt/wayback/20200309081429/http://www.uc.pt/org/centrodramaturgia/10/</a>; </p></li><li><p>Programadores. <a rel=\"noopener noreferrer nofollow\" href=\"https://www.dgartes.gov.pt/sites/default/files/RTCP_direcaoartistica_programacao_2025.pdf\">https://www.dgartes.gov.pt/sites/default/files/RTCP_direcaoartistica_programacao_2025.pdf</a> </p></li><li><p>Rede de teatros e cineteatros portugueses: <a rel=\"noopener noreferrer nofollow\" href=\"https://www.rtcp.pt/pt/espacos/\">https://www.rtcp.pt/pt/espacos/</a> </p></li><li><p>Wikipedia, Teatro de Portugal: <a rel=\"noopener noreferrer nofollow\" href=\"https://pt.wikipedia.org/wiki/Categoria:Teatros_de_Portugal\">https://pt.wikipedia.org/wiki/Categoria:Teatros_de_Portugal</a> </p></li><li><p>Wikipedia, Companhias de teatro em Portugal: <a rel=\"noopener noreferrer nofollow\" href=\"https://pt.wikipedia.org/wiki/Categoria:Companhias_de_teatro_de_Portugal\">https://pt.wikipedia.org/wiki/Categoria:Companhias_de_teatro_de_Portugal</a>  </p></li></ul><p></p>",
+   "facts": [
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "published_by",
+     "Arquivo.pt - pesquise páginas do passado",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ],
+    [
+     "Teatro em Portugal: websites e histórico no Arquivo.pt",
+     "last_modified",
+     "2026-09-10",
+     "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "town": "viseu",
+ "week": "2026-W33",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "779f162d30f4101a",
+   "title": "Dados relacionados com Criptomoedas  (Maio 2022)",
+   "url": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+   "date": "2026-08-13",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arquivo-da-web",
+    "arquivo-pt",
+    "bitcoin",
+    "blockchain",
+    "btc",
+    "coingecko",
+    "coinmarketcap",
+    "criptomoeda",
+    "crypto",
+    "cryptocurrencies",
+    "cryptocurrency",
+    "eth",
+    "inovacao",
+    "investigacao",
+    "nft",
+    "opeansea",
+    "preservacao-digital"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:33Z",
+   "first_seen": "2026-12-02T12:54:33Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Arquivo.pt - pesquise páginas do passado; read 2026-12-02; source https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+   "content": "<p>Este conjunto contém dados sobre cripto moedas e seus websites para quem pretender explorar o conjunto completo, constituído por milhares de website. Há também uma seleção de 150 websites para efeitos demonstrativos.</p><p>A coleção especial sobre websites de cripto moedas foi feita pelo <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a> com o propósito de abranger um tema que marcante nos últimos anos.</p><p>Esta iniciativa do <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a> foi apresentada nas Jornadas da FCCN de 2022, no Instituto Politécnico de Viseu, por Pedro Gomes, encarregado das recolhas do <a rel=\"noopener noreferrer nofollow\" href=\"http://Arquivo.pt\">Arquivo.pt</a>.</p><p>Saber mais: <a rel=\"noopener noreferrer nofollow\" href=\"https://sobre.arquivo.pt/pt/criptomoedas-e-preservacao-da-web-nos-15-anos-do-arquivo-pt-em-viseu/\">https://sobre.arquivo.pt/pt/criptomoedas-e-preservacao-da-web-nos-15-anos-do-arquivo-pt-em-viseu/</a></p><h2>Dados disponíveis</h2><p>Datasets contendo a listagem das moedas presentes no site Coingecko.com. Este dataset for gerado em Maio de 2022 através da [Coingecko API](https://www.coingecko.com/en/api) e contém as seguintes informações: ID (o ID da moeda dentro do ecossistema do coingecko.com) </p><h3>Coingecko.com</h3><ul><li><p>Name (Nome da moeda)</p></li><li><p>Symbol (Símbolo da moeda) </p></li><li><p>URLs_HomePage (Website(s) de cada moedas) </p></li><li><p>Categories (Categorias em que a moeda se enquadra) </p></li><li><p>Platforms (Plataformas em que a moeda se enquadra) </p></li><li><p>Github (Link para o Github, caso exista) </p></li><li><p>Twitter (Link para o Twitter, caso exista) </p></li><li><p>Facebook (Link para o Facebook, caso exista) </p></li><li><p>Reddit (Link para o Reddit, caso exista) </p></li><li><p>Archived_URLs_Homepage (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Github (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Twitter (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Facebook (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Reddit (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li></ul><h3>Coinmarketcap.com </h3><p>Datasets contendo a listagem das moedas presentes no site Coinmarketcap.com. Este dataset foi gerado em Maio de 2022 através da [Coinmarketcap API](https://coinmarketcap.com/api) e contém as seguintes informações: </p><ul><li><p>ID (o ID da moeda dentro do ecossistema do coinmarketcap.com) </p></li><li><p>Name (Nome da moeda) </p></li><li><p>Symbol (Símbolo da moeda) </p></li><li><p>Description (Descrição do projecto) Logo (Logo do projecto) </p></li><li><p>Date_Added (Data quando o projecto foi adicionado) </p></li><li><p>Date_Lauched (Data quando o projecto foi lançado) </p></li><li><p>URLs_HomePage (Website(s) de cada moedas) </p></li><li><p>Categories (Categorias em que a moeda se enquadra) </p></li><li><p>Contract_Address (O \"Contract Adress\" do projecto dentro da Blockchain) </p></li><li><p>Platforms (Plataformas em que a moeda se enquadra) Github (Link para o Github, caso exista) </p></li><li><p>Twitter (Link para o Twitter, caso exista) Facebook (Link para o Facebook, caso exista) </p></li><li><p>Reddit (Link para o Reddit, caso exista) Archived_URLs_Homepage (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Github (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) Archived_Twitter (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Facebook (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Reddit (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li></ul><h3>Opeansea.io</h3><p>Dataset contendo a listagem dos activos presentes no site Opeansea.io. Este dataset foi gerado em Maio 2022 através da [Opeansea API](https://docs.opensea.io/reference/api-overview) e contém as seguintes informações: </p><ul><li><p>Name (Nome da coleção) </p></li><li><p>Created_date (Data da criação) URLs_Homepage (Website(s) de cada coleção) </p></li><li><p>Banner Image (Banner do URL) </p></li><li><p>Description (Descrição da coleção) </p></li><li><p>Discord (Link para o Discord, caso exista) Image (Link para o Image, caso exista) </p></li><li><p>Telegram (Link para o Telegram, caso exista) Instagram (Link para o Instagram, caso exista) Archived_URLs_Homepage (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) Archived_Discord (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li><li><p>Archived_Telegram (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) Archived_Instagram (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li></ul><h3>Donated Seeds </h3><p>Dataset contendo a listagem webistes doados. Este dataset foi gerado em Fevereiro 2022 e contém as seguintes informações: </p><ul><li><p>URL (URL doado) Label (Nota relacionada com o conteúdo do URL, caso exista) </p></li><li><p>Archived_URL (Link com a versão preservada pelo [Arquivo.pt](https://arquivo.pt/)) </p></li></ul><p>Estas listagens requerem revisão, pois os sites mudam mais depressa do que as instituições que os publicam. O dataset foi descarregado em Maio de 2022. </p><p>Pode aceder a versão [Google Sheet](https://docs.google.com/spreadsheets/d/1r3rS3KwpalJI1qjftUQweEAwo_ZFGTDQlnCK5dgxbkA/edit?usp=sharing) </p><p></p><h2>English simplified version</h2><h3>Coingecko.com </h3><p>Datasets containing the listing of coins present on the coingecko.com website. This dataset was generated in May 2022 via Coingecko API (<a rel=\"noopener noreferrer nofollow\" href=\"https://www.coingecko.com/en/api\">https://www.coingecko.com/en/api</a>) </p><h3>Coinmarketcap.com </h3><p>Datasets containing the listing of coins present on the coinmarketcap.com website. This dataset was generated in May 2022 via Coinmarketcap API (https://coinmarketcap.com/api). </p><h3>Opeansea.io</h3><p>Dataset containing a listing of the assets present on the Opeansea.io website. This dataset was generated in May 2022 via the Opeansea API (https://docs.opensea.io/reference/api-overview). </p><h3>Donated Seeds</h3><p>Dataset containing the listing of donated webistes. This dataset was generated in May 2022. These listings require revision. You can acesss [Google Sheet](https://docs.google.com/spreadsheets/d/1r3rS3KwpalJI1qjftUQweEAwo_ZFGTDQlnCK5dgxbkA/edit?usp=sharing)</p>",
+   "facts": [
+    [
+     "Dados relacionados com Criptomoedas  (Maio 2022)",
+     "published_by",
+     "Arquivo.pt - pesquise páginas do passado",
+     "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022"
+    ],
+    [
+     "Dados relacionados com Criptomoedas  (Maio 2022)",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022"
+    ],
+    [
+     "Dados relacionados com Criptomoedas  (Maio 2022)",
+     "last_modified",
+     "2026-08-13",
+     "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022"
+    ]
+   ]
+  }
+ ]
+}

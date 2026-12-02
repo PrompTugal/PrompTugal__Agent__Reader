@@ -1,0 +1,95 @@
+{
+ "town": "evora",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ179948%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:52Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 647,
+   "sha256": "1b5fc4943a62e4733951509e3ad80a4e07fee81fe5bfc2ad3568f45af0ca67fc",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ179948%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:58Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5009,
+   "sha256": "bbab15ec55d9bb1cbb297a8213b1024bd72967160c250ed3b543c2ca97a8262f",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=%C3%89vora&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:15Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 30701,
+   "sha256": "707c37711bc5fc7eee731d0195bda461d6365de0ec6d4c057c3264e9c283fa29",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d202120781901de9633289/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:04Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7292,
+   "sha256": "4991c1319819958c3e16822d11fde18dd64e944ad27a8c04ae44b0eb1af7e452",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68f8b4fb3931d355f20592f3/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:05Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7855,
+   "sha256": "a663dc1f44a01a4f0baf81bda8733fba7f669a8d42f84f305a074d3473098642",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6abe87adf25c54149efb608e/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:07Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7566,
+   "sha256": "38bc6f0fc18a5230ad22e5ef580b6c3a84b0ba9786632c59485fe4392121b11c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68f8b714bdff32a7cc0592f3/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:09Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7888,
+   "sha256": "abb828098d064238537cc32fc43b5e3a72c74b841846846c78cee4df50767c6b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=%C3%89vora&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:34Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "b45b1db51f9363e9c67c3b29c678680624680cc10b021e4be6160857ac30eab0",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=%C3%89vora&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:34Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "bbe38257178aea5a009d1ccec706c350411419700b6f5bb9990e2f9071b57571",
+   "result": "town article"
+  }
+ ]
+}

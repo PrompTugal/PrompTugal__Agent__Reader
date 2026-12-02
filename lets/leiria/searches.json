@@ -1,0 +1,85 @@
+{
+ "town": "leiria",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Leiria%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:49Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 196,
+   "sha256": "bda8754857e934d2a5988ec11031fd1a725c2dc754194c9b90daf519af099937",
+   "result": "resolve municipality"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Leiria&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:30Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 28954,
+   "sha256": "bdcdf13a771ee57e3b6c8a990028242509e4ca75ae7db70878e876a5693626a0",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ206933%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:37Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 2264,
+   "sha256": "7d2cf1ab9ae703bc4baad2e280cc962db346f6bfef885963f598357f8272b936",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ206933%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:42Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13243,
+   "sha256": "9ce446823a3a932fd3e6384adbb14ee45c1cde8bd86dec1c84bf4120181efa8d",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201670781901deb63324c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:35Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7627,
+   "sha256": "ab0c50541f96672b3db479cc7a68e0ac222cc02e73dcdb9f586729891d2880c1",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/61044516078190824c49105a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:36Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 15901,
+   "sha256": "bc521efb6ddf784745556c632ddb57a7f2354fb1d826a2c30a22d5c151036958",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Leiria&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:15Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "3bc6f39fd430a9bcef6491fe59081eaf10f1758a7ee0e094f340f91b5d96427a",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Leiria&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:16Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 21203,
+   "sha256": "bbd12147c30a8f79f52f225fc25dcb6b4de887568c6fbc9c6a46259949df6eea",
+   "result": "town article"
+  }
+ ]
+}

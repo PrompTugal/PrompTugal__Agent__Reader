@@ -1,0 +1,243 @@
+{
+ "town": "coimbra",
+ "week": "2026-W43",
+ "count": 5,
+ "tech": 5,
+ "items": [
+  {
+   "id": "4905d2facfb7adf9",
+   "title": "Transportes Urbanos de Coimbra NETEX",
+   "url": "https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex",
+   "date": "2026-10-24",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "mobilidade",
+    "transportes"
+   ],
+   "topics": [
+    "tech",
+    "education",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:43Z",
+   "first_seen": "2026-12-02T12:52:43Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex",
+   "content": "Bem-vindo à documentação oficial dos endpoints de acesso aos dados de operação dos Transportes Urbanos de Coimbra (SMTUC). Esta interface foi desenhada para fornecer acesso estruturado, fiável e atualizado a toda a informação pública relativa à rede municipal de transportes.\n\nCom o objetivo de promover a intermobilidade, a transparência e o desenvolvimento de soluções tecnológicas inovadoras, todos os dados são disponibilizados utilizando a norma europeia NeTEx (Network Timetable Exchange). Este formato standard garante uma total interoperabilidade com outras plataformas de transportes, facilitando a integração por parte de programadores, investigadores e operadores de Mobility as a Service (MaaS).\n\nO que é possível consultar nestes Endpoints?\nA nossa API permite a extração de dados detalhados e multidimensionais sobre o funcionamento da rede. Através destes endpoints, os utilizadores podem aceder a:\n\nRede de Paragens:\n\nLocalização geográfica exata (coordenadas GPS) de todas as paragens físicas da rede.\n\nNomes, códigos identificativos e detalhes sobre as infraestruturas de apoio e acessibilidade de cada paragem.\n\nHorários e Frequências:\n\nTempos de partida e de chegada previstos para cada paragem.\n\nCalendários de operação detalhados, incluindo distinções entre dias úteis, fins de semana, feriados e períodos de exceção (ex: horários escolares vs. não escolares) ou restrição.",
+   "facts": [
+    [
+     "Transportes Urbanos de Coimbra NETEX",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex"
+    ],
+    [
+     "Transportes Urbanos de Coimbra NETEX",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex"
+    ],
+    [
+     "Transportes Urbanos de Coimbra NETEX",
+     "last_modified",
+     "2026-10-24",
+     "https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex"
+    ]
+   ]
+  },
+  {
+   "id": "5e25482cc5ec2538",
+   "title": "Intervenções",
+   "url": "https://dados.gov.pt/datasets/intervencoes",
+   "date": "2026-10-24",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "intervencoes",
+    "metro",
+    "sit",
+    "smtuc"
+   ],
+   "topics": [
+    "tech",
+    "mobility",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:48Z",
+   "first_seen": "2026-12-02T12:52:48Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/intervencoes",
+   "content": "Bem-vindo à documentação oficial e pontos de acesso do conjunto de dados relativo a Intervenções e Obras na Infraestrutura de Transportes da Região de Coimbra. Este conjunto de dados centraliza as ocorrências, condicionamentos, obras programadas e manutenções com impacto na rede viária, paragens, interfaces e infraestrutura de suporte aos transportes públicos.\n\nA estrutura deste serviço segue rigorosamente o modelo e os requisitos definidos no perfil Asset Intervention da Matriz Nacional de Dados (CNMD), garantindo a interoperabilidade a nível nacional para a gestão e divulgação do impacto na mobilidade.\n\nÂmbito do Conjunto de Dados e Endpoints Disponíveis\nPara responder às especificidades operacionais e de gestão de cada concessionário/operador da região, o dataset disponibiliza 3 endpoints dedicados, cada um cobrindo as intervenções na infraestrutura sob a alçada ou com impacto na operação de cada operador:\n\n- Endpoint SMTUC (Coimbra Urbana):\nDisponibiliza as intervenções, cortes de via, condicionamentos de paragens e obras na rede urbana de autocarros e troleocarros gerida pelos SMTUC.\n\n- Endpoint Metro Mondego (Sistema de Mobilidade do Mondego):\nInforma sobre intervenções na infraestrutura canalizada do Metrobus (SMM), estaleiros de obra, condicionamentos de vias afetas e manutenção em estações/paragens.\n\n- Endpoint SIT:\nAgrega as intervenções com impacto nas linhas interurbanas e regionais que servem a ligação aos restantes municípios da Região de Coimbra.",
+   "facts": [
+    [
+     "Intervenções",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/intervencoes"
+    ],
+    [
+     "Intervenções",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/intervencoes"
+    ],
+    [
+     "Intervenções",
+     "last_modified",
+     "2026-10-24",
+     "https://dados.gov.pt/datasets/intervencoes"
+    ]
+   ]
+  },
+  {
+   "id": "6c6bbaf5c8f61a0c",
+   "title": "Ocorrências",
+   "url": "https://dados.gov.pt/datasets/ocorrencias-1",
+   "date": "2026-10-24",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "metro",
+    "ocorrencias",
+    "sit",
+    "smtuc"
+   ],
+   "topics": [
+    "tech",
+    "culture",
+    "mobility",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:49Z",
+   "first_seen": "2026-12-02T12:52:49Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/ocorrencias-1",
+   "content": "Bem-vindo à documentação oficial e pontos de acesso do conjunto de dados relativo a Ocorrências, Incidentes Operacionais e Anomalias em Tempo Real na rede de transportes públicos da Região de Coimbra. Este conjunto de dados disponibiliza o registo de eventos imprevistos que afetam pontualmente a operação regular, como acidentes, avarias de veículos, vias obstruídas, condicionamentos policial/emergência ou manifestações.\n\nA estrutura segue o perfil de Ocorrências / Situational Events alinhado com as diretrizes da Matriz Nacional de Dados (CNMD), permitindo a integração direta em sistemas de gestão de tráfego, plataformas de informação ao passageiro e centrais de emergência.\n\nÂmbito do Conjunto de Dados e Endpoints Disponíveis\nPara garantir o acompanhamento em tempo útil dos eventos que impactam a mobilidade na região, o dataset disponibiliza 3 endpoints dedicados, um para cada operador da rede:\n\n- Endpoint SMTUC (Rede Urbana de Coimbra):\nRegista ocorrências em tempo real na rede dos SMTUC (autocarros e troleocarros), tais como avarias em frota, atrasos significativos por trânsito local, desvios de emergência ou supressão temporária de viagens.\n\n- Endpoint Metro Mondego (Sistema de Mobilidade do Mondego):\nInforma sobre incidentes operacionais ao longo do canal exclusivo do Metrobus (SMM), obstruções em intersecções/cruzamentos, alertas em estações ou paragens técnicas de veículos.\n\n- Endpoint SIT:\nCentraliza os eventos e incidentes com impacto nas carreiras interurbanas e regionais que ligam Coimbra aos restantes municípios.",
+   "facts": [
+    [
+     "Ocorrências",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/ocorrencias-1"
+    ],
+    [
+     "Ocorrências",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/ocorrencias-1"
+    ],
+    [
+     "Ocorrências",
+     "last_modified",
+     "2026-10-24",
+     "https://dados.gov.pt/datasets/ocorrencias-1"
+    ]
+   ]
+  },
+  {
+   "id": "9c63dcf24398230b",
+   "title": "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+   "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "date": "2026-10-24",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "mobilidade",
+    "transportes"
+   ],
+   "topics": [
+    "tech",
+    "education",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:56Z",
+   "first_seen": "2026-12-02T12:52:56Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "content": "Bem-vindo à documentação oficial dos endpoints de acesso aos dados de operação do SIT, Sistema Intermunicipal de Transportes. Esta interface foi desenhada para fornecer acesso estruturado, fiável e atualizado a toda a informação pública relativa à rede intermunicipal de transportes.\n\nCom o objetivo de promover a intermobilidade, a transparência e o desenvolvimento de soluções tecnológicas inovadoras, todos os dados são disponibilizados utilizando a norma europeia NeTEx (Network Timetable Exchange). Este formato standard garante uma total interoperabilidade com outras plataformas de transportes, facilitando a integração por parte de programadores, investigadores e operadores de Mobility as a Service (MaaS).\n\nO que é possível consultar nestes Endpoints?\nA nossa API permite a extração de dados detalhados e multidimensionais sobre o funcionamento da rede. Através destes endpoints, os utilizadores podem aceder a:\n\nRede de Paragens e Terminais:\n\nLocalização geográfica exata (coordenadas GPS) de todas as paragens físicas e terminais da rede intermunicipal.\n\nNomes, códigos identificativos e detalhes sobre as infraestruturas de apoio e acessibilidade de cada local de embarque/desembarque.\n\nHorários e Frequências:\n\nTempos de partida e de chegada previstos para cada paragem.\n\nCalendários de operação detalhados, incluindo distinções entre dias úteis, fins de semana, feriados e períodos de exceção (como períodos escolares e não escolares) ou restrições específicas em determinadas rotas intermunicipais.",
+   "facts": [
+    [
+     "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex"
+    ],
+    [
+     "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex"
+    ],
+    [
+     "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+     "last_modified",
+     "2026-10-24",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex"
+    ]
+   ]
+  },
+  {
+   "id": "c7e65be4627cb16c",
+   "title": "METRO MONDEGO NETEX",
+   "url": "https://dados.gov.pt/datasets/metro-mondego-netex",
+   "date": "2026-10-24",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "mobilidade",
+    "transporte"
+   ],
+   "topics": [
+    "tech",
+    "innovation",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:02Z",
+   "first_seen": "2026-12-02T12:53:02Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/metro-mondego-netex",
+   "content": "Bem-vindo à documentação oficial dos endpoints de acesso aos dados de operação da Metro Mondego. Esta interface foi desenhada para fornecer acesso estruturado, fiável e atualizado a toda a informação pública relativa ao Sistema de Mobilidade do Mondego (SMM).\n\nCom o objetivo de promover a intermobilidade, a transparência e o desenvolvimento de soluções tecnológicas inovadoras, todos os dados são disponibilizados utilizando a norma europeia NeTEx (Network Timetable Exchange). Este formato standard garante uma total interoperabilidade com outras plataformas de transportes, facilitando a integração por parte de programadores, investigadores e operadores de Mobility as a Service (MaaS).\n\nO que é possível consultar nestes Endpoints?\nA nossa API permite a extração de dados detalhados e multidimensionais sobre o funcionamento da rede. Através destes endpoints, os utilizadores podem aceder a:\n\nRede de Paragens e Estações:\n- Localização geográfica exata (coordenadas GPS) de todas as paragens físicas.\n- Nomes, códigos identificativos e detalhes sobre as infraestruturas de apoio e acessibilidade de cada estação.\n\nHorários e Frequências:\n- Tempos de partida e de chegada previstos para cada paragem.\n- Calendários de operação detalhados, incluindo distinções entre dias úteis, fins de semana, feriados e períodos de exceção ou restrição.\n\nPercursos e Linhas:\n- Topologia completa da rede, incluindo a definição de cada linha operada pelo Metro Mondego.\n- Sequência lógica de paragens e geometria dos percursos (rotas de ida e volta).\n- Padrões de viagem, que descrevem as diferentes variantes que um veículo pode tomar ao longo de uma linha.\n\nVantagens e Casos de Uso\n\nA adoção do standard NeTEx para a disponibilização destes dados abre portas a inúmeras aplicações práticas, tais como:\n\n- Integração em Aplicações de Navegação: Facilita a incorporação dos horários e trajetos do Metro Mondego em aplicações globais como o Google Maps, Moovit, Apple Maps ou apps de desenvolvimento local.\n\n- Sistemas de Informação ao Passageiro (SIP): Alimentação de painéis informativos digitais, totens em estações ou websites dedicados à mobilidade na região de Coimbra.\n\n- Planeamento Urbano e Investigação: Fornecimento de bases de dados robustas para estudos de mobilidade, planeamento de tráfego e otimização de rotas por parte de entidades académicas e governamentais.\n\nA estruturação em NeTEx assegura que os modelos de dados (XML/JSON) representam fielmente a complexidade das redes de transporte público, cumprindo com as diretivas europeias de partilha de dados de mobilidade (CEN).",
+   "facts": [
+    [
+     "METRO MONDEGO NETEX",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/metro-mondego-netex"
+    ],
+    [
+     "METRO MONDEGO NETEX",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/metro-mondego-netex"
+    ],
+    [
+     "METRO MONDEGO NETEX",
+     "last_modified",
+     "2026-10-24",
+     "https://dados.gov.pt/datasets/metro-mondego-netex"
+    ]
+   ]
+  }
+ ]
+}

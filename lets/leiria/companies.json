@@ -1,0 +1,475 @@
+{
+ "town": "leiria",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Grupo Lusiaves",
+   "wikidata": "https://www.wikidata.org/entity/Q113678628",
+   "website": null,
+   "industry": [
+    "carne de aves"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q113678628",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "BRAINR",
+   "wikidata": "https://www.wikidata.org/entity/Q139493086",
+   "website": "https://www.brainr.com",
+   "industry": [
+    "indústria alimentícia"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139493086",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "SMARTIDIOM",
+   "wikidata": "https://www.wikidata.org/entity/Q141527224",
+   "website": "https://smartidiom.pt",
+   "industry": [
+    "serviço de tradução"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141527224",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Hidro Orfão",
+   "wikidata": "https://www.wikidata.org/entity/Q141787837",
+   "website": "https://hidraulica.pt/",
+   "industry": [
+    "hidráulica"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141787837",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Agodim",
+   "wikidata": "https://www.wikidata.org/entity/Q115504780",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115504780",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Feijão",
+   "wikidata": "https://www.wikidata.org/entity/Q115505091",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115505091",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária do Barreiro",
+   "wikidata": "https://www.wikidata.org/entity/Q115505393",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115505393",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária das Colmeias",
+   "wikidata": "https://www.wikidata.org/entity/Q115506404",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115506404",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária das Colmeias",
+   "wikidata": "https://www.wikidata.org/entity/Q115506776",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115506776",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Caxieira",
+   "wikidata": "https://www.wikidata.org/entity/Q115486508",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115486508",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Línguas e Administração",
+   "wikidata": "https://www.wikidata.org/entity/Q30253861",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253861",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q109658923",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109658923",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Andrinos",
+   "wikidata": "https://www.wikidata.org/entity/Q109658934",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109658934",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Pousos",
+   "wikidata": "https://www.wikidata.org/entity/Q115486332",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115486332",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Santiago",
+   "wikidata": "https://www.wikidata.org/entity/Q109661192",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109661192",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Jardim Escola João de Deus de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q109658996",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109658996",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Edifício da Quinta de Nossa Senhora do Amparo",
+   "wikidata": "https://www.wikidata.org/entity/Q109659675",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109659675",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Clube Desportivo Campos do Lis",
+   "wikidata": "https://www.wikidata.org/entity/Q141665619",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141665619",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica de Santiago de Marrazes",
+   "wikidata": "https://www.wikidata.org/entity/Q104967639",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104967639",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Casa Emília Ferreira da Cruz",
+   "wikidata": "https://www.wikidata.org/entity/Q109451806",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109451806",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Comercia e Industrial de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q109452251",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109452251",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Filarmónica São Cristóvão da Caranguejeira",
+   "wikidata": "https://www.wikidata.org/entity/Q105008633",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105008633",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Filarmónica Maceirense",
+   "wikidata": "https://www.wikidata.org/entity/Q10372716",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10372716",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Filarmónica Bidoeirense",
+   "wikidata": "https://www.wikidata.org/entity/Q104918201",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104918201",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Artística Musical 20 de Julho de Santa Margarida do Arrabal",
+   "wikidata": "https://www.wikidata.org/entity/Q104972936",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104972936",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Artística e Musical da Bajouca",
+   "wikidata": "https://www.wikidata.org/entity/Q104975576",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104975576",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Filarmónica do Senhor dos Aflitos de Soutocico",
+   "wikidata": "https://www.wikidata.org/entity/Q105008957",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105008957",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu Rodrigues Lobo",
+   "wikidata": "https://www.wikidata.org/entity/Q109459076",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109459076",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade de Leiria e Oeste",
+   "wikidata": "https://www.wikidata.org/entity/Q7227031",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7227031",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Recolhimento e Igreja de Santo Estêvão",
+   "wikidata": "https://www.wikidata.org/entity/Q109450996",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109450996",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Educação e Ciências Sociais de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q10274490",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274490",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Tecnologia e Gestão de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q10274506",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274506",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Saúde de Leiria",
+   "wikidata": "https://www.wikidata.org/entity/Q135432608",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135432608",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Monte Real",
+   "wikidata": "https://www.wikidata.org/entity/Q115535742",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115535742",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Filarmónica de Chãs",
+   "wikidata": "https://www.wikidata.org/entity/Q104891083",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104891083",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Artística Musical dos Pousos – SAMP",
+   "wikidata": "https://www.wikidata.org/entity/Q104975049",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104975049",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

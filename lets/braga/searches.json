@@ -1,0 +1,145 @@
+{
+ "town": "braga",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ83247%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:01Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 2322,
+   "sha256": "66290adc8ade6b1df1d56a5e895aebb1c79fe27e6d94ccdd1e89a295999a9e77",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ83247%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:06Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 17477,
+   "sha256": "d4eff4dbbd28370f927d0d47b885f9e7a265cef06b0f5ce3ca6bfab5bce47593",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Braga&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:06Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 97579,
+   "sha256": "5e3afafd854a52aaf487cd920d255142efde2bc0907ce8b4aaf17988b1fbd7e6",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201730781901de9633251/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:45Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7249,
+   "sha256": "5741e8635424ff609d5595edd712a6072f7332547b6a3459578e39be300b66b4",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/649bb046078190f899e771a0/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:47Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12106,
+   "sha256": "1128bd631d7c7f2db9e257459c6e75a6efd7dfea090e142824b734c7f3bf73af",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6543c1a86b6400a88365fca0/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:50Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8856,
+   "sha256": "92c6c1bb5b20b316f01ddabc756e77641d293787341f09960418e5b5b7fefc62",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Braga&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:14Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "005cbc999851eefac303ce22123b715bce6636985b2d025c3db18fdae158ecff",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Braga&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:14Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 42689,
+   "sha256": "7c5218fb39ecc56d42bad68bfae38580c96fc219356e360c2261554cf0dec981",
+   "result": "town article"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Associa%C3%A7%C3%A3o%20Industrial%20do%20Minho%7CKeep%20Solutions%7CGrupo%20Casais%7CCozecare%7CEscola%20Prim%C3%A1ria%20de%20Vimieiro%7CEscola%20Prim%C3%A1ria%20de%20Trandeiras%7CEscola%20Prim%C3%A1ria%20de%20Outeiro%7CEscola%20Prim%C3%A1ria%20de%20Real%7CClube%20dos%20Ca%C3%A7adores%20de%20Braga%7CEscola%20Prim%C3%A1ria%20Ad%C3%A3es%20Bermudes%20em%20Tadim%7CEscola%20Prim%C3%A1ria%20de%20Tadim%7CEscola%20Prim%C3%A1ria%20de%20S%C3%A3o%20V%C3%ADtor%7CEscola%20Prim%C3%A1ria%20de%20Capela%7CEscola%20Prim%C3%A1ria%20do%20Redondal%7CBanda%20Musical%20de%20Cabreiros%7CLiceu%20Feminino%20de%20Braga%7CCol%C3%A9gio%20Dom%20Diogo%20de%20Sousa%7CEscola%20Cantina%20do%20Bairro%20de%20Casas%20Econ%C3%B3micas%20de%20Braga%7CEscola%20Prim%C3%A1ria%20de%20Carrascal%7CEscola%20Prim%C3%A1ria%20de%20Padim%20da%20Gra%C3%A7a&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:26Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12599,
+   "sha256": "827544eef3a95797da8fede70971f6b683923655bdbb12fd044692015229f6e2",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Associa%C3%A7%C3%A3o%20Industrial%20do%20Minho%7CKeep%20Solutions%7CGrupo%20Casais%7CCozecare%7CEscola%20Prim%C3%A1ria%20de%20Vimieiro%7CEscola%20Prim%C3%A1ria%20de%20Trandeiras%7CEscola%20Prim%C3%A1ria%20de%20Outeiro%7CEscola%20Prim%C3%A1ria%20de%20Real%7CClube%20dos%20Ca%C3%A7adores%20de%20Braga%7CEscola%20Prim%C3%A1ria%20Ad%C3%A3es%20Bermudes%20em%20Tadim%7CEscola%20Prim%C3%A1ria%20de%20Tadim%7CEscola%20Prim%C3%A1ria%20de%20S%C3%A3o%20V%C3%ADtor%7CEscola%20Prim%C3%A1ria%20de%20Capela%7CEscola%20Prim%C3%A1ria%20do%20Redondal%7CBanda%20Musical%20de%20Cabreiros%7CLiceu%20Feminino%20de%20Braga%7CCol%C3%A9gio%20Dom%20Diogo%20de%20Sousa%7CEscola%20Cantina%20do%20Bairro%20de%20Casas%20Econ%C3%B3micas%20de%20Braga%7CEscola%20Prim%C3%A1ria%20de%20Carrascal%7CEscola%20Prim%C3%A1ria%20de%20Padim%20da%20Gra%C3%A7a&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:26Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8685,
+   "sha256": "37b64675061271b966f8435c507464eda2648ff2f294d2f2374923916611cd73",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Escola%20Prim%C3%A1ria%20de%20Ru%C3%A3es%7CEscola%20de%20Educa%C3%A7%C3%A3o%20Rodovi%C3%A1ria%7CEscola%20b%C3%A1sica%20de%20Palmeira%7CEscola%20Industrial%20e%20Comercial%20de%20Braga%7CEscola%20Preparat%C3%B3ria%20de%20Braga%7CQuantaLab%7CEscola%20Secund%C3%A1ria%20de%20S%C3%A1%20de%20Miranda%7CFaculdade%20de%20Filosofia%20e%20Ci%C3%AAncias%20Sociais%7CEscola%20Calouste%20Gulbenkian%7CCol%C3%A9gio%20S%C3%A3o%20Geraldo%7CEscola%20T%C3%A9cnica%20Superior%20Profissional%20-%20IPCA%7CEscola%20Secund%C3%A1ria%20de%20Alberto%20Sampaio%7CCentro%20de%20Investiga%C3%A7%C3%A3o%20em%20Psicologia%7CEscola%20de%20Engenharia%7CEscola%20de%20Ci%C3%AAncias%7Clab2pt%7CUniversidade%20Polit%C3%A9cnica%20do%20C%C3%A1vado%20e%20do%20Ave%7CSemin%C3%A1rio%20Conciliar%20de%20S%C3%A3o%20Pedro%20e%20S%C3%A3o%20Paulo%7CCol%C3%A9gio%20de%20S%C3%A3o%20Paulo%7CEscola%20Prim%C3%A1ria%20da%20S%C3%A9&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:31Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "a6e4a8d4c18f2388b6dc2f11a1108cf92eb2119996cb1f34f00ea497e81bb4d5",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Escola%20Prim%C3%A1ria%20de%20Ru%C3%A3es%7CEscola%20de%20Educa%C3%A7%C3%A3o%20Rodovi%C3%A1ria%7CEscola%20b%C3%A1sica%20de%20Palmeira%7CEscola%20Industrial%20e%20Comercial%20de%20Braga%7CEscola%20Preparat%C3%B3ria%20de%20Braga%7CQuantaLab%7CEscola%20Secund%C3%A1ria%20de%20S%C3%A1%20de%20Miranda%7CFaculdade%20de%20Filosofia%20e%20Ci%C3%AAncias%20Sociais%7CEscola%20Calouste%20Gulbenkian%7CCol%C3%A9gio%20S%C3%A3o%20Geraldo%7CEscola%20T%C3%A9cnica%20Superior%20Profissional%20-%20IPCA%7CEscola%20Secund%C3%A1ria%20de%20Alberto%20Sampaio%7CCentro%20de%20Investiga%C3%A7%C3%A3o%20em%20Psicologia%7CEscola%20de%20Engenharia%7CEscola%20de%20Ci%C3%AAncias%7Clab2pt%7CUniversidade%20Polit%C3%A9cnica%20do%20C%C3%A1vado%20e%20do%20Ave%7CSemin%C3%A1rio%20Conciliar%20de%20S%C3%A3o%20Pedro%20e%20S%C3%A3o%20Paulo%7CCol%C3%A9gio%20de%20S%C3%A3o%20Paulo%7CEscola%20Prim%C3%A1ria%20da%20S%C3%A9&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:31Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "a0a5695af9e335ccf3fc7f60725f2d7756759b20c6d5f3ea3e205a10c5cf63f5",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Escola%20Prim%C3%A1ria%20n.%C2%BA%209%20de%20Maximinos%7CUniversidade%20do%20Minho%7CCompanhia%20Real%20dos%20Caminhos%20de%20Ferro%7CMaxmat%7CBanco%20Comercial%20Portugu%C3%AAs%7CMedialivre%7CAcad%C3%A9mico%20Futebol%20Clube%7CAltri%7CBanco%20Portugu%C3%AAs%20de%20Investimento%7CCompanhia%20do%20Caminho%20de%20Ferro%20de%20Guimar%C3%A3es%7CLactogal%7CMota-Engil%7CSaber%20Interactive%7CCardmobili%7CGestiFute%7CParfois%7CViagens%20Abreu%7CBanco%20Carregosa%7CCH%20Carvalhos%7CCompanhia%20Seiva%20Trupe&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:36Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "822233d16cf458dc9dacf17b9305c983c76ed45f46ccb8d4bd887918ce9c8877",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Escola%20Prim%C3%A1ria%20n.%C2%BA%209%20de%20Maximinos%7CUniversidade%20do%20Minho%7CCompanhia%20Real%20dos%20Caminhos%20de%20Ferro%7CMaxmat%7CBanco%20Comercial%20Portugu%C3%AAs%7CMedialivre%7CAcad%C3%A9mico%20Futebol%20Clube%7CAltri%7CBanco%20Portugu%C3%AAs%20de%20Investimento%7CCompanhia%20do%20Caminho%20de%20Ferro%20de%20Guimar%C3%A3es%7CLactogal%7CMota-Engil%7CSaber%20Interactive%7CCardmobili%7CGestiFute%7CParfois%7CViagens%20Abreu%7CBanco%20Carregosa%7CCH%20Carvalhos%7CCompanhia%20Seiva%20Trupe&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:36Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "e1dd607e48f9247f8364b8d9ba89f6558ce1c249272b4504fdfaad94d2889908",
+   "result": "organisation articles (batch)"
+  }
+ ]
+}

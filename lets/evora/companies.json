@@ -1,0 +1,151 @@
+{
+ "town": "evora",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Associação Industrial Eborense",
+   "wikidata": "https://www.wikidata.org/entity/Q130243812",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130243812",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio de São Paulo",
+   "wikidata": "https://www.wikidata.org/entity/Q111917623",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q111917623",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio da Madre de Deus",
+   "wikidata": "https://www.wikidata.org/entity/Q66813734",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66813734",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade de Évora",
+   "wikidata": "https://www.wikidata.org/entity/Q1557861",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1557861",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Museu de Arte Sacra da Sé de Évora",
+   "wikidata": "https://www.wikidata.org/entity/Q141182051",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141182051",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio do Espírito Santo",
+   "wikidata": "https://www.wikidata.org/entity/Q66813732",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66813732",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de História Contemporânea",
+   "wikidata": "https://www.wikidata.org/entity/Q111668157",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q111668157",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Filarmónica 24 de Junho",
+   "wikidata": "https://www.wikidata.org/entity/Q104814120",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104814120",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Filarmónica da Casa do Povo de Nossa Senhora de Machede",
+   "wikidata": "https://www.wikidata.org/entity/Q104816254",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104816254",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária André de Gouveia",
+   "wikidata": "https://www.wikidata.org/entity/Q10274412",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274412",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Maior de Évora",
+   "wikidata": "https://www.wikidata.org/entity/Q65170063",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q65170063",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

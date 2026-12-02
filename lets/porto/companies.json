@@ -1,0 +1,1616 @@
+{
+ "town": "porto",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Companhia Real dos Caminhos de Ferro",
+   "wikidata": "https://www.wikidata.org/entity/Q107278630",
+   "website": null,
+   "industry": [
+    "transporte ferroviário"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q107278630",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Maxmat",
+   "wikidata": "https://www.wikidata.org/entity/Q137691265",
+   "website": "https://www.maxmat.pt/",
+   "industry": [
+    "construction materials industry"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q137691265",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banco Comercial Português",
+   "wikidata": "https://www.wikidata.org/entity/Q118581",
+   "website": "http://www.millenniumbcp.pt",
+   "industry": [
+    "banca",
+    "serviços financeiros",
+    "setor financeiro"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q118581",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Medialivre",
+   "wikidata": "https://www.wikidata.org/entity/Q260669",
+   "website": "http://www.cofina.pt/",
+   "industry": [
+    "indústria de mídia"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q260669",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Académico Futebol Clube",
+   "wikidata": "https://www.wikidata.org/entity/Q337429",
+   "website": "https://www.academicofc.pt/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q337429",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Altri",
+   "wikidata": "https://www.wikidata.org/entity/Q444971",
+   "website": "https://altri.pt",
+   "industry": [
+    "indústria papeleira"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q444971",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banco Português de Investimento",
+   "wikidata": "https://www.wikidata.org/entity/Q537886",
+   "website": "https://www.bancobpi.pt/",
+   "industry": [
+    "banca"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q537886",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Companhia do Caminho de Ferro de Guimarães",
+   "wikidata": "https://www.wikidata.org/entity/Q555472",
+   "website": null,
+   "industry": [
+    "ferrovia"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q555472",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Lactogal",
+   "wikidata": "https://www.wikidata.org/entity/Q1354852",
+   "website": "http://www.lactogal.pt",
+   "industry": [
+    "dairy"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1354852",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Mota-Engil",
+   "wikidata": "https://www.wikidata.org/entity/Q1949595",
+   "website": "http://www.mota-engil.pt",
+   "industry": [
+    "conglomerado"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1949595",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Saber Interactive",
+   "wikidata": "https://www.wikidata.org/entity/Q2469781",
+   "website": "https://saber.games",
+   "industry": [
+    "indústria de jogos eletrónicos"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q2469781",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Cardmobili",
+   "wikidata": "https://www.wikidata.org/entity/Q5038757",
+   "website": "http://www.CardMobili.com",
+   "industry": [
+    "computação em nuvem"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5038757",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "GestiFute",
+   "wikidata": "https://www.wikidata.org/entity/Q5553697",
+   "website": "http://www.gestifute.com/",
+   "industry": [
+    "agente desportivo"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5553697",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Parfois",
+   "wikidata": "https://www.wikidata.org/entity/Q7136948",
+   "website": "https://www.parfois.com/fr/fr/home/",
+   "industry": [
+    "moda"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7136948",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Viagens Abreu",
+   "wikidata": "https://www.wikidata.org/entity/Q7924457",
+   "website": "http://www.abreu.pt/",
+   "industry": [
+    "agência de viagens"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7924457",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banco Carregosa",
+   "wikidata": "https://www.wikidata.org/entity/Q9645118",
+   "website": "http://www.bancocarregosa.com/",
+   "industry": [
+    "Banking"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q9645118",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "CH Carvalhos",
+   "wikidata": "https://www.wikidata.org/entity/Q18465609",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18465609",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Companhia Seiva Trupe",
+   "wikidata": "https://www.wikidata.org/entity/Q18477906",
+   "website": "http://www.seivatrupe.pt",
+   "industry": [
+    "Indústrias criativas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18477906",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Clube Infante de Sagres",
+   "wikidata": "https://www.wikidata.org/entity/Q20053390",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q20053390",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banco Português do Atlântico",
+   "wikidata": "https://www.wikidata.org/entity/Q20312289",
+   "website": null,
+   "industry": [
+    "serviços financeiros"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q20312289",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sport Club do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q29621582",
+   "website": "https://www.sportclubdoporto.com/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29621582",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sport Comércio e Salgueiros",
+   "wikidata": "https://www.wikidata.org/entity/Q1754163",
+   "website": "http://www.scsalgueiros.pt/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1754163",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Estrela e Vigorosa Sport",
+   "wikidata": "https://www.wikidata.org/entity/Q67667200",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q67667200",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação dos Industriais de Cordoaria e Redes",
+   "wikidata": "https://www.wikidata.org/entity/Q107110423",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos",
+    "cordoaria",
+    "netting"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q107110423",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "HC Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q122950710",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q122950710",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Fala Atelier",
+   "wikidata": "https://www.wikidata.org/entity/Q125471057",
+   "website": "https://falaatelier.com/",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q125471057",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "MJARC Arquitectos",
+   "wikidata": "https://www.wikidata.org/entity/Q127386470",
+   "website": "https://mjarc.com/",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q127386470",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação dos Industriais de Ourivesaria e Relojoaria do Norte",
+   "wikidata": "https://www.wikidata.org/entity/Q130249318",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos",
+    "jewelry industry",
+    "manufacture of watches and clocks"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130249318",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação dos Industriais Metalúrgicos e Metalomecânicos do Norte",
+   "wikidata": "https://www.wikidata.org/entity/Q130249476",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos",
+    "indústria metalúrgica"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130249476",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação dos Industriais de Calçado (Porto)",
+   "wikidata": "https://www.wikidata.org/entity/Q130254168",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos",
+    "indústria do calçado"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130254168",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação de Indústria Fabril Portuense",
+   "wikidata": "https://www.wikidata.org/entity/Q130257771",
+   "website": null,
+   "industry": [
+    "indústria manufatureira"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130257771",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Menos é Mais",
+   "wikidata": "https://www.wikidata.org/entity/Q130303044",
+   "website": "http://menosemais.com",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130303044",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Cooperativa O Problema da Habitação",
+   "wikidata": "https://www.wikidata.org/entity/Q133805851",
+   "website": null,
+   "industry": [
+    "construção",
+    "habitação",
+    "incorporação imobiliária"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133805851",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Diogo Aguiar Studio",
+   "wikidata": "https://www.wikidata.org/entity/Q133874218",
+   "website": "https://www.diogoaguiarstudio.com/",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133874218",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Gabinete de Arquitectura Loureiro Pádua",
+   "wikidata": "https://www.wikidata.org/entity/Q133874383",
+   "website": "https://galparquitectura.com/",
+   "industry": [
+    "arquitetura",
+    "desenho urbano"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133874383",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "AAB Arquitectura",
+   "wikidata": "https://www.wikidata.org/entity/Q133889923",
+   "website": "https://aabarquitectura.pt/",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133889923",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Evil Martians",
+   "wikidata": "https://www.wikidata.org/entity/Q135659592",
+   "website": "https://evilmartians.jp/",
+   "industry": [
+    "consultoria",
+    "tecnologia"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135659592",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Correia Ragazzi Arquitectos",
+   "wikidata": "https://www.wikidata.org/entity/Q138457735",
+   "website": "https://www.correiaragazzi.com/",
+   "industry": [
+    "arquitetura"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q138457735",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Riera Alta",
+   "wikidata": "https://www.wikidata.org/entity/Q138970390",
+   "website": "https://rieraalta.com/",
+   "industry": [
+    "indústria têxtil",
+    "retrosaria"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q138970390",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "LGDO",
+   "wikidata": "https://www.wikidata.org/entity/Q139090988",
+   "website": "https://lgdo.eu",
+   "industry": [
+    "leather goods"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139090988",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Mary Me Portugal Weddings",
+   "wikidata": "https://www.wikidata.org/entity/Q139916751",
+   "website": "https://marymeweddings.pt",
+   "industry": [
+    "organização de eventos"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139916751",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Arg Software",
+   "wikidata": "https://www.wikidata.org/entity/Q141738370",
+   "website": "https://arg.software",
+   "industry": [
+    "indústria de software"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141738370",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Urbanis",
+   "wikidata": "https://www.wikidata.org/entity/Q142223290",
+   "website": "https://urbanispt.com/",
+   "industry": [
+    "real estate industry"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q142223290",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Neva Agency",
+   "wikidata": "https://www.wikidata.org/entity/Q142304881",
+   "website": "https://www.nevaagency.com",
+   "industry": [
+    "video production"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q142304881",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Conservatório de Música do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q17372991",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q17372991",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Lycée Français International do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q19572730",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q19572730",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Luso-Internacional do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q17372981",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q17372981",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Astrofísica da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q5062371",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5062371",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Jardim Botânico do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10305543",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10305543",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Roseiral de Serralves",
+   "wikidata": "https://www.wikidata.org/entity/Q96380136",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96380136",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Letras da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279509",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279509",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Arquitetura da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q7232168",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7232168",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Maior de Nossa Senhora do Rosário de Vilar",
+   "wikidata": "https://www.wikidata.org/entity/Q10369952",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10369952",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Alemão do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q5266298",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5266298",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Ciências da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279390",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279390",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Biotecnologia da Católica",
+   "wikidata": "https://www.wikidata.org/entity/Q4162605",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q4162605",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Maior do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10369931",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10369931",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Quinta dos Ingleses",
+   "wikidata": "https://www.wikidata.org/entity/Q7098424",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7098424",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Multimédia",
+   "wikidata": "https://www.wikidata.org/entity/Q30289818",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30289818",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Moderno",
+   "wikidata": "https://www.wikidata.org/entity/Q10302584",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302584",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Carolina Michaëlis",
+   "wikidata": "https://www.wikidata.org/entity/Q10274417",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274417",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Belas-Artes da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q66814784",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66814784",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Rodrigues de Freitas (Antigo Liceu D. Manuel II)",
+   "wikidata": "https://www.wikidata.org/entity/Q10274442",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274442",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Cooperativa Árvore",
+   "wikidata": "https://www.wikidata.org/entity/Q16501366",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q16501366",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Lusófona do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10387848",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10387848",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Direito da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279417",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279417",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Farmácia da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279483",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279483",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Artística de Soares dos Reis",
+   "wikidata": "https://www.wikidata.org/entity/Q10274291",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274291",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Arquitectura e Artes da Universidade Lusíada do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q5428909",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5428909",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Ciências Empresariais do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q6041525",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q6041525",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Sénior Contemporânea",
+   "wikidata": "https://www.wikidata.org/entity/Q7894393",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7894393",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior Artística do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10274458",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274458",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Artes e Design",
+   "wikidata": "https://www.wikidata.org/entity/Q10274467",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274467",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Edifício do Laboratório Pasteur",
+   "wikidata": "https://www.wikidata.org/entity/Q120197417",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q120197417",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Medicina Legal do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q120197287",
+   "website": null,
+   "industry": [
+    "instituto"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q120197287",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q1422903",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1422903",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola das Artes",
+   "wikidata": "https://www.wikidata.org/entity/Q10274555",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274555",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Portuense",
+   "wikidata": "https://www.wikidata.org/entity/Q9819739",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q9819739",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Moderna",
+   "wikidata": "https://www.wikidata.org/entity/Q135403130",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135403130",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "LaPMET",
+   "wikidata": "https://www.wikidata.org/entity/Q141599735",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141599735",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Lusíada do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q2478211",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q2478211",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Casa do Cuco",
+   "wikidata": "https://www.wikidata.org/entity/Q131562903",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q131562903",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Saúde do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q135409552",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q135409552",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Música das Artes do Espectáculo",
+   "wikidata": "https://www.wikidata.org/entity/Q2106764",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q2106764",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Pernambuco - Porto Brasil",
+   "wikidata": "https://www.wikidata.org/entity/Q119104191",
+   "website": null,
+   "industry": [
+    "instituto"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q119104191",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Médico-Cirúrgica do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q130589842",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130589842",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Médico-Cirúrgica Abel Salazar",
+   "wikidata": "https://www.wikidata.org/entity/Q3578060",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q3578060",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia Politécnica do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q604131",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q604131",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Genética Médica Doutor Jacinto Magalhães",
+   "wikidata": "https://www.wikidata.org/entity/Q124815952",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q124815952",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia Portuense de Belas Artes",
+   "wikidata": "https://www.wikidata.org/entity/Q130263211",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130263211",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia dos Escondidos da Cidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q130249106",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130249106",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Engenharia Mecânica e Gestão Industrial",
+   "wikidata": "https://www.wikidata.org/entity/Q10302826",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302826",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Comercial Filipa de Vilhena",
+   "wikidata": "https://www.wikidata.org/entity/Q66814786",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66814786",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Clara de Resende",
+   "wikidata": "https://www.wikidata.org/entity/Q66814789",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66814789",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Prática de Transmissões",
+   "wikidata": "https://www.wikidata.org/entity/Q10274401",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274401",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Portucalense Infante D. Henrique",
+   "wikidata": "https://www.wikidata.org/entity/Q10387859",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10387859",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Estudos da População Economia e Sociedade",
+   "wikidata": "https://www.wikidata.org/entity/Q101033431",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q101033431",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Ciências Biomédicas Abel Salazar",
+   "wikidata": "https://www.wikidata.org/entity/Q62080174",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q62080174",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Fernando Pessoa",
+   "wikidata": "https://www.wikidata.org/entity/Q634834",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q634834",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "i3S - Instituto de Investigação e Inovação em Saúde",
+   "wikidata": "https://www.wikidata.org/entity/Q107519189",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q107519189",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Linguística da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q30934404",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30934404",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Engenharia do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q3152860",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q3152860",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Desporto da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q5428828",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5428828",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto de Astrofísica e Ciências do Espaço",
+   "wikidata": "https://www.wikidata.org/entity/Q30267041",
+   "website": null,
+   "industry": [
+    "instituto"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30267041",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Joalharia do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q105688160",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105688160",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "42",
+   "wikidata": "https://www.wikidata.org/entity/Q106916019",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106916019",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Educação de Paula Frassinetti",
+   "wikidata": "https://www.wikidata.org/entity/Q30253882",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253882",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Profissional Profitecla",
+   "wikidata": "https://www.wikidata.org/entity/Q30263784",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30263784",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Educação",
+   "wikidata": "https://www.wikidata.org/entity/Q10274489",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274489",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Media Artes e Design",
+   "wikidata": "https://www.wikidata.org/entity/Q108740711",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q108740711",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Jornalismo do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q86726785",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q86726785",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Engenharia da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q5428834",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5428834",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Medicina da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279533",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279533",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Economia da Universidade do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q10279431",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10279431",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro Juvenil de Campanhã",
+   "wikidata": "https://www.wikidata.org/entity/Q17372965",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q17372965",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola E/B 2/3 Ramalho Ortigão",
+   "wikidata": "https://www.wikidata.org/entity/Q54796605",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q54796605",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "INESC TEC",
+   "wikidata": "https://www.wikidata.org/entity/Q15227658",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q15227658",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Administração e Gestão",
+   "wikidata": "https://www.wikidata.org/entity/Q30253852",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253852",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Ciências Empresariais e do Turismo",
+   "wikidata": "https://www.wikidata.org/entity/Q30253854",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253854",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Enfermagem do Porto",
+   "wikidata": "https://www.wikidata.org/entity/Q19706942",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q19706942",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Enfermagem de Santa Maria",
+   "wikidata": "https://www.wikidata.org/entity/Q29522625",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29522625",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

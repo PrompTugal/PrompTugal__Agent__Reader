@@ -1,0 +1,60 @@
+{
+ "town": "ponta-delgada",
+ "week": "2026-W44",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "f8a35969683e3ca8",
+   "title": "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "date": "2026-10-29",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "acores",
+    "cartografia-oficial",
+    "cobertura-aerea",
+    "local",
+    "mapas-de-base-coberturas-aereas-imagens-de-satelite",
+    "raa",
+    "sao-miguel",
+    "snig-dgterritorio-gov-pt",
+    "sraac-gra"
+   ],
+   "topics": [
+    "tech",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:25Z",
+   "first_seen": "2026-12-02T12:54:25Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ; read 2026-12-02; source https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "content": "Cobertura Aerofotográfica da ilha de São Miguel executada com resolução espacial média de 8 cm (GSD). Esta cobertura aerofotográfica foi realizada com a câmara digital métrica de grande formato UltraCam Eagle M1 (UC-E-1-30813473-f80), sendo composta por 140 fiadas e 5668 imagens e foi executada entre maio e outubro do ano de 2024. Esta informação encontra-se no Sistema de Referência PTRA08-UTM/ITRF93, fuso 26 (Grupo Oriental), e a referência vertical é o Datum Altimétrico Ponta Delgada (Grupo Oriental do Arquipélago dos Açores).",
+   "facts": [
+    [
+     "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+     "published_by",
+     "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores ",
+     "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa"
+    ],
+    [
+     "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+     "last_modified",
+     "2026-10-29",
+     "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "town": "porto",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ36433%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:14Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 35206,
+   "sha256": "e95121157471f344bdfd00564f173daaa9166f4438363b34d751eda048304846",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ36433%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 40807,
+   "sha256": "c575f0eb077a40eb4263040e9c1c15712db4c9e96dfeda58e0c336b2e6a88c1b",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Porto&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:09Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 278494,
+   "sha256": "233852b245106079b346fd1a4c7a76892778aacd066d16e503e2af0264f57eba",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a594dd9e6ffa912ce1d0a98/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:54Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5615,
+   "sha256": "f7f3c7889a6ff1e3b863f76ef1284db3b3eb674cccec7b5a287975d477ed4c1b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68704dd88c1cd0da866317ea/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:55Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5776,
+   "sha256": "599c90fd01b81b10c7fcd69ed55d7eae464d039b7db89f0a2b0a630aedbf449d",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6870451c8c1cd0da86630ff3/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:57Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5702,
+   "sha256": "825bf306568353e78081ff7db9ab67c02169d30c08098749e0a5f36eeddf104a",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687048f18c1cd0da866313ea/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:58Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5717,
+   "sha256": "1422249987658caef4facbf676682590d1001a0b13eba9fc23f1b1e63b42baec",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/653b211fb8a40d00b41529cf/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:00Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6240,
+   "sha256": "193e721638ef027fdea73c5780f1009dca35f5078833562d36be95750e1bd68b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a594dd9e6ffa912ce1d0a94/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:02Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5579,
+   "sha256": "870d79f747c5d22a0c3d60ab013a2f38918f6d7e7b114180a208f0f4958f5f8f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6543c1a9529eba247765fc9f/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:03Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 9916,
+   "sha256": "23e94c5fd9d107a0c0cb8855f9d4f6084591e595153e6af915f88747ad452d08",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687056c18c1cd0da86631d77/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:06Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5735,
+   "sha256": "ba1137251605f868297c625d5a129b30d4ffb1d6a5424aac40326dc58887328e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687080a18c1cd0da86632f33/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:08Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5725,
+   "sha256": "b6216a725fdae717a493c495fb6697538968ec2a797bf9c3930db6b8ad19d456",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201d40781901deb633274/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:10Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7428,
+   "sha256": "4c3fcff71d53bd50b733e71a3c68f173303e10e6adb1984c9593706b4ac77b3d",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d2016b0781901dea63324f/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:11Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7347,
+   "sha256": "afaa2f1e44b47934308f13239b55c8183c753208c700e43902c65485c151803c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67a5e99aa29548c4521cd61a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8552,
+   "sha256": "0a792e5ba4d94fe8646b209a4a448a03d8880bfbf229a01123938f5ffde04895",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67a5e98fa29548c4521cd5f5/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:14Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4809,
+   "sha256": "ab8e12362d69dbfef7783bdda6fc5c208baf5009894d03d9213578958abffc25",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67a6e85e78959b30d3127ce1/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:16Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 15693,
+   "sha256": "3f03800909a2b895a8619d7fa741c2b99b687add9fc2ce01aa4b8b9562723516",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687058ed8c1cd0da86631ebd/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:18Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5753,
+   "sha256": "5d69b0cbd2aba0c3a3a907e1cf7779653c8021dea14eb8b3d1c887b8427fabfb",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687087d18c1cd0da86633194/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5823,
+   "sha256": "fa8006314f3828878a8d1b0f2cc494c2ba28042c6b15ea160012bd60827865c7",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68707d9e8c1cd0da86632e29/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:21Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5721,
+   "sha256": "2f22c9058200fef49b6ccd05d599386555698e21fe7fdcd113b2c9117317e250",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687085a88c1cd0da866330dc/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:22Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5835,
+   "sha256": "fafad5257b07c8a9396e4a271164bc2a16bd54bdd1efa4f0d6e69c160b68f7f3",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687043d38c1cd0da86630e3b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:24Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5877,
+   "sha256": "bd4fb902866f23cbf0d1e4284612ffb0b105800f5b7313d958ba04861d66c5cb",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6870744c8c1cd0da86632ae6/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:25Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5822,
+   "sha256": "6cc61ada204ce182eb9e0349afecdc75cf2be61f811bf92b55fd0df7248117b8",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687044888c1cd0da86630f36/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:27Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5829,
+   "sha256": "e0335096899871ef942833789dbc5b6d9ec32bbb539ef1c67053ef8b6177c5df",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687088aa8c1cd0da866331da/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:29Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5824,
+   "sha256": "f6f14065bb349a5fefae3af1583621cb3ae011a3b88397bac8faea866f09941f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/687044578c1cd0da86630ef5/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:30Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5890,
+   "sha256": "e473f147e9f293d70056303e33efe6ab954826674ca398e0138d95ec93789270",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Porto&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 32089,
+   "sha256": "03123695d7b1f8e6d6e916b663de78cf1c177d94927534b4057ee1574612635d",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Porto&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 34491,
+   "sha256": "058042e736022f8d9158b44e213ef0dedcd4098c836174f6c7052305775918a7",
+   "result": "town article"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Clube%20Infante%20de%20Sagres%7CBanco%20Portugu%C3%AAs%20do%20Atl%C3%A2ntico%7CSport%20Club%20do%20Porto%7CSport%20Com%C3%A9rcio%20e%20Salgueiros%7CEstrela%20e%20Vigorosa%20Sport%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Cordoaria%20e%20Redes%7CHC%20Porto%7CFala%20Atelier%7CMJARC%20Arquitectos%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Ourivesaria%20e%20Relojoaria%20do%20Norte%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20Metal%C3%BArgicos%20e%20Metalomec%C3%A2nicos%20do%20Norte%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Cal%C3%A7ado%20%28Porto%29%7CAssocia%C3%A7%C3%A3o%20de%20Ind%C3%BAstria%20Fabril%20Portuense%7CMenos%20%C3%A9%20Mais%7CCooperativa%20O%20Problema%20da%20Habita%C3%A7%C3%A3o%7CDiogo%20Aguiar%20Studio%7CGabinete%20de%20Arquitectura%20Loureiro%20P%C3%A1dua%7CAAB%20Arquitectura%7CEvil%20Martians%7CCorreia%20Ragazzi%20Arquitectos&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:41Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "d17f9a5a655a2c1c2fdb1241c163de047615d3b8b6a9c84c366d4fb4895e8d1d",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Clube%20Infante%20de%20Sagres%7CBanco%20Portugu%C3%AAs%20do%20Atl%C3%A2ntico%7CSport%20Club%20do%20Porto%7CSport%20Com%C3%A9rcio%20e%20Salgueiros%7CEstrela%20e%20Vigorosa%20Sport%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Cordoaria%20e%20Redes%7CHC%20Porto%7CFala%20Atelier%7CMJARC%20Arquitectos%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Ourivesaria%20e%20Relojoaria%20do%20Norte%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20Metal%C3%BArgicos%20e%20Metalomec%C3%A2nicos%20do%20Norte%7CAssocia%C3%A7%C3%A3o%20dos%20Industriais%20de%20Cal%C3%A7ado%20%28Porto%29%7CAssocia%C3%A7%C3%A3o%20de%20Ind%C3%BAstria%20Fabril%20Portuense%7CMenos%20%C3%A9%20Mais%7CCooperativa%20O%20Problema%20da%20Habita%C3%A7%C3%A3o%7CDiogo%20Aguiar%20Studio%7CGabinete%20de%20Arquitectura%20Loureiro%20P%C3%A1dua%7CAAB%20Arquitectura%7CEvil%20Martians%7CCorreia%20Ragazzi%20Arquitectos&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:41Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "d3e59e15a812d4571fa065e2e0456988dfe7d33efc149d61c0254178ba209238",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Riera%20Alta%7CLGDO%7CMary%20Me%20Portugal%20Weddings%7CArg%20Software%7CUrbanis%7CNeva%20Agency%7CConservat%C3%B3rio%20de%20M%C3%BAsica%20do%20Porto%7CLyc%C3%A9e%20Fran%C3%A7ais%20International%20do%20Porto%7CCol%C3%A9gio%20Luso-Internacional%20do%20Porto%7CCentro%20de%20Astrof%C3%ADsica%20da%20Universidade%20do%20Porto%7CJardim%20Bot%C3%A2nico%20do%20Porto%7CRoseiral%20de%20Serralves%7CFaculdade%20de%20Letras%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Arquitetura%20da%20Universidade%20do%20Porto%7CSemin%C3%A1rio%20Maior%20de%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20de%20Vilar%7CCol%C3%A9gio%20Alem%C3%A3o%20do%20Porto%7CFaculdade%20de%20Ci%C3%AAncias%20da%20Universidade%20do%20Porto%7CEscola%20Superior%20de%20Biotecnologia%20da%20Cat%C3%B3lica%7CSemin%C3%A1rio%20Maior%20do%20Porto%7CQuinta%20dos%20Ingleses&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:46Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "0bf30bda7376c8688d4dfb5c6ecbc2bf62e209984283e4edba73fc92f7aff14d",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Riera%20Alta%7CLGDO%7CMary%20Me%20Portugal%20Weddings%7CArg%20Software%7CUrbanis%7CNeva%20Agency%7CConservat%C3%B3rio%20de%20M%C3%BAsica%20do%20Porto%7CLyc%C3%A9e%20Fran%C3%A7ais%20International%20do%20Porto%7CCol%C3%A9gio%20Luso-Internacional%20do%20Porto%7CCentro%20de%20Astrof%C3%ADsica%20da%20Universidade%20do%20Porto%7CJardim%20Bot%C3%A2nico%20do%20Porto%7CRoseiral%20de%20Serralves%7CFaculdade%20de%20Letras%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Arquitetura%20da%20Universidade%20do%20Porto%7CSemin%C3%A1rio%20Maior%20de%20Nossa%20Senhora%20do%20Ros%C3%A1rio%20de%20Vilar%7CCol%C3%A9gio%20Alem%C3%A3o%20do%20Porto%7CFaculdade%20de%20Ci%C3%AAncias%20da%20Universidade%20do%20Porto%7CEscola%20Superior%20de%20Biotecnologia%20da%20Cat%C3%B3lica%7CSemin%C3%A1rio%20Maior%20do%20Porto%7CQuinta%20dos%20Ingleses&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:47Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "a41feb22ec2a881bf8cee4247548ff7966eb3b99d4ecce0aa26fda4a01ddd419",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Instituto%20Multim%C3%A9dia%7CInstituto%20Moderno%7CEscola%20Secund%C3%A1ria%20Carolina%20Micha%C3%ABlis%7CFaculdade%20de%20Belas-Artes%20da%20Universidade%20do%20Porto%7CEscola%20Secund%C3%A1ria%20Rodrigues%20de%20Freitas%20%28Antigo%20Liceu%20D.%20Manuel%20II%29%7CCooperativa%20%C3%81rvore%7CUniversidade%20Lus%C3%B3fona%20do%20Porto%7CFaculdade%20de%20Direito%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Farm%C3%A1cia%20da%20Universidade%20do%20Porto%7CEscola%20Art%C3%ADstica%20de%20Soares%20dos%20Reis%7CFaculdade%20de%20Arquitectura%20e%20Artes%20da%20Universidade%20Lus%C3%ADada%20do%20Porto%7CFaculdade%20de%20Ci%C3%AAncias%20Empresariais%20do%20Porto%7CUniversidade%20S%C3%A9nior%20Contempor%C3%A2nea%7CEscola%20Superior%20Art%C3%ADstica%20do%20Porto%7CEscola%20Superior%20de%20Artes%20e%20Design%7CEdif%C3%ADcio%20do%20Laborat%C3%B3rio%20Pasteur%7CInstituto%20de%20Medicina%20Legal%20do%20Porto%7CUniversidade%20do%20Porto%7CEscola%20das%20Artes%7CCol%C3%A9gio%20Portuense&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:52Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "ce5060a3c406f60acad58bf7588fee5aa17fc90a5acef16474f7bf6649049817",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Instituto%20Multim%C3%A9dia%7CInstituto%20Moderno%7CEscola%20Secund%C3%A1ria%20Carolina%20Micha%C3%ABlis%7CFaculdade%20de%20Belas-Artes%20da%20Universidade%20do%20Porto%7CEscola%20Secund%C3%A1ria%20Rodrigues%20de%20Freitas%20%28Antigo%20Liceu%20D.%20Manuel%20II%29%7CCooperativa%20%C3%81rvore%7CUniversidade%20Lus%C3%B3fona%20do%20Porto%7CFaculdade%20de%20Direito%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Farm%C3%A1cia%20da%20Universidade%20do%20Porto%7CEscola%20Art%C3%ADstica%20de%20Soares%20dos%20Reis%7CFaculdade%20de%20Arquitectura%20e%20Artes%20da%20Universidade%20Lus%C3%ADada%20do%20Porto%7CFaculdade%20de%20Ci%C3%AAncias%20Empresariais%20do%20Porto%7CUniversidade%20S%C3%A9nior%20Contempor%C3%A2nea%7CEscola%20Superior%20Art%C3%ADstica%20do%20Porto%7CEscola%20Superior%20de%20Artes%20e%20Design%7CEdif%C3%ADcio%20do%20Laborat%C3%B3rio%20Pasteur%7CInstituto%20de%20Medicina%20Legal%20do%20Porto%7CUniversidade%20do%20Porto%7CEscola%20das%20Artes%7CCol%C3%A9gio%20Portuense&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:52Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "b4f301721271a03736c385dfc66c70ce0e56e2bf16116e6216ca46417b3d3219",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Universidade%20Moderna%7CLaPMET%7CUniversidade%20Lus%C3%ADada%20do%20Porto%7CCol%C3%A9gio%20Casa%20do%20Cuco%7CEscola%20Superior%20de%20Sa%C3%BAde%20do%20Porto%7CEscola%20Superior%20de%20M%C3%BAsica%20das%20Artes%20do%20Espect%C3%A1culo%7CInstituto%20Pernambuco%20-%20Porto%20Brasil%7CEscola%20M%C3%A9dico-Cir%C3%BArgica%20do%20Porto%7CEscola%20M%C3%A9dico-Cir%C3%BArgica%20Abel%20Salazar%7CAcademia%20Polit%C3%A9cnica%20do%20Porto%7CCentro%20de%20Gen%C3%A9tica%20M%C3%A9dica%20Doutor%20Jacinto%20Magalh%C3%A3es%7CAcademia%20Portuense%20de%20Belas%20Artes%7CAcademia%20dos%20Escondidos%20da%20Cidade%20do%20Porto%7CInstituto%20de%20Engenharia%20Mec%C3%A2nica%20e%20Gest%C3%A3o%20Industrial%7CEscola%20Comercial%20Filipa%20de%20Vilhena%7CEscola%20Secund%C3%A1ria%20Clara%20de%20Resende%7CEscola%20Pr%C3%A1tica%20de%20Transmiss%C3%B5es%7CUniversidade%20Portucalense%20Infante%20D.%20Henrique%7CCentro%20de%20Estudos%20da%20Popula%C3%A7%C3%A3o%20Economia%20e%20Sociedade%7CInstituto%20de%20Ci%C3%AAncias%20Biom%C3%A9dicas%20Abel%20Salazar&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:57Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "09ecd3ff76aaa69469f49ff6ac0dd4c2aff8cbbed72bc24eeaa9b1d21c90e1fa",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Universidade%20Moderna%7CLaPMET%7CUniversidade%20Lus%C3%ADada%20do%20Porto%7CCol%C3%A9gio%20Casa%20do%20Cuco%7CEscola%20Superior%20de%20Sa%C3%BAde%20do%20Porto%7CEscola%20Superior%20de%20M%C3%BAsica%20das%20Artes%20do%20Espect%C3%A1culo%7CInstituto%20Pernambuco%20-%20Porto%20Brasil%7CEscola%20M%C3%A9dico-Cir%C3%BArgica%20do%20Porto%7CEscola%20M%C3%A9dico-Cir%C3%BArgica%20Abel%20Salazar%7CAcademia%20Polit%C3%A9cnica%20do%20Porto%7CCentro%20de%20Gen%C3%A9tica%20M%C3%A9dica%20Doutor%20Jacinto%20Magalh%C3%A3es%7CAcademia%20Portuense%20de%20Belas%20Artes%7CAcademia%20dos%20Escondidos%20da%20Cidade%20do%20Porto%7CInstituto%20de%20Engenharia%20Mec%C3%A2nica%20e%20Gest%C3%A3o%20Industrial%7CEscola%20Comercial%20Filipa%20de%20Vilhena%7CEscola%20Secund%C3%A1ria%20Clara%20de%20Resende%7CEscola%20Pr%C3%A1tica%20de%20Transmiss%C3%B5es%7CUniversidade%20Portucalense%20Infante%20D.%20Henrique%7CCentro%20de%20Estudos%20da%20Popula%C3%A7%C3%A3o%20Economia%20e%20Sociedade%7CInstituto%20de%20Ci%C3%AAncias%20Biom%C3%A9dicas%20Abel%20Salazar&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:57Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "9e9747f079aa36a6fcf412312b30995cdb77800f3265e2d32d9902534518d2e8",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Universidade%20Fernando%20Pessoa%7Ci3S%20-%20Instituto%20de%20Investiga%C3%A7%C3%A3o%20e%20Inova%C3%A7%C3%A3o%20em%20Sa%C3%BAde%7CCentro%20de%20Lingu%C3%ADstica%20da%20Universidade%20do%20Porto%7CInstituto%20Superior%20de%20Engenharia%20do%20Porto%7CFaculdade%20de%20Desporto%20da%20Universidade%20do%20Porto%7CInstituto%20de%20Astrof%C3%ADsica%20e%20Ci%C3%AAncias%20do%20Espa%C3%A7o%7CCentro%20de%20Joalharia%20do%20Porto%7C42%7CEscola%20Superior%20de%20Educa%C3%A7%C3%A3o%20de%20Paula%20Frassinetti%7CEscola%20Profissional%20Profitecla%7CFaculdade%20de%20Educa%C3%A7%C3%A3o%7CFaculdade%20de%20Media%20Artes%20e%20Design%7CEscola%20de%20Jornalismo%20do%20Porto%7CFaculdade%20de%20Engenharia%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Medicina%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Economia%20da%20Universidade%20do%20Porto%7CCentro%20Juvenil%20de%20Campanh%C3%A3%7CEscola%20E%2FB%202%2F3%20Ramalho%20Ortig%C3%A3o%7CINESC%20TEC%7CInstituto%20Superior%20de%20Administra%C3%A7%C3%A3o%20e%20Gest%C3%A3o&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:56:02Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 15322,
+   "sha256": "ae106d443a156fcde5d24bcaacebbf4445d67f99b7b09cd1903a449a77554865",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Universidade%20Fernando%20Pessoa%7Ci3S%20-%20Instituto%20de%20Investiga%C3%A7%C3%A3o%20e%20Inova%C3%A7%C3%A3o%20em%20Sa%C3%BAde%7CCentro%20de%20Lingu%C3%ADstica%20da%20Universidade%20do%20Porto%7CInstituto%20Superior%20de%20Engenharia%20do%20Porto%7CFaculdade%20de%20Desporto%20da%20Universidade%20do%20Porto%7CInstituto%20de%20Astrof%C3%ADsica%20e%20Ci%C3%AAncias%20do%20Espa%C3%A7o%7CCentro%20de%20Joalharia%20do%20Porto%7C42%7CEscola%20Superior%20de%20Educa%C3%A7%C3%A3o%20de%20Paula%20Frassinetti%7CEscola%20Profissional%20Profitecla%7CFaculdade%20de%20Educa%C3%A7%C3%A3o%7CFaculdade%20de%20Media%20Artes%20e%20Design%7CEscola%20de%20Jornalismo%20do%20Porto%7CFaculdade%20de%20Engenharia%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Medicina%20da%20Universidade%20do%20Porto%7CFaculdade%20de%20Economia%20da%20Universidade%20do%20Porto%7CCentro%20Juvenil%20de%20Campanh%C3%A3%7CEscola%20E%2FB%202%2F3%20Ramalho%20Ortig%C3%A3o%7CINESC%20TEC%7CInstituto%20Superior%20de%20Administra%C3%A7%C3%A3o%20e%20Gest%C3%A3o&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:56:02Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 23295,
+   "sha256": "721acc89f8b81d3ffdbdd69ecaf547712c59a26c0ab4990bdcfe655c0755ef96",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Instituto%20Superior%20de%20Ci%C3%AAncias%20Empresariais%20e%20do%20Turismo%7CEscola%20Superior%20de%20Enfermagem%20do%20Porto%7CEscola%20Superior%20de%20Enfermagem%20de%20Santa%20Maria%7CViarco%7CAssocia%C3%A7%C3%A3o%20Industrial%20do%20Distrito%20de%20Aveiro%7COutglocal%20Consulting%7CConservat%C3%B3rio%20de%20M%C3%BAsica%20de%20Aveiro%20Calouste%20Gulbenkian%7CCentro%20de%20Estudos%20Ambientais%20e%20Marinhos%7CLiceu%20Nacional%20de%20Aveiro%7CEscola%20Comercial%20e%20Industrial%20de%20Aveiro%7CAssocia%C3%A7%C3%A3o%20Recreativa%20Eixense%7CBanda%20Amizade%7CEscola%20de%20M%C3%BAsica%20da%20Quinta%20do%20Picado%7CInstituto%20Superior%20de%20Ci%C3%AAncias%20da%20Informa%C3%A7%C3%A3o%20e%20da%20Administra%C3%A7%C3%A3o%7CSociedade%20Musical%20de%20Santa%20Cec%C3%ADlia%7CUniversidade%20de%20Aveiro%7CActive%20Space%20Technologies%7CCritical%20Software%7CAssocia%C3%A7%C3%A3o%20Acad%C3%A9mica%20de%20Coimbra%20h%C3%B3ckey%20a%20pat%C3%ADns%7CLivraria%20Almedina&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:56:07Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 3223,
+   "sha256": "93ecc61c41971b89993869d76124620917ca4550d1e11f4ff9141604a19b702a",
+   "result": "organisation articles (batch)"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&exintro=1&explaintext=1&exlimit=20&inprop=url&titles=Instituto%20Superior%20de%20Ci%C3%AAncias%20Empresariais%20e%20do%20Turismo%7CEscola%20Superior%20de%20Enfermagem%20do%20Porto%7CEscola%20Superior%20de%20Enfermagem%20de%20Santa%20Maria%7CViarco%7CAssocia%C3%A7%C3%A3o%20Industrial%20do%20Distrito%20de%20Aveiro%7COutglocal%20Consulting%7CConservat%C3%B3rio%20de%20M%C3%BAsica%20de%20Aveiro%20Calouste%20Gulbenkian%7CCentro%20de%20Estudos%20Ambientais%20e%20Marinhos%7CLiceu%20Nacional%20de%20Aveiro%7CEscola%20Comercial%20e%20Industrial%20de%20Aveiro%7CAssocia%C3%A7%C3%A3o%20Recreativa%20Eixense%7CBanda%20Amizade%7CEscola%20de%20M%C3%BAsica%20da%20Quinta%20do%20Picado%7CInstituto%20Superior%20de%20Ci%C3%AAncias%20da%20Informa%C3%A7%C3%A3o%20e%20da%20Administra%C3%A7%C3%A3o%7CSociedade%20Musical%20de%20Santa%20Cec%C3%ADlia%7CUniversidade%20de%20Aveiro%7CActive%20Space%20Technologies%7CCritical%20Software%7CAssocia%C3%A7%C3%A3o%20Acad%C3%A9mica%20de%20Coimbra%20h%C3%B3ckey%20a%20pat%C3%ADns%7CLivraria%20Almedina&format=json&formatversion=2&redirects=1",
+   "purpose": "api",
+   "at": "2026-12-02T12:56:08Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 3223,
+   "sha256": "4a3c9afaab8a8a8d2628cf26454002e3bf3e3ff77132b07a13eef89ee4c7fbd5",
+   "result": "organisation articles (batch)"
+  }
+ ]
+}

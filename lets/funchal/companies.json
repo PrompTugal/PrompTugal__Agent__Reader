@@ -1,0 +1,541 @@
+{
+ "town": "funchal",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Banco Internacional do Funchal",
+   "wikidata": "https://www.wikidata.org/entity/Q374487",
+   "website": "http://www.grupobanif.pt",
+   "industry": [
+    "universal bank"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q374487",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Pestana Hotel Group",
+   "wikidata": "https://www.wikidata.org/entity/Q7171485",
+   "website": "https://www.pestana.com/",
+   "industry": [
+    "hospitality industry"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7171485",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Empresa de Cervejas da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q10272528",
+   "website": "http://www.ecm.pt/",
+   "industry": [
+    "Indústria de bebidas",
+    "indústria cervejeira"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10272528",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Club Sports Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q18470733",
+   "website": "http://www.clubsportsmadeira.pt.vu/",
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18470733",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "E-Borealis",
+   "wikidata": "https://www.wikidata.org/entity/Q104119911",
+   "website": "http://www.e-borealis.com/",
+   "industry": [
+    "indústria da internet",
+    "publicidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104119911",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "CD Nacional Funchal",
+   "wikidata": "https://www.wikidata.org/entity/Q124398825",
+   "website": null,
+   "industry": [
+    "atividades desportivas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q124398825",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Empresa de Eletricidade da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q138337537",
+   "website": "https://www.eem.pt/",
+   "industry": [
+    "energy supply"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q138337537",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Frente MarFunchal",
+   "wikidata": "https://www.wikidata.org/entity/Q138600065",
+   "website": "https://frentemarfunchal.pt/",
+   "industry": [
+    "indústria de transporte",
+    "leisure industry"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q138600065",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "VastBlue Innovations",
+   "wikidata": "https://www.wikidata.org/entity/Q138848783",
+   "website": "https://www.vastblueinnovations.com",
+   "industry": [
+    "inteligência artificial"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q138848783",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Digitais Studio",
+   "wikidata": "https://www.wikidata.org/entity/Q141762719",
+   "website": "https://www.digitais-studio.pt/",
+   "industry": [
+    "marketing"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141762719",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Francisco Franco",
+   "wikidata": "https://www.wikidata.org/entity/Q28679221",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q28679221",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Administração e Línguas da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q48879632",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q48879632",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Esperança",
+   "wikidata": "https://www.wikidata.org/entity/Q111972317",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q111972317",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Mosteiro Novo",
+   "wikidata": "https://www.wikidata.org/entity/Q66816027",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66816027",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Hospício da Princesa Dona Maria Amélia",
+   "wikidata": "https://www.wikidata.org/entity/Q66816036",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q66816036",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Jaime Moniz",
+   "wikidata": "https://www.wikidata.org/entity/Q10274431",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274431",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Jardim Botânico da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q894636",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q894636",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Externato Comercial de Jofre Ramalho",
+   "wikidata": "https://www.wikidata.org/entity/Q112113048",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q112113048",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Profissional de Hotelaria e Turismo da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q111890617",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q111890617",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Quinta das Brotas",
+   "wikidata": "https://www.wikidata.org/entity/Q107311482",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q107311482",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Monte Palace Tropical Garden",
+   "wikidata": "https://www.wikidata.org/entity/Q43179137",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q43179137",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
+   "wikidata": "https://www.wikidata.org/entity/Q17372990",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q17372990",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Orquestra de Sopros do Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
+   "wikidata": "https://www.wikidata.org/entity/Q105122145",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105122145",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola da Ladeira",
+   "wikidata": "https://www.wikidata.org/entity/Q117074140",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q117074140",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Enfermagem de São José de Cluny",
+   "wikidata": "https://www.wikidata.org/entity/Q30253872",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253872",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Distrital do Funchal \"Os Guerrilhas\"",
+   "wikidata": "https://www.wikidata.org/entity/Q105098647",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105098647",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Municipal do Funchal",
+   "wikidata": "https://www.wikidata.org/entity/Q105119893",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105119893",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Edifício na rua das Mercês, n.º 41",
+   "wikidata": "https://www.wikidata.org/entity/Q109305858",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109305858",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Edifício na calçada do Pico, n.º 14",
+   "wikidata": "https://www.wikidata.org/entity/Q109305961",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109305961",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Quinta do Leme",
+   "wikidata": "https://www.wikidata.org/entity/Q10373072",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10373072",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade da Madeira",
+   "wikidata": "https://www.wikidata.org/entity/Q1434847",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q1434847",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Diocesano do Funchal",
+   "wikidata": "https://www.wikidata.org/entity/Q10369927",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10369927",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Madeira Interactive Technologies Institute",
+   "wikidata": "https://www.wikidata.org/entity/Q15243446",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q15243446",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Madeira Tecnopolo",
+   "wikidata": "https://www.wikidata.org/entity/Q6726840",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q6726840",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Maria Eugénia de Canavial",
+   "wikidata": "https://www.wikidata.org/entity/Q67188886",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q67188886",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio de Alfredo Bettencourt da Câmara",
+   "wikidata": "https://www.wikidata.org/entity/Q111972264",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q111972264",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio dos Jesuítas do Funchal",
+   "wikidata": "https://www.wikidata.org/entity/Q14541205",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q14541205",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio de São Luís",
+   "wikidata": "https://www.wikidata.org/entity/Q109339724",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q109339724",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Estudos de História do Atlântico",
+   "wikidata": "https://www.wikidata.org/entity/Q67587235",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q67587235",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Convento de Santa Clara",
+   "wikidata": "https://www.wikidata.org/entity/Q12029520",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q12029520",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

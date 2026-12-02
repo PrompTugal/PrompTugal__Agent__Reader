@@ -1,0 +1,135 @@
+{
+ "town": "ponta-delgada",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Ponta%20Delgada%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:39Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 196,
+   "sha256": "e029925f44aadd845ddaa403405a755b8c9493c8a353522b1ba5fb7b3279cf04",
+   "result": "resolve municipality"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ208149%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 1188,
+   "sha256": "1d757a14e58384cc49b0387168928779d7f54cb1245cce06ace580b31e2fc9b1",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ208149%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5895,
+   "sha256": "b8b7bcd489c9198a80545db3d9ed8770f1881ce33d26b0d961ab413784a47f9f",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Ponta%20Delgada&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:26Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 80963,
+   "sha256": "33d4e74fda9bacdc40206e52b9eb7654b665feebd8327ff4f98afc2ae9d1d77f",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68d51ff04b10187712ea7ce4/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:20Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13650,
+   "sha256": "8c9cec1be43d54108ec5afec2a23d3d810be5fdbe805bf2fefd29e033313fe47",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67807499a5481dc604590065/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:22Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7158,
+   "sha256": "30732ade81d9b64c1463f5e682e73b79cfcd9d1bba8d7e20f4ae8d1a3fe12256",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6af7459426256a8f1531a673/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:24Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8462,
+   "sha256": "19925893476146cb1b42fd93ef97a3b27a205b9051205eb48d3afa79bf5bab27",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a698fe4b345214dd62fcd70/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:25Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4491,
+   "sha256": "fd4e39c0dc0281994aae1cd0c926c4dba60e5fa24064ecf4294b233a5c4b6796",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a698fe3b345214dd62fcd6c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:27Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5884,
+   "sha256": "a9c2e9c6fd08a548adcc7f08e3510cf922878b44bb36fb1dd390df58f2d57735",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6aaccc5e8da39656303187f8/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:28Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7731,
+   "sha256": "58bc787d633fc8dd210a27cf068e42f67760d7653d762cc8d75b6b3572e8f8fc",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a6ae15ab345214dd62fcda7/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:30Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7607,
+   "sha256": "312c56018373e03a062c2f9f8047de229ac87a0ed1b885fc2a7c9847b3f66440",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Ponta%20Delgada&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:05Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 30345,
+   "sha256": "349a23adf5b869435d60533d902f0478f0baf7bc15c7050ecf2503ff190020f3",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Ponta%20Delgada&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:05Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "ea9d48bab2998f1c4b94c2a0d60f77fa24feaca7bae74fa2618cdf9d037f942b",
+   "result": "town article"
+  }
+ ]
+}

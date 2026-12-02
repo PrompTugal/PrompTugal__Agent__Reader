@@ -1,0 +1,92 @@
+{
+ "town": "coimbra",
+ "week": "2026-W34",
+ "count": 2,
+ "tech": 2,
+ "items": [
+  {
+   "id": "1ea197521617b5da",
+   "title": "Metro Mondego",
+   "url": "https://dados.gov.pt/datasets/metro-mondego",
+   "date": "2026-08-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [],
+   "topics": [
+    "tech",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:57Z",
+   "first_seen": "2026-12-02T12:52:57Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/metro-mondego",
+   "content": "Este conjunto de dados oferece uma compilação abrangente e detalhada de toda a informação geoespacial relativa ao sistema de Metrobus de Coimbra.\n\nDesenhado para apoiar o planeamento de mobilidade, análises territoriais e o desenvolvimento de soluções tecnológicas (como aplicações de navegação), este repositório disponibiliza os elementos centrais da rede de transportes públicos da região, incluindo:\n\nParagens e Infraestruturas: Localização exata de todos os pontos de recolha, abrigos e terminais de passageiros distribuídos pelos vários concelhos.\n\nPercursos e Itinerários: Traçados geográficos que representam os percursos completos das diferentes carreiras e linhas, permitindo mapear o fluxo e a cobertura do serviço de transportes.\n\nPara garantir a máxima interoperabilidade e facilidade de integração com diferentes ferramentas e Sistemas de Informação Geográfica (SIG), os dados são fornecidos nos seguintes formatos:\n\nKML / KMZ: O formato ideal para visualizações rápidas e integrações web, permitindo a exploração direta dos dados em plataformas de mapas tridimensionais, como o Google Earth.",
+   "facts": [
+    [
+     "Metro Mondego",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/metro-mondego"
+    ],
+    [
+     "Metro Mondego",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/metro-mondego"
+    ],
+    [
+     "Metro Mondego",
+     "last_modified",
+     "2026-08-17",
+     "https://dados.gov.pt/datasets/metro-mondego"
+    ]
+   ]
+  },
+  {
+   "id": "50e3f5364e2eeb54",
+   "title": "Sistema Intermunicipal de Transportes",
+   "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes",
+   "date": "2026-08-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [],
+   "topics": [
+    "tech",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:59Z",
+   "first_seen": "2026-12-02T12:52:59Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ; read 2026-12-02; source https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes",
+   "content": "Este conjunto de dados oferece uma compilação abrangente e detalhada de toda a informação geoespacial relativa ao sistema intermunicipal de transportes da Região de Coimbra.\n\nDesenhado para apoiar o planeamento de mobilidade, análises territoriais e o desenvolvimento de soluções tecnológicas (como aplicações de navegação), este repositório disponibiliza os elementos centrais da rede de transportes públicos da região, incluindo:\n\nParagens e Infraestruturas: Localização exata de todos os pontos de recolha, abrigos e terminais de passageiros distribuídos pelos vários concelhos.\n\nPercursos e Itinerários: Traçados geográficos que representam os percursos completos das diferentes carreiras e linhas, permitindo mapear o fluxo e a cobertura do serviço de transportes.\n\nPara garantir a máxima interoperabilidade e facilidade de integração com diferentes ferramentas e Sistemas de Informação Geográfica (SIG), os dados são fornecidos nos seguintes formatos:\n\nGeopackage (.gpkg): O formato moderno e aberto (standard OGC), otimizado para armazenar dados espaciais e os respetivos atributos de forma leve e estruturada num único ficheiro.\n\nShapefile (.shp): O formato clássico e universal, amplamente suportado por praticamente qualquer software de análise espacial, como o QGIS ou o ArcGIS.\n\nKML / KMZ: O formato ideal para visualizações rápidas e integrações web, permitindo a exploração direta dos dados em plataformas de mapas tridimensionais, como o Google Earth.",
+   "facts": [
+    [
+     "Sistema Intermunicipal de Transportes",
+     "published_by",
+     "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra) ",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes"
+    ],
+    [
+     "Sistema Intermunicipal de Transportes",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes"
+    ],
+    [
+     "Sistema Intermunicipal de Transportes",
+     "last_modified",
+     "2026-08-17",
+     "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes"
+    ]
+   ]
+  }
+ ]
+}

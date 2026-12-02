@@ -1,0 +1,557 @@
+{
+ "town": "braga",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Associação Industrial do Minho",
+   "wikidata": "https://www.wikidata.org/entity/Q9634415",
+   "website": null,
+   "industry": [
+    "associações empresariais e profissionais, sindicatos"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q9634415",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Keep Solutions",
+   "wikidata": "https://www.wikidata.org/entity/Q30290196",
+   "website": "https://www.keep.pt",
+   "industry": [
+    "indústria de software"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30290196",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Grupo Casais",
+   "wikidata": "https://www.wikidata.org/entity/Q140775092",
+   "website": "https://casais.pt/",
+   "industry": [
+    "construction industry"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q140775092",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Cozecare",
+   "wikidata": "https://www.wikidata.org/entity/Q141181643",
+   "website": "https://cozecare.com/",
+   "industry": [
+    "indústria de saúde"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141181643",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Vimieiro",
+   "wikidata": "https://www.wikidata.org/entity/Q103995265",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995265",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Trandeiras",
+   "wikidata": "https://www.wikidata.org/entity/Q103995253",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995253",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Outeiro",
+   "wikidata": "https://www.wikidata.org/entity/Q103995171",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995171",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Real",
+   "wikidata": "https://www.wikidata.org/entity/Q103995194",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995194",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Clube dos Caçadores de Braga",
+   "wikidata": "https://www.wikidata.org/entity/Q141665615",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141665615",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária Adães Bermudes em Tadim",
+   "wikidata": "https://www.wikidata.org/entity/Q103995123",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995123",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Tadim",
+   "wikidata": "https://www.wikidata.org/entity/Q103995240",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995240",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de São Vítor",
+   "wikidata": "https://www.wikidata.org/entity/Q103995227",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995227",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Capela",
+   "wikidata": "https://www.wikidata.org/entity/Q103995145",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995145",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária do Redondal",
+   "wikidata": "https://www.wikidata.org/entity/Q103995276",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995276",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Musical de Cabreiros",
+   "wikidata": "https://www.wikidata.org/entity/Q105080771",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q105080771",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu Feminino de Braga",
+   "wikidata": "https://www.wikidata.org/entity/Q89601842",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q89601842",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio Dom Diogo de Sousa",
+   "wikidata": "https://www.wikidata.org/entity/Q5150403",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5150403",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Cantina do Bairro de Casas Económicas de Braga",
+   "wikidata": "https://www.wikidata.org/entity/Q103995105",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995105",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Carrascal",
+   "wikidata": "https://www.wikidata.org/entity/Q103995159",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995159",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Padim da Graça",
+   "wikidata": "https://www.wikidata.org/entity/Q103995183",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995183",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária de Ruães",
+   "wikidata": "https://www.wikidata.org/entity/Q103995215",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995215",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Educação Rodoviária",
+   "wikidata": "https://www.wikidata.org/entity/Q10274604",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274604",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola básica de Palmeira",
+   "wikidata": "https://www.wikidata.org/entity/Q103980506",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103980506",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Industrial e Comercial de Braga",
+   "wikidata": "https://www.wikidata.org/entity/Q89601923",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q89601923",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Preparatória de Braga",
+   "wikidata": "https://www.wikidata.org/entity/Q89601927",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q89601927",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "QuantaLab",
+   "wikidata": "https://www.wikidata.org/entity/Q97099000",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q97099000",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária de Sá de Miranda",
+   "wikidata": "https://www.wikidata.org/entity/Q5397342",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5397342",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Filosofia e Ciências Sociais",
+   "wikidata": "https://www.wikidata.org/entity/Q141135033",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141135033",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Calouste Gulbenkian",
+   "wikidata": "https://www.wikidata.org/entity/Q103992848",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103992848",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio São Geraldo",
+   "wikidata": "https://www.wikidata.org/entity/Q132863108",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q132863108",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Técnica Superior Profissional - IPCA",
+   "wikidata": "https://www.wikidata.org/entity/Q136075007",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q136075007",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária de Alberto Sampaio",
+   "wikidata": "https://www.wikidata.org/entity/Q10274447",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274447",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Investigação em Psicologia",
+   "wikidata": "https://www.wikidata.org/entity/Q18484713",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q18484713",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Engenharia",
+   "wikidata": "https://www.wikidata.org/entity/Q10274617",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274617",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Ciências",
+   "wikidata": "https://www.wikidata.org/entity/Q10274588",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274588",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "lab2pt",
+   "wikidata": "https://www.wikidata.org/entity/Q116235689",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q116235689",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Politécnica do Cávado e do Ave",
+   "wikidata": "https://www.wikidata.org/entity/Q10302640",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302640",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Seminário Conciliar de São Pedro e São Paulo",
+   "wikidata": "https://www.wikidata.org/entity/Q10369923",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10369923",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Colégio de São Paulo",
+   "wikidata": "https://www.wikidata.org/entity/Q103995089",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995089",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária da Sé",
+   "wikidata": "https://www.wikidata.org/entity/Q103995126",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995126",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Primária n.º 9 de Maximinos",
+   "wikidata": "https://www.wikidata.org/entity/Q103995285",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q103995285",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade do Minho",
+   "wikidata": "https://www.wikidata.org/entity/Q29673",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29673",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

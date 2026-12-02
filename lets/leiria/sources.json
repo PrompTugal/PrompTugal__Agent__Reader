@@ -1,0 +1,91 @@
+{
+ "town": "leiria",
+ "region": "Centro",
+ "updated": "2026-12-02T12:56:55Z",
+ "sources": [
+  {
+   "name": "Wikidata",
+   "type": "open_data",
+   "home": "https://www.wikidata.org/",
+   "host": "query.wikidata.org",
+   "status": "usable_feed",
+   "reason": "36 organisations and institutions returned; CC0",
+   "method": "api",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": null,
+    "disallows_all": null,
+    "blocks_all_for": [],
+    "note": "robots.txt not in grant for this host; open API under the stated user agent"
+   },
+   "terms": "rights class A, register 686a463 (CC0)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:56:55Z",
+   "counted_as": "used"
+  },
+  {
+   "name": "dados.gov.pt",
+   "type": "open_data",
+   "home": "https://dados.gov.pt/",
+   "host": "dados.gov.pt",
+   "status": "usable_feed",
+   "reason": "2 open-licence datasets modified in 2026 matching the town name; 0 older",
+   "method": "api",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": null,
+    "disallows_all": null,
+    "blocks_all_for": [],
+    "note": "robots.txt not requested (not in grant)"
+   },
+   "terms": "rights class A, register 686a463 (CC0, CC BY, OGL, ODbL, CC BY-SA kept)",
+   "items_2026": 2,
+   "probed_at": "2026-12-02T12:56:55Z",
+   "counted_as": "used"
+  },
+  {
+   "name": "Wikipedia pt and en",
+   "type": "open_data",
+   "home": "https://pt.wikipedia.org/",
+   "host": "pt.wikipedia.org / en.wikipedia.org",
+   "status": "refused",
+   "reason": "1 responses read, 1 answered 429 (too many requests); stopped, not retried",
+   "method": "api",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": null,
+    "disallows_all": null,
+    "blocks_all_for": [],
+    "note": "robots.txt not in grant for this host; open API under the stated user agent"
+   },
+   "terms": "rights class A, register 686a463 (CC BY-SA 4.0 with title, link and change note)",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:56:55Z",
+   "counted_as": "refused_us"
+  },
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "type": "open_data",
+   "home": "https://www.openstreetmap.org/",
+   "host": "overpass-api.de",
+   "status": "no_feed",
+   "reason": "not started: waits for cl-6.rights or a person to confirm in register 686a463",
+   "method": "none",
+   "feeds": [],
+   "sitemaps": [],
+   "robots": {
+    "disallow_count": null,
+    "disallows_all": null,
+    "blocks_all_for": [],
+    "note": "robots.txt not in grant for this host; open API under the stated user agent"
+   },
+   "terms": "not yet confirmed",
+   "items_2026": 0,
+   "probed_at": "2026-12-02T12:56:55Z",
+   "counted_as": "no_route"
+  }
+ ]
+}

@@ -1,0 +1,1349 @@
+{
+ "town": "lisboa",
+ "week": "2026-W47",
+ "count": 27,
+ "tech": 3,
+ "items": [
+  {
+   "id": "6bf1135732f8cc02",
+   "title": "Rede HFR - Lisboa",
+   "url": "https://dados.gov.pt/datasets/rede-hfr-lisboa",
+   "date": "2026-11-16",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "correntes-de-superficie",
+    "detecao-remota",
+    "hvd",
+    "ih",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "instalacoes-de-monitorizacao-do-ambiente",
+    "local",
+    "marine-regions-and-units-marine-strategy-framework-directive",
+    "monitorizacao-e-controle-de-qualidade-do-meio-marinho",
+    "monizee",
+    "nodc-pt",
+    "observacao-da-terra-e-do-ambiente",
+    "oceanografia",
+    "oceanografia-fisica",
+    "oceanos",
+    "ondas",
+    "radar-hf",
+    "snig-dgterritorio-gov-pt"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "governance"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:12Z",
+   "first_seen": "2026-12-02T12:53:12Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/rede-hfr-lisboa",
+   "content": "A rede radar de alta frequência HFR - Lisboa é composta por duas estações (EPSM, JLSM) que são usadas ​​para calcular o mapa de vetores das correntes superficiais na área de cobertura sobreposta. \nA rede permite obter registos horários das correntes de superfície e das ondas em todas as estações.\nA antena JLSM emite em uma frequência de funcionamento central de 12,430 MHz e a antena EPSM emite em uma frequência de funcionamento central de 12,923 MHz. \nEsta rede adquire dados horários de correntes radiais com espaçamento de 1,500 km, cobertura radial próxima dos 90 km e cobertura temporal de 75 min.\nA manutenção técnica e operação é assegurada pelo Instituto Hidrográfico (https://www.hidrografico.pt/).\nInformações adicionais sobre esta rede podem ser encontradas  no portal do Nodo Europeu de HFR (https://www.hfrnode.eu/networks/hfr-lisboa/).\nEste conjunto de dados integra os Conjuntos de Dados de Elevado Valor/HVD identificados de acordo com o Regulamento de Execução n.º 2023/138 da Diretiva (UE) 2019/1024, relativa aos dados abertos e à reutilização de informações do setor público.\n\nCitação:\nInstituto Hidrográfico. (2012). High Frequency Radar Lisboa network (HFR-Lisboa). European HFR-Node. https://doi.org/10.57762/v31p-h205",
+   "facts": [
+    [
+     "Rede HFR - Lisboa",
+     "published_by",
+     "Instituto Hidrográfico",
+     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
+    ],
+    [
+     "Rede HFR - Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
+    ],
+    [
+     "Rede HFR - Lisboa",
+     "last_modified",
+     "2026-11-16",
+     "https://dados.gov.pt/datasets/rede-hfr-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "22110b4084110312",
+   "title": "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
+   "url": "https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "epap",
+    "mappe",
+    "mobilidade",
+    "mobility",
+    "pedestrian-potential",
+    "potencial-pedonal"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:40Z",
+   "first_seen": "2026-12-02T12:53:40Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa",
+   "content": "Modelo preditivo em formato raster que indica onde é mais provável existir peões na cidade de Lisboa.",
+   "facts": [
+    [
+     "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa"
+    ],
+    [
+     "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa"
+    ],
+    [
+     "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "2ca94160218c7081",
+   "title": "CM Lisboa - Empresas Municipais",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "camara-municipal-de-lisboa",
+    "cml",
+    "dados-cm-lisboa-pt",
+    "lisbon-city-council",
+    "municipio-de-lisboa",
+    "opendata",
+    "poi"
+   ],
+   "topics": [
+    "economy",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:24Z",
+   "first_seen": "2026-12-02T12:53:24Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais",
+   "content": "Conjunto de dados relativos a \"Empresas Municipais de Lisboa\". Web map services providing data concerning \"Lisbon City Council's Companies\".",
+   "facts": [
+    [
+     "CM Lisboa - Empresas Municipais",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais"
+    ],
+    [
+     "CM Lisboa - Empresas Municipais",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais"
+    ],
+    [
+     "CM Lisboa - Empresas Municipais",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais"
+    ]
+   ]
+  },
+  {
+   "id": "38f18dd1062bc314",
+   "title": "CM Lisboa - Paços do Concelho",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "camara-municipal-de-lisboa",
+    "cml",
+    "dados-cm-lisboa-pt",
+    "lisbon-city-council",
+    "opendata",
+    "poi"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:23Z",
+   "first_seen": "2026-12-02T12:53:23Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho",
+   "content": "Conjunto de dados relativos aos \"Paços do Concelho de Lisboa\". Dataset of \"Lisbon City Council's City Hall\".",
+   "facts": [
+    [
+     "CM Lisboa - Paços do Concelho",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho"
+    ],
+    [
+     "CM Lisboa - Paços do Concelho",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho"
+    ],
+    [
+     "CM Lisboa - Paços do Concelho",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho"
+    ]
+   ]
+  },
+  {
+   "id": "4115ae731a3da755",
+   "title": "Modelo Batimétrico do Porto de Lisboa",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "altimetria",
+    "altimetry",
+    "bathymetric-model",
+    "bathymetry",
+    "batimetria",
+    "dados-cm-lisboa-pt",
+    "depth",
+    "grid",
+    "modelo-batimetrico",
+    "profundidade"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:05Z",
+   "first_seen": "2026-12-02T12:52:05Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
+   "content": "Modelo batimétrico de malha regular do Porto de Lisboa com uma resolução espacial de 100 metros.",
+   "facts": [
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "published_by",
+     "Instituto Hidrográfico",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ],
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ],
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "421b9c85ea3c93c5",
+   "title": "Lojas Sociais de Lisboa",
+   "url": "https://dados.gov.pt/datasets/lojas-sociais-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "economia-social",
+    "lojas-sociais",
+    "reuse",
+    "reutilizacao",
+    "social-economy",
+    "social-store"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:20Z",
+   "first_seen": "2026-12-02T12:53:20Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lojas-sociais-de-lisboa",
+   "content": "Informação sobre as lojas sociais de Lisboa e os seus recursos.",
+   "facts": [
+    [
+     "Lojas Sociais de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/lojas-sociais-de-lisboa"
+    ],
+    [
+     "Lojas Sociais de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/lojas-sociais-de-lisboa"
+    ],
+    [
+     "Lojas Sociais de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/lojas-sociais-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "843505b222eb8c2a",
+   "title": "Índice de Atropelamentos em Lisboa",
+   "url": "https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "atropelamentos",
+    "dados-cm-lisboa-pt",
+    "epap",
+    "lisboa",
+    "lisbon",
+    "mobilidade",
+    "mobility",
+    "run-over-accidents",
+    "sinal"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:39Z",
+   "first_seen": "2026-12-02T12:53:39Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa",
+   "content": "Distribuição do índice pelo território de Lisboa (Concelho), calculado com base nos atropelamentos ocorridos em 2013 e 2015. O índice de atropelamentos é uma medida síntese calculada a partir do índice de sinistralidade e da concentração dos atropelamentos. Toma por referência os três anos mais recentes. A classificação final do índice é feita com base em categorias distribuídas por níveis.",
+   "facts": [
+    [
+     "Índice de Atropelamentos em Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa"
+    ],
+    [
+     "Índice de Atropelamentos em Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa"
+    ],
+    [
+     "Índice de Atropelamentos em Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "a5f4870ead4c1083",
+   "title": "Monitorização de Parâmetros Ambientais da Cidade de Lisboa - Histórico 15/07/2021 a 15/01/2024",
+   "url": "https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ambiente",
+    "cidade-de-lisboa",
+    "clima",
+    "dados-cm-lisboa-pt",
+    "estado-do-tempo",
+    "evento",
+    "meteorologia",
+    "mobilidade",
+    "monitorizacao",
+    "parametros",
+    "precipitacao",
+    "qualidade-do-ar",
+    "ruido",
+    "sensores",
+    "temperatura",
+    "transito"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "culture",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:55Z",
+   "first_seen": "2026-12-02T12:53:55Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024",
+   "content": "Conjunto de parâmetros ambientais inclui: Qualidade do Ar, Ruído, Estado do Tempo e Tráfego. Valores dos parâmetros ambientais obtidos dos sensores instalados em diversos locais da cidade de Lisboa. Inclui na Qualidade do Ar: CO (mg/m3), NO2 (ug/m3), O3 (ug/m3), PM2.5 (ug/m3), PM10 (ug/m3), SO2 (ug/m3), C6H6 (ug/m3); Ruído: LAeq (dB(A)); Meteorologia: Temperatura (Grau C), Pressão Atmosférica (mbar), Humidade Relativa, (%) Intensidade do Vento (km/h), Direção do Vento (Grau), Precipitação (mm), Radiação Global (um) e Radiação UV (Índice UV). A monitorização foi realizada de 15 de julho de 2021 a 15 de janeiro de 2024.",
+   "facts": [
+    [
+     "Monitorização de Parâmetros Ambientais da Cidade de Lisboa - Histórico 15/07/2021 a 15/01/2024",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024"
+    ],
+    [
+     "Monitorização de Parâmetros Ambientais da Cidade de Lisboa - Histórico 15/07/2021 a 15/01/2024",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024"
+    ],
+    [
+     "Monitorização de Parâmetros Ambientais da Cidade de Lisboa - Histórico 15/07/2021 a 15/01/2024",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024"
+    ]
+   ]
+  },
+  {
+   "id": "b3b618f18479ff6b",
+   "title": "Carta de potencial solar de Lisboa",
+   "url": "https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "buildings",
+    "clima",
+    "climate",
+    "dados-cm-lisboa-pt",
+    "edificios",
+    "energia",
+    "energia-renovavel",
+    "energy",
+    "renewable-energy",
+    "sol",
+    "solar",
+    "sun",
+    "sustainability",
+    "sustentabilidade"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:32Z",
+   "first_seen": "2026-12-02T12:53:32Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Lisboa E-Nova; read 2026-12-02; source https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa",
+   "content": "Carta que permite identificar o potencial solar para todos os edifícios de Lisboa.",
+   "facts": [
+    [
+     "Carta de potencial solar de Lisboa",
+     "published_by",
+     "Lisboa E-Nova",
+     "https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa"
+    ],
+    [
+     "Carta de potencial solar de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa"
+    ],
+    [
+     "Carta de potencial solar de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "bd99c2abb4f04428",
+   "title": "Agenda Cultural de Lisboa",
+   "url": "https://dados.gov.pt/datasets/agenda-cultural-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cultura",
+    "culture",
+    "dados-cm-lisboa-pt",
+    "eventos",
+    "events"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:18Z",
+   "first_seen": "2026-12-02T12:53:18Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/agenda-cultural-de-lisboa",
+   "content": "Dados dos eventos publicados na Agenda Cultural de Lisboa",
+   "facts": [
+    [
+     "Agenda Cultural de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/agenda-cultural-de-lisboa"
+    ],
+    [
+     "Agenda Cultural de Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/agenda-cultural-de-lisboa"
+    ],
+    [
+     "Agenda Cultural de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/agenda-cultural-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "216eb0c3cc47874e",
+   "title": "CM Lisboa - Atendimento",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "camara-municipal-de-lisboa",
+    "cml",
+    "dados-cm-lisboa-pt",
+    "lisbon-city-council",
+    "opendata",
+    "poi"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:17Z",
+   "first_seen": "2026-12-02T12:53:17Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+   "content": "Serviço de mapa com indicação dos serviços de Atendimento da Câmara Municipal de Lisboa. Map service with indication of the Lisbon City Council's Customer Service.",
+   "facts": [
+    [
+     "CM Lisboa - Atendimento",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/cm-lisboa-atendimento"
+    ],
+    [
+     "CM Lisboa - Atendimento",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/cm-lisboa-atendimento"
+    ],
+    [
+     "CM Lisboa - Atendimento",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/cm-lisboa-atendimento"
+    ]
+   ]
+  },
+  {
+   "id": "235ad956c641f3b0",
+   "title": "Projetos vencedores referentes ao Orçamento Participativo de Lisboa",
+   "url": "https://dados.gov.pt/datasets/lis",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "lisbon-municipality",
+    "op",
+    "op-cml",
+    "op-vencedores",
+    "participatory-budgeting",
+    "participatory-budgeting-winners",
+    "participatory-projects",
+    "projetos-op",
+    "vencedores-op"
+   ],
+   "topics": [
+    "economy"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:42Z",
+   "first_seen": "2026-12-02T12:53:42Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lis",
+   "content": "Projetos vencedores por votação do cidadão, referentes ao Orçamento Participativo de Lisboa (de 2008 a 2015).",
+   "facts": [
+    [
+     "Projetos vencedores referentes ao Orçamento Participativo de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/lis"
+    ],
+    [
+     "Projetos vencedores referentes ao Orçamento Participativo de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/lis"
+    ],
+    [
+     "Projetos vencedores referentes ao Orçamento Participativo de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/lis"
+    ]
+   ]
+  },
+  {
+   "id": "3cb570222188a6cb",
+   "title": "Inquérito à Satisfação com a Rede de Bibliotecas de Lisboa",
+   "url": "https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "avaliacao",
+    "bibliotecas",
+    "dados-cm-lisboa-pt"
+   ],
+   "topics": [
+    "tech",
+    "culture"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:48Z",
+   "first_seen": "2026-12-02T12:53:48Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa",
+   "content": "Resultados dos inquéritos anuais realizados, entre 2014 e 2017, aos utilizadores da Rede de Bibliotecas de Lisboa com o objectivo de aferir o seu grau de satisfação",
+   "facts": [
+    [
+     "Inquérito à Satisfação com a Rede de Bibliotecas de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa"
+    ],
+    [
+     "Inquérito à Satisfação com a Rede de Bibliotecas de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa"
+    ],
+    [
+     "Inquérito à Satisfação com a Rede de Bibliotecas de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "45ce68117cea7436",
+   "title": "Localização e identificação das Casas Religiosas de Lisboa existentes em 2015",
+   "url": "https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "heritage",
+    "patrimonio"
+   ],
+   "topics": [
+    "innovation",
+    "culture"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:50Z",
+   "first_seen": "2026-12-02T12:53:50Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1",
+   "content": "Dados resultantes do projecto de investigação LxConventos: da Cidade Sacra à Cidade Laica. A extinção das ordens religiosas e as dinâmicas de transformação urbana na Lisboa do século XIX (PTDC/CPC-HAT/4703/2012).",
+   "facts": [
+    [
+     "Localização e identificação das Casas Religiosas de Lisboa existentes em 2015",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1"
+    ],
+    [
+     "Localização e identificação das Casas Religiosas de Lisboa existentes em 2015",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1"
+    ],
+    [
+     "Localização e identificação das Casas Religiosas de Lisboa existentes em 2015",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1"
+    ]
+   ]
+  },
+  {
+   "id": "49c0106c59ce2e4b",
+   "title": "Valores das rendas de habitação social do Município de Lisboa",
+   "url": "https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arrendamento",
+    "dados-cm-lisboa-pt",
+    "habitacao-lisboa",
+    "habitacao-social",
+    "housing-stock",
+    "lease",
+    "lisbon-housing",
+    "parque-habitacional",
+    "rendas",
+    "rent",
+    "social-housing"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:47Z",
+   "first_seen": "2026-12-02T12:53:47Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa",
+   "content": "Valores das rendas de habitação social do Município de Lisboa: percentagem dos valores de rendas por escalões no ano 2015.",
+   "facts": [
+    [
+     "Valores das rendas de habitação social do Município de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa"
+    ],
+    [
+     "Valores das rendas de habitação social do Município de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa"
+    ],
+    [
+     "Valores das rendas de habitação social do Município de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "502fb5ddd4632861",
+   "title": "Lisboa. Pontos de encontro - Emergência",
+   "url": "https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "civil-defence-services",
+    "dados-cm-lisboa-pt",
+    "fire-departments",
+    "geodados",
+    "meeting-points",
+    "opendata",
+    "poi",
+    "pontos-de-encontro",
+    "segurancasocorro",
+    "socorro"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:28Z",
+   "first_seen": "2026-12-02T12:53:28Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia",
+   "content": "Serviço de mapa com indicação da localização de proteção civil e na Cidade de Lisboa. (PMEPC_PE_PT).",
+   "facts": [
+    [
+     "Lisboa. Pontos de encontro - Emergência",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia"
+    ],
+    [
+     "Lisboa. Pontos de encontro - Emergência",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia"
+    ],
+    [
+     "Lisboa. Pontos de encontro - Emergência",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia"
+    ]
+   ]
+  },
+  {
+   "id": "6711a7efcb2dd9cf",
+   "title": "Grandes Parques e Jardins de Lisboa",
+   "url": "https://dados.gov.pt/datasets/espacos-verdes",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "boundaries",
+    "cartografia",
+    "cartography",
+    "dados-cm-lisboa-pt",
+    "limites",
+    "limites-administrativos",
+    "lisboa",
+    "lisbon"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:29Z",
+   "first_seen": "2026-12-02T12:53:29Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/espacos-verdes",
+   "content": "Conjunto de dados referentes a \"Espaços Verdes\" de Lisboa. Dataset of Lisbon's \"Green Areas\"",
+   "facts": [
+    [
+     "Grandes Parques e Jardins de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/espacos-verdes"
+    ],
+    [
+     "Grandes Parques e Jardins de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/espacos-verdes"
+    ],
+    [
+     "Grandes Parques e Jardins de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/espacos-verdes"
+    ]
+   ]
+  },
+  {
+   "id": "68142683714c0cf0",
+   "title": "Apoio Financeiro ao abrigo do Regulamento de Atribuição de Apoios pelo Município de Lisboa (RAAML)",
+   "url": "https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "apoio-financeiro",
+    "area-social",
+    "dados-cm-lisboa-pt",
+    "financial-support",
+    "raaml",
+    "regulation-supports-assignment-by-lisbon-municipality",
+    "social-area"
+   ],
+   "topics": [
+    "culture",
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:53Z",
+   "first_seen": "2026-12-02T12:53:53Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml",
+   "content": "Tendo em conta os princípios da legalidade e transparência foi aprovado em 2008 um Regulamento de Atribuição de Apoios pelo Município de Lisboa - RAAML - que permite garantir a equidade e o controlo na atribuição desses apoios, quer sejam de carácter financeiro ou não financeiro. Esses apoios resultam das atribuições e políticas municipais em matéria de desenvolvimento cultural, social, recreativo, desportivo ou outros e destinam-se a apoiar entidades vocacionadas para a promoção do bem-estar e da qualidade de vida da população, através da concretização de programas, projetos ou atividades que prossigam o interesse municipal. Podem candidatar-se a estes apoios entidades e organismos legalmente existentes, designadamente Associações, Fundações Instituições Particulares de Solidariedade Social ou outras entidades que prossigam fins de interesse público municipal.",
+   "facts": [
+    [
+     "Apoio Financeiro ao abrigo do Regulamento de Atribuição de Apoios pelo Município de Lisboa (RAAML)",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml"
+    ],
+    [
+     "Apoio Financeiro ao abrigo do Regulamento de Atribuição de Apoios pelo Município de Lisboa (RAAML)",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml"
+    ],
+    [
+     "Apoio Financeiro ao abrigo do Regulamento de Atribuição de Apoios pelo Município de Lisboa (RAAML)",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml"
+    ]
+   ]
+  },
+  {
+   "id": "6bc4b69d7f39f3e7",
+   "title": "Medidas de Desempenho do Arquivo Municipal de Lisboa",
+   "url": "https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "arquivo-municipal",
+    "avaliacao",
+    "dados-cm-lisboa-pt",
+    "estatistica",
+    "municipal-archive",
+    "statistics"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:37Z",
+   "first_seen": "2026-12-02T12:53:37Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa",
+   "content": "Medidas de desempenho do Arquivo Municipal de Lisboa no período compreendido entre 2015 e 2016",
+   "facts": [
+    [
+     "Medidas de Desempenho do Arquivo Municipal de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa"
+    ],
+    [
+     "Medidas de Desempenho do Arquivo Municipal de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa"
+    ],
+    [
+     "Medidas de Desempenho do Arquivo Municipal de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "740642a8674fd843",
+   "title": "Carta de Tipo de Solos",
+   "url": "https://dados.gov.pt/datasets/carta-de-tipo-de-solos",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ambiente",
+    "dados-cm-lisboa-pt",
+    "environment",
+    "soils",
+    "solos",
+    "terrain",
+    "terreno"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:06Z",
+   "first_seen": "2026-12-02T12:54:06Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/carta-de-tipo-de-solos",
+   "content": "Carta do tipo de solos do concelho de Lisboa, com base na litologia predominante nas unidades geológicas de Lisboa.",
+   "facts": [
+    [
+     "Carta de Tipo de Solos",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/carta-de-tipo-de-solos"
+    ],
+    [
+     "Carta de Tipo de Solos",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/carta-de-tipo-de-solos"
+    ],
+    [
+     "Carta de Tipo de Solos",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/carta-de-tipo-de-solos"
+    ]
+   ]
+  },
+  {
+   "id": "8223e8c456b19f48",
+   "title": "Agrupamentos de Escolas de Lisboa",
+   "url": "https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "agrupamentos-de-escolas",
+    "dados-cm-lisboa-pt",
+    "ensino"
+   ],
+   "topics": [
+    "education"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:34Z",
+   "first_seen": "2026-12-02T12:53:34Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa",
+   "content": "Listagem dos Agrupamentos de Escolas de Lisboa e dos estabelecimentos de ensino que os integram, com respetiva caraterização e contatos. Listagem de Escolas Não Agrupadas - com caraterização e contatos.",
+   "facts": [
+    [
+     "Agrupamentos de Escolas de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa"
+    ],
+    [
+     "Agrupamentos de Escolas de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa"
+    ],
+    [
+     "Agrupamentos de Escolas de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "8c60bd331f354573",
+   "title": "Desporto Entidades Desportivas",
+   "url": "https://dados.gov.pt/datasets/desporto-entidadesdesportivas",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "clube",
+    "dados-cm-lisboa-pt",
+    "desporto",
+    "entidade",
+    "lisboa",
+    "sport-association",
+    "sports"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:08Z",
+   "first_seen": "2026-12-02T12:54:08Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/desporto-entidadesdesportivas",
+   "content": "Conjunto de dados referentes a \"Entidades Públicas e Privadas\" que enquadram prática desportiva regular, sedeadas no concelho de Lisboa ou que sejam titulares de instalações desportivas localizadas no concelho de Lisboa. Outras organizações do associativismo desportivo, nomeadamente Federações Desportivas, Associações Territoriais e Associações de Agentes Desportivos. Dataset of Public and private entities, that have regular sports practices, or possess sports facilities located in Lisbon's municipality. Includes other sports associations.",
+   "facts": [
+    [
+     "Desporto Entidades Desportivas",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/desporto-entidadesdesportivas"
+    ],
+    [
+     "Desporto Entidades Desportivas",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/desporto-entidadesdesportivas"
+    ],
+    [
+     "Desporto Entidades Desportivas",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/desporto-entidadesdesportivas"
+    ]
+   ]
+  },
+  {
+   "id": "90118a76e5b89c6a",
+   "title": "Eventos e Programas Desportivos previstos para Lisboa",
+   "url": "https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "agenda",
+    "atividade-desportiva",
+    "dados-cm-lisboa-pt",
+    "desporto",
+    "evento",
+    "scheduled-sporting-events",
+    "sporting-events",
+    "sporting-events-calendar",
+    "sporting-events-calendar-september-december-2016",
+    "sports"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:45Z",
+   "first_seen": "2026-12-02T12:53:45Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa",
+   "content": "Lista informativa das actividades desportivas de âmbito Internacional, Nacional, Concelhio e Local, previstas de setembro a dezembro de 2016 e março e dezembro de 2017, na cidade de Lisboa.",
+   "facts": [
+    [
+     "Eventos e Programas Desportivos previstos para Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa"
+    ],
+    [
+     "Eventos e Programas Desportivos previstos para Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa"
+    ],
+    [
+     "Eventos e Programas Desportivos previstos para Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "953752576d35dd30",
+   "title": "Efemérides do quotidiano de Lisboa até 1921",
+   "url": "https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "concelho-de-lisboa",
+    "dados-cm-lisboa-pt",
+    "lisbon-city-council"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:36Z",
+   "first_seen": "2026-12-02T12:53:36Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920",
+   "content": "Data e descrição de acontecimentos relevantes na cidade de Lisboa até 1921, incluindo as respectivas fontes de informação.",
+   "facts": [
+    [
+     "Efemérides do quotidiano de Lisboa até 1921",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920"
+    ],
+    [
+     "Efemérides do quotidiano de Lisboa até 1921",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920"
+    ],
+    [
+     "Efemérides do quotidiano de Lisboa até 1921",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920"
+    ]
+   ]
+  },
+  {
+   "id": "ae04729a453848af",
+   "title": "Toponímia de Lisboa",
+   "url": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "toponimia"
+   ],
+   "topics": [],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:15Z",
+   "first_seen": "2026-12-02T12:53:15Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/toponimia-de-lisboa",
+   "content": "Georreferenciação com informação descritiva da toponímia da cidade de Lisboa.",
+   "facts": [
+    [
+     "Toponímia de Lisboa",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/toponimia-de-lisboa"
+    ],
+    [
+     "Toponímia de Lisboa",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/toponimia-de-lisboa"
+    ],
+    [
+     "Toponímia de Lisboa",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/toponimia-de-lisboa"
+    ]
+   ]
+  },
+  {
+   "id": "d0c96d9885102d7b",
+   "title": "CM Lisboa - Assembleia Municipal",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "camara-municipal-de-lisboa",
+    "cml",
+    "dados-cm-lisboa-pt",
+    "lisbon-city-council",
+    "opendata",
+    "poi"
+   ],
+   "topics": [
+    "governance"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:21Z",
+   "first_seen": "2026-12-02T12:53:21Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+   "content": "Conjunto de dados relativos à \"Assembleia Municipal de Lisboa\". Dataset of \"Lisbon City Council's Assembly\".",
+   "facts": [
+    [
+     "CM Lisboa - Assembleia Municipal",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal"
+    ],
+    [
+     "CM Lisboa - Assembleia Municipal",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal"
+    ],
+    [
+     "CM Lisboa - Assembleia Municipal",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal"
+    ]
+   ]
+  },
+  {
+   "id": "e0a69e04a1fdd1a3",
+   "title": "Prémios Valmor/Municipal de Arquitetura/Eugénio dos Santos",
+   "url": "https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos",
+   "date": "2026-11-18",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "dados-cm-lisboa-pt",
+    "geodados",
+    "heritage",
+    "opendata",
+    "patrimonio",
+    "poi"
+   ],
+   "topics": [
+    "culture"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:54:09Z",
+   "first_seen": "2026-12-02T12:54:09Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Município de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos",
+   "content": "Conjunto de dados relativos aos Prémios Valmor, Municipal de Arquitetura e Eugénio dos Santos em Lisboa, com indicação de edifícios e conjuntos edificados classificados ou em vias de classificação, bem como outros com relevância histórica e arquitetónica na Cidade de Lisboa.| Dataset relating to the Valmor, Municipal Architecture and Eugénio dos Santos Awards in Lisbon, with an indication of buildings and buildings classified or in the process of being classified, as well as others with historical and architectural relevance in the City of Lisbon.",
+   "facts": [
+    [
+     "Prémios Valmor/Municipal de Arquitetura/Eugénio dos Santos",
+     "published_by",
+     "Município de Lisboa",
+     "https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos"
+    ],
+    [
+     "Prémios Valmor/Municipal de Arquitetura/Eugénio dos Santos",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos"
+    ],
+    [
+     "Prémios Valmor/Municipal de Arquitetura/Eugénio dos Santos",
+     "last_modified",
+     "2026-11-18",
+     "https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos"
+    ]
+   ]
+  }
+ ]
+}

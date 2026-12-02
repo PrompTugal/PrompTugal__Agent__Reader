@@ -1,0 +1,72 @@
+{
+ "town": "coimbra",
+ "week": "2026-W24",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "3802caa3c609c153",
+   "title": "Dados harmonizados da Carta Geológica de Portugal, escala 1:50 000",
+   "url": "https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000",
+   "date": "2026-06-08",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "cartografia-oficial",
+    "dado-de-elevado-valor",
+    "egdi",
+    "geologia",
+    "geologia-harmonizada",
+    "gmmeg",
+    "gseu",
+    "harmonised-geology",
+    "hvd",
+    "infofeatureaccessservice",
+    "infomapaccessservice",
+    "informacao-geocientifica",
+    "inspire",
+    "inspirecore",
+    "inventorygm",
+    "lgm",
+    "lneg",
+    "nacional",
+    "observacao-da-terra-e-do-ambiente",
+    "ogc-api",
+    "snig",
+    "snig-dgterritorio-gov-pt"
+   ],
+   "topics": [
+    "environment"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:51:50Z",
+   "first_seen": "2026-12-02T12:51:50Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Laboratório Nacional de Energia e Geologia - LNEG; read 2026-12-02; source https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000",
+   "content": "Cartografia geológica à escala 1:50 000 modificada de acordo com as especificações INSPIRE para o tema Geologia. As Unidades Geológicas foram classificadas segundo as litologias e idades de acordo com os vocabulários INSPIRE.\nAté à data foram preparadas as seguintes 30 folhas: 03-D Espinhosela, 04-C Deilão, 05-D Braga, 06-D Vila Pouca de Aguiar, 7-C Mirandela, 8-A São Martinho de Angueira, 10-B Vila Real, 11-B Mogadouro, 11-D Carviçais, 13-D Oliveira de Azeméis, 15-C Pinhel, 17-A Viseu, 19-A Cantanhede, 19-D Coimbra-Lousã, 25-C Rosmaninhal-25-D Segura-29-A Retorta (sector norte), 27-A Vila Nova de Ourém, 27-B Tomar, 27-C Torres Novas, 28-A Mação, 30-A Lourinhã, 32-C Avis, 34-B Loures, 34-C Cascais, 34-D Lisboa, 36-C Arraiolos, 42-A Grândola, 42-B Azinheira de Barros, 44-A Amareleja, 46-C Almodôvar e 53-A Faro. Pretende-se também preparar a cartografia das novas folhas logo que forem publicadas.",
+   "facts": [
+    [
+     "Dados harmonizados da Carta Geológica de Portugal, escala 1:50 000",
+     "published_by",
+     "Laboratório Nacional de Energia e Geologia - LNEG",
+     "https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000"
+    ],
+    [
+     "Dados harmonizados da Carta Geológica de Portugal, escala 1:50 000",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000"
+    ],
+    [
+     "Dados harmonizados da Carta Geológica de Portugal, escala 1:50 000",
+     "last_modified",
+     "2026-06-08",
+     "https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000"
+    ]
+   ]
+  }
+ ]
+}

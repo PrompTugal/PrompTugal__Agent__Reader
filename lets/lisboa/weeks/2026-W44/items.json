@@ -1,0 +1,54 @@
+{
+ "town": "lisboa",
+ "week": "2026-W44",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "34799d86039d12f4",
+   "title": "GTFS do Metropolitano de Lisboa",
+   "url": "https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa",
+   "date": "2026-10-26",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "gtfs",
+    "metro",
+    "metropolitano",
+    "ml"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:53:26Z",
+   "first_seen": "2026-12-02T12:53:26Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Metropolitano de Lisboa; read 2026-12-02; source https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa",
+   "content": "GTFS oficial do Metropolitano de Lisboa.\n\nUtilizamos o formato standard [GTFS](https://gtfs.org/).\nNas fares utilizamos o formato V1.",
+   "facts": [
+    [
+     "GTFS do Metropolitano de Lisboa",
+     "published_by",
+     "Metropolitano de Lisboa",
+     "https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa"
+    ],
+    [
+     "GTFS do Metropolitano de Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa"
+    ],
+    [
+     "GTFS do Metropolitano de Lisboa",
+     "last_modified",
+     "2026-10-26",
+     "https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa"
+    ]
+   ]
+  }
+ ]
+}

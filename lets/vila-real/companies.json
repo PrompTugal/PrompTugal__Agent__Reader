@@ -1,0 +1,177 @@
+{
+ "town": "vila-real",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "TUVR - Urbanos de Vila Real",
+   "wikidata": "https://www.wikidata.org/entity/Q113381100",
+   "website": "https://m.urbanosvilareal.pt/pt/",
+   "industry": [
+    "serviço de transporte público por ônibus"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q113381100",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda de Música de Sanguinhedo",
+   "wikidata": "https://www.wikidata.org/entity/Q106203434",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106203434",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação da Banda de Música de Nogueira",
+   "wikidata": "https://www.wikidata.org/entity/Q106188977",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106188977",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda de Música da Portela",
+   "wikidata": "https://www.wikidata.org/entity/Q106203347",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106203347",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Industrial e Comercial de Vila Real",
+   "wikidata": "https://www.wikidata.org/entity/Q96213710",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96213710",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu Camilo Castelo Branco",
+   "wikidata": "https://www.wikidata.org/entity/Q96250735",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96250735",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda de Música de Mateus",
+   "wikidata": "https://www.wikidata.org/entity/Q16496582",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q16496582",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade de Trás-os-Montes e Alto Douro",
+   "wikidata": "https://www.wikidata.org/entity/Q3309132",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q3309132",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Regia Douro Park",
+   "wikidata": "https://www.wikidata.org/entity/Q133259676",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133259676",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu de Vila Real",
+   "wikidata": "https://www.wikidata.org/entity/Q131323640",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q131323640",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Ciências Agrárias e Veterinárias (UTAD)",
+   "wikidata": "https://www.wikidata.org/entity/Q142260291",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q142260291",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Ciências e Tecnologia (UTAD)",
+   "wikidata": "https://www.wikidata.org/entity/Q142260349",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q142260349",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Ciências da Vida e do Ambiente (UTAD)",
+   "wikidata": "https://www.wikidata.org/entity/Q142260371",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q142260371",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

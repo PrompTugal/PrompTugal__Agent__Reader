@@ -1,0 +1,60 @@
+{
+ "town": "porto",
+ "week": "2026-W47",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "4115ae731a3da755",
+   "title": "Modelo Batimétrico do Porto de Lisboa",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
+   "date": "2026-11-17",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "altimetria",
+    "altimetry",
+    "bathymetric-model",
+    "bathymetry",
+    "batimetria",
+    "dados-cm-lisboa-pt",
+    "depth",
+    "grid",
+    "modelo-batimetrico",
+    "profundidade"
+   ],
+   "topics": [
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:05Z",
+   "first_seen": "2026-12-02T12:52:05Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Hidrográfico; read 2026-12-02; source https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
+   "content": "Modelo batimétrico de malha regular do Porto de Lisboa com uma resolução espacial de 100 metros.",
+   "facts": [
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "published_by",
+     "Instituto Hidrográfico",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ],
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ],
+    [
+     "Modelo Batimétrico do Porto de Lisboa",
+     "last_modified",
+     "2026-11-17",
+     "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa"
+    ]
+   ]
+  }
+ ]
+}

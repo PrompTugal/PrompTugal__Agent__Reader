@@ -1,0 +1,475 @@
+{
+ "town": "lisboa",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ597%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:27Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 146271,
+   "sha256": "adb9d408330320e43607d6a7e797075f283a81976f5abc7be4b483910b8074f6",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ597%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:33Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 120266,
+   "sha256": "0e6f3a27cb92cac08a7344456e5eba760d8f1ede2930507d058119bac137a83f",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Lisboa&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:20Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 404095,
+   "sha256": "ccedf8a59fc8014c2af231c1b8c2667bade599def8e7573485ed8fe54b4abdd8",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c692c8d8c9146a44cc66/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:05Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5653,
+   "sha256": "86d631c1ae23614e81b5714b1173e2fa2acf9d8de8f0deb01977965aabb84f95",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67807499d3ef822d1b59006a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:12Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 10037,
+   "sha256": "2f4e537c280bdc6309e71522275495d800bf07870df67b11b87056d3137ac5e9",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6543c1a9fb811b843c65fca3/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6212,
+   "sha256": "1435c64c5854415e3acd356a0ca6a2d47a44042e2f412f4d94e563f530dbc587",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c6f6c8d8c9146c44cc68/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:15Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5187,
+   "sha256": "7053aa5ff9e221d658fd75111564638b72f06508f39be63633c27d452179d2de",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c629c8d8c9146b44cc43/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:17Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5508,
+   "sha256": "b106c3457677911b8d34275475b5bd3fa366b9e5486248bb13cdaf6ae0bb57be",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5c01cf0476892f6fb316a69b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:18Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4770,
+   "sha256": "2d670a612adde640ff08634cc3974deb15652e1f6a5436ea1815e576f82476dc",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c68bc8d8c9146d44cc42/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:20Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6060,
+   "sha256": "c4b9088793220f1218d8de70304d22d030cec123cb683880941ae7e861ae460b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c628c8d8c9146c44cc2a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:21Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5600,
+   "sha256": "e1ad2f2d295011f6f47c416475a467a25b5155377daf3127d1c122083e40714a",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c62ac8d8c9146c44cc2b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:23Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5601,
+   "sha256": "41047b3003b3b3b75dd297f4a3f0ce12e4f17af3be914ecd884271bc327b376e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c62ac8d8c9146a44cc41/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:24Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5646,
+   "sha256": "e3d2deba1ecce1a58cb5970ab33f4d35626b3625401b4bc83be8fa0a784aa222",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6967849390694028d1a246e5/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:26Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6049,
+   "sha256": "4d1365834c1676f86b842aed45897a5f2b79b990817cf3e58e9d2df594355357",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6904437d198f429e6f678dbb/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:28Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5106,
+   "sha256": "61528b712cd89d20b93a796b65f9db7d5a182bf2b128ac2895fd044f3b00bf8c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c648c8d8c9146d44cc2c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:29Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5606,
+   "sha256": "d69a3d1b4e6042f1fd029767071539a8c741ea0bfbcebda56c48a621e9a0d283",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c6b9c8d8c9146a44cc72/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:31Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5299,
+   "sha256": "9b4d4cafc568bbb84dbbd0e928ba6b9b4571d8bcc1fc1122ecd411af0fc7606e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c61ec8d8c9146b44cc3d/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:32Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7943,
+   "sha256": "10619b98e3a50388f5333cf5e0ad3b6c81e2fbe4b5e563cbe3b2033519bc1c26",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c606c8d8c9146d44cc0b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:34Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5529,
+   "sha256": "2a8abb9644f0d701fb7dc1e613b213e0f2f4d06573af09d1fcfa984e368fe95c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c63ac8d8c9146b44cc4b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:36Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4946,
+   "sha256": "5b603595aeff8f5fc2a402e41ac7eb6364dd74b1141c9a88b698dc8b46cfba60",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c68fc8d8c9146c44cc4e/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:37Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5564,
+   "sha256": "f441611117ccf5feb45ab9900840956081f03024018cbd9cb46fe4d1482bda48",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c665c8d8c9146d44cc37/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:39Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5722,
+   "sha256": "aea3f892fe89eb56cd4fdc5db254ec09b1ec9da6392f9805ee20f6a4633c77d6",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c68cc8d8c9146b44cc66/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:40Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5151,
+   "sha256": "984acea2485b01df2363eadf95a02663755998ce645c1918acd3b699d2c9d18b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c685c8d8c9146c44cc4b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:42Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5786,
+   "sha256": "9627f25e9ba5cc4e99cb6dde38af546e251a335a0ebca3af4cca871ebeb7381c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201c20781901dea633270/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:44Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7476,
+   "sha256": "1a324440d2285ecae83150b34ea0ec209acafdca1f369b1270f569f9f033c0a9",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c64cc8d8c9146c44cc3b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:45Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8185,
+   "sha256": "e54ee162ed958802d0ba64992113d038cced97427cba7026d25579a05c53fda9",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c6fec8d8c9146b44cc83/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:47Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6075,
+   "sha256": "a21b3d1c992a43c5fe3441509d212a560f6355c3fecdc8818cca3c3e90236bb2",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c674c8d8c9146a44cc5e/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:48Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13972,
+   "sha256": "f36a598156e01ddb9481327d3d532e3f10aad55d3b95a79c7404c9408f7c8ffa",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c688c8d8c9146b44cc65/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:50Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5802,
+   "sha256": "2d1417d081d1aff460b8399d3300cb30d16fd91fc2d6c706760bef5924913d72",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/69724d4d4d4ef987e31a72c3/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:51Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5311,
+   "sha256": "82f5f86cec686443b72aa62784374357f553f9a05c61b0e82dae22e8fc00455b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c60fc8d8c9146b44cc34/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:53Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7055,
+   "sha256": "aedd9dd510d6a9d2bd47109d91da81bd77502390a25ed969cbf3d612fcf82be1",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6689f1686e4bd9bc98ed011b/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:55Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 21477,
+   "sha256": "a3404848713d545f9a193b4f00eefd7210aeea1420a0f551dd03d6ef4b513c5f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/688b7383e3219a4d5124d91c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:56Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 15134,
+   "sha256": "e52ee3b367c76db22366a39bbbbac640c68f6d16cc06f36ae44317b9bb6c966d",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/65395279e9beadc6985cc137/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:58Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8037,
+   "sha256": "7f71ed3166107a52e02692d7862c3a0a027b4b7bcfc7fc527200bd9387c0403b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6964dc9a8573d692792bfe66/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:59Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13635,
+   "sha256": "3b0c4cce186054ea662727b2e97e6c309d9282e164f6fc8531eaed1ec5426574",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6abe5aa35f7a9a80ba51598f/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:01Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13473,
+   "sha256": "9638d293eeb097a0802ee1ae1d351179c8f6776f4fe72e79fb0417a3f2aa5f09",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/62024883078190eee8a920ce/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:03Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 16405,
+   "sha256": "4f72e389b893762b3be754efcee1595d972540d8f3ec3a99d43e157519d15a6d",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c633c8d8c9146a44cc46/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:04Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 10784,
+   "sha256": "f57d2c3f0edc89d74d9edc13d68d81d53b5eed40bdcb6da82024a565a57c2740",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c61ec8d8c9146d44cc17/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:06Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5676,
+   "sha256": "67197a9be75e561367418ec8b779f5f550421a555e70547e4237031eb9a8731f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c634c8d8c9146d44cc22/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:08Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6138,
+   "sha256": "ddf407dfbc9b78e53c96376c4c0c98c876b9940058aac02b4aacc1c85a5b8354",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c6b8c8d8c9146c44cc5a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:09Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6305,
+   "sha256": "26e53921dd4868462b69904a3cbebce73f23baa07797fd02e7a90e732ca2129d",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6964dc9a8573d692792bfe67/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:11Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12208,
+   "sha256": "8ab5bd9a39a12b269b02c3b51e1ebbe46df2e96cae24698101003d568e8f488c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6964dc9a8573d692792bfe65/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12844,
+   "sha256": "bea2ddabaf7aff0ec6e1716456107a21f240817b0dd852c3fa323525446e8c3e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/67a5e923a3ee7360b61cd5d4/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:14Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6507,
+   "sha256": "8ef4c9e8a3a5da8366236c39f97a8a55d7f8ec2327b5de01b671968ea6afd56b",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/688388e5662a9029c124d91c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:16Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 8462,
+   "sha256": "3086c16f524dcc8dbc85f2ab7baf464f9bfadbd000765b3cbf528381c0afc19e",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Lisboa&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:50Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "abe004d4f00de32c97a7f9451863bdd76991f3608156e7419b62098b8c7da290",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Lisbon&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:50Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "26d6f0e1d9a23a8920d8b3b0f795805e13a42092b1110383e2c69a7165e97c8c",
+   "result": "town article"
+  }
+ ]
+}

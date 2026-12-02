@@ -1,0 +1,166 @@
+{
+ "town": "viseu",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Visabeira",
+   "wikidata": "https://www.wikidata.org/entity/Q2484200",
+   "website": "http://www.grupovisabeira.pt",
+   "industry": [
+    "associated company"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q2484200",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Ordem Soberana dos Cavaleiros de Santo Urbano e São Vicente",
+   "wikidata": "https://www.wikidata.org/entity/Q139790134",
+   "website": null,
+   "industry": [
+    "lagar"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q139790134",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária de Emídio Navarro",
+   "wikidata": "https://www.wikidata.org/entity/Q10274425",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274425",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Museu Nacional Grão Vasco",
+   "wikidata": "https://www.wikidata.org/entity/Q5612742",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q5612742",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Convento dos Néris",
+   "wikidata": "https://www.wikidata.org/entity/Q76955643",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q76955643",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Filarmónica de Ribafeita",
+   "wikidata": "https://www.wikidata.org/entity/Q106313871",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106313871",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Filarmónica Juvenil do Lar Escola de Santo António",
+   "wikidata": "https://www.wikidata.org/entity/Q106312705",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q106312705",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade Politécnica de Viseu",
+   "wikidata": "https://www.wikidata.org/entity/Q10302641",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "instituto",
+    "instituto de investigação",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302641",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Piaget",
+   "wikidata": "https://www.wikidata.org/entity/Q10302632",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10302632",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Alves Martins",
+   "wikidata": "https://www.wikidata.org/entity/Q10274410",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274410",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Estudos Interculturais e Transdisciplinares de Viseu",
+   "wikidata": "https://www.wikidata.org/entity/Q130537759",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130537759",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Superior de Tecnologia e Gestão de Viseu",
+   "wikidata": "https://www.wikidata.org/entity/Q28677616",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q28677616",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

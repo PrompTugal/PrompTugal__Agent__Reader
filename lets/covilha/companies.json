@@ -1,0 +1,98 @@
+{
+ "town": "covilha",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Colégio das Freiras",
+   "wikidata": "https://www.wikidata.org/entity/Q96627029",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96627029",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Industrial e Comercial da Covilhã",
+   "wikidata": "https://www.wikidata.org/entity/Q96627022",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q96627022",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária Frei Heitor Pinto",
+   "wikidata": "https://www.wikidata.org/entity/Q10274429",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274429",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Recreativa Musical Covilhanense",
+   "wikidata": "https://www.wikidata.org/entity/Q104530394",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104530394",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Academia Sénior da Covilhã - Associação Cultural de Jubilados da Beira Interior",
+   "wikidata": "https://www.wikidata.org/entity/Q90790513",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q90790513",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade da Beira Interior",
+   "wikidata": "https://www.wikidata.org/entity/Q846725",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q846725",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Faculdade de Engenharia da Universidade da Beira Interior",
+   "wikidata": "https://www.wikidata.org/entity/Q136825292",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q136825292",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

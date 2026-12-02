@@ -1,0 +1,84 @@
+{
+ "town": "loule",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "GT Traduções",
+   "wikidata": "https://www.wikidata.org/entity/Q140069370",
+   "website": "https://gt-traducoes.pt",
+   "industry": [
+    "indústria das línguas"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q140069370",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Waratah Properties Portugal",
+   "wikidata": "https://www.wikidata.org/entity/Q140464201",
+   "website": "https://waratahproperties.com/",
+   "industry": [
+    "agente imobiliário"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q140464201",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Vilamoura International School",
+   "wikidata": "https://www.wikidata.org/entity/Q7930065",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7930065",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Filarmónica Artistas de Minerva",
+   "wikidata": "https://www.wikidata.org/entity/Q104887037",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104887037",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Secundária de Loulé",
+   "wikidata": "https://www.wikidata.org/entity/Q30256482",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30256482",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Solar Gama Lobo",
+   "wikidata": "https://www.wikidata.org/entity/Q115187058",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q115187058",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

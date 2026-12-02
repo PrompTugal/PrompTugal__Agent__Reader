@@ -1,0 +1,85 @@
+{
+ "town": "viseu",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Viseu%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:44Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 196,
+   "sha256": "9260187cea18d8fed37fbc297e5e34b59614750096187864724af79d113606d6",
+   "result": "resolve municipality"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ117676%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:24Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 1186,
+   "sha256": "7bba76baaaabd206ea17a0c6dcca1d456227582d163b58455cc44868502354ec",
+   "result": "orgs"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Viseu&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:28Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 57576,
+   "sha256": "2d00e2a4b31b7e0d2d5d3cddb5d9e623703f03fbe69aae201decdfcbb8cad59d",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ117676%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:30Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6983,
+   "sha256": "58d1066ce9042bfe7565052d175b1bfb62381a21d9bcdba4bb2b7dedbcecdd4a",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201b00781901dea63326a/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:31Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7556,
+   "sha256": "3aef3501b09061f0962ea5508b9b960db0ff1b7f9d6bea194835703e574ab79c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6203cf9d078190db35f3f061/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:33Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 33721,
+   "sha256": "f42f4ce1f8ea40fe0a6a6e8dc3a10fbb46dd53e8fd0c530418bfd33d65aae047",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Viseu&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:10Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 35203,
+   "sha256": "0712930da4b8dd2cedecc46e09aca2a8ab801906ae3d1954a6610d141291e2ec",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Viseu&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:10Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 14158,
+   "sha256": "ad86c30f3361ae5e396d339b4d84e31bc233d06fee89942d463789bc59011f77",
+   "result": "town article"
+  }
+ ]
+}

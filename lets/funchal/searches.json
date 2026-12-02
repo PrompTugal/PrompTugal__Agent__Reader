@@ -1,0 +1,65 @@
+{
+ "town": "funchal",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Funchal%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:34Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 195,
+   "sha256": "7190bae17eeeb0e20e700409eefbea603510e5de1d10f68cbd1bc86692c5a967",
+   "result": "resolve municipality"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ25444%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:00Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7495,
+   "sha256": "1ae900d18b1cc6f6cb36728bc129f1e01a6762a0d392f4c2a603978c3560e0ae",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ25444%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:51:05Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 18648,
+   "sha256": "3da5897042c7566962853dcfa33acfe54b89871bd01dcab451c5677b8ddea847",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Funchal&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:24Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 19487,
+   "sha256": "feeae1ac5817d8627b4de2240bb231ba224a515ce2bab189b9c4498b6dbb40a9",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Funchal&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:00Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 13608,
+   "sha256": "e9ee3561940f152bfa085eea93db4263c5a2be36dbf333d3f07e931c600508b9",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Funchal&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:55:00Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 23607,
+   "sha256": "f44c2994e67eebe8c9f32eddb541abc3b0d1fc368998621f64ea4681716a6df2",
+   "result": "town article"
+  }
+ ]
+}

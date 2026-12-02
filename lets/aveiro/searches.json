@@ -1,0 +1,145 @@
+{
+ "town": "aveiro",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ485581%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:29Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 2443,
+   "sha256": "a6700412cfd01b4c0923b029b84ba37b414a7278ec379ee8eced7f87cd2efe94",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ485581%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:34Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5115,
+   "sha256": "9046c2cd98c210ed8faddd96a3b90ecfdb777cafd53410446a448c771e84d07e",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Aveiro&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:11Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 83761,
+   "sha256": "a198b9f0acee22a8832e592bf2bb3d311947a0d791d36a8a7786c1b615330cac",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201800781901de8633257/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:49Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6872,
+   "sha256": "a94983b0278957ca8f543d148711928c9343c38f4c8bdfa98cf366a895dd2d0f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201800781901dea633258/",
+   "purpose": "record",
+   "at": "2026-12-02T12:51:52Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7343,
+   "sha256": "d87e9af00a74724a5e704348697b7bb85eded07d06a4b5896531a8c25e1e440c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/649cd794078190ea972176fa/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:32Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5202,
+   "sha256": "fa888badea1908e84172960c55c8ce7ab85c96e58fb78cc21a1d131c8cd0775f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5c5b8321454ae3052dcdc50c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:33Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 6757,
+   "sha256": "2e5eb817601d1d2eb07aeb62cee6fd66a2c14e3a5f9f8ae416ff56d416c740c1",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/5ae9c92ac8d8c9146c44cc79/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:35Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 9872,
+   "sha256": "de150774ac75975924d7c0dbf4368da39c3d564ec7a2fad9877d98d689779a50",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d2014c0781901de8633240/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:37Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7278,
+   "sha256": "4cf2f9f4b0006bfa112664dcd5af6ea485e5318643c2b19a0a209674574e6d03",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/654ed595ad389bb4bdbe8817/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:38Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 9305,
+   "sha256": "5cf67632f854595c55b4d13afb2f5cb12be6b37524b9119349074a887bd6fdac",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/678074990d8c63a19c590066/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:40Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7084,
+   "sha256": "b8cbe5e4adbf51511e70be52ccad523a13533d4fc49ec6ae67cc9eb169b1e656",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6b008f53fa48b346337ae695/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:41Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 11891,
+   "sha256": "8b47bd2e222a2ec12f7d2dd9aa06f00d7b00f14faeea52e2fbd5aa8258c346d7",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Aveiro&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:24Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "d90f0f764bf143a53242e17c7fb83c38518be824d76f2023261f5820e57ca956",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Aveiro%2C%20Portugal&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:24Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "021f923f4da647cf361573c36a6daa0ee06d6d1fc3cf8c0ccc07d7f8062b6119",
+   "result": "town article"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "town": "porto",
+ "week": "2026-W09",
+ "count": 1,
+ "tech": 1,
+ "items": [
+  {
+   "id": "705e2071aefb9827",
+   "title": "Registos de meteorologia (rede sensores da Porto Digital)",
+   "url": "https://dados.gov.pt/datasets/urban-platform-weather-observed",
+   "date": "2026-02-27",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ambiente",
+    "opendata-porto-digital",
+    "plataforma-urbana"
+   ],
+   "topics": [
+    "tech",
+    "environment",
+    "mobility"
+   ],
+   "tech": true,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:13Z",
+   "first_seen": "2026-12-02T12:52:13Z",
+   "licence": "CC0 (Creative Commons CCZero); publisher: Porto Digital; read 2026-12-02; source https://dados.gov.pt/datasets/urban-platform-weather-observed",
+   "content": "Representa as observações meteorológicas por sensor e momento temportal registadas no âmbito da rede de sensores da Porto Digital. Os parâmetros registados são pluviosidade (em mm), temperatura, velocidade do vento, humidadade e radiação solar (UV). Os dados são atualizados a cada 5 minutos. Esta entidade está associada, principalmente, com o projeto de Smart Cities, segmentos verticais de ambiente e aplicações relacionadas com IoT.",
+   "facts": [
+    [
+     "Registos de meteorologia (rede sensores da Porto Digital)",
+     "published_by",
+     "Porto Digital",
+     "https://dados.gov.pt/datasets/urban-platform-weather-observed"
+    ],
+    [
+     "Registos de meteorologia (rede sensores da Porto Digital)",
+     "licensed_under",
+     "CC0 (Creative Commons CCZero)",
+     "https://dados.gov.pt/datasets/urban-platform-weather-observed"
+    ],
+    [
+     "Registos de meteorologia (rede sensores da Porto Digital)",
+     "last_modified",
+     "2026-02-27",
+     "https://dados.gov.pt/datasets/urban-platform-weather-observed"
+    ]
+   ]
+  }
+ ]
+}

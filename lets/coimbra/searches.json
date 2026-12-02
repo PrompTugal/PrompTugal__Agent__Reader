@@ -1,0 +1,185 @@
+{
+ "town": "coimbra",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ45412%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:40Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 11248,
+   "sha256": "a8234e14d0512532eaccb0502f067bd13ffcc57504538a84c4b8a100e5e6fef1",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ45412%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:49:45Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 23774,
+   "sha256": "343f549940fda87ed0c951d0fbf2d79d1238973ac2f7e6fb65521d238c7f959a",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Coimbra&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 191584,
+   "sha256": "e867d7880ca0d486cecd18db19d2e6cb2edea64debef5ea42ad5bb25e59ba54a",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a67a6c3a00932f3ebe9e263/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:43Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12846,
+   "sha256": "d92222e8eb1e4a8f51e1dfe17d60b8a25f0dc994ad14b55a2661deec41f5e6dd",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201960781901deb63325f/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:45Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7469,
+   "sha256": "ce3a862e05f60917b42578d3e0ce41c63ea4b83d479d07dba654ef6e43f42f13",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68e7cddf3612b345d0514095/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:46Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 4581,
+   "sha256": "ab8a3fc53d27df06f4ef850b387ed48b576ff737d891bb653b07b52f292cc9aa",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6adb4cb777dde1e9054a9671/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:48Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12771,
+   "sha256": "fa97909235ffe6d05797e95e060e73701c3333c70ad35dc6aad6ac098d54c562",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6adb4d86850e2802b9832801/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:49Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12812,
+   "sha256": "e33ea91d9e55af0ebb0eb4dacd82555cca7a33f379cc0263436b220b8b588dad",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68e78cf1e10b1d005a514095/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:51Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5709,
+   "sha256": "60300d82a100ee08647de0f3d09fc4f0b775df74483c85aa93f7007c55ca888a",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6adb4a8177dde1e9054a95ed/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:52Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 10057,
+   "sha256": "61db70b361f19c5f62310eebb8522f29e5427c83789641ee9b8b3b0c626d3919",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6919bab4c28daa7615a7abba/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:54Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 32661,
+   "sha256": "0c45577389f1a26dd1eeb60c6d3cc7e7512db17707ee7ecf78301b1284309d72",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a67a7c5ed8808d9838f6d7e/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:56Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 11771,
+   "sha256": "3a7da395c0e3e83fbbf8357377592a57b0216b00de057f0dbbbb49c74457d86c",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a832b3bef32b1feac7eaac4/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:57Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7057,
+   "sha256": "7cea489f93b513f110fcd7e186dca63d2f8b83996a9a645b0f2495f5796272cd",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a7dd872acbd1f40e072503c/",
+   "purpose": "record",
+   "at": "2026-12-02T12:52:59Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12818,
+   "sha256": "47d8d43f4dff8338a698f5961153eb161bd27dab3f002313f87751a85064b26f",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/649a5ec9078190f89ae7714f/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:01Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 11221,
+   "sha256": "8cf9eb454dde73939fd45aeda553a6db8afdb3ed9c6565d85cc954c9c5ec5a75",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/6a67a2653337769f9952d561/",
+   "purpose": "record",
+   "at": "2026-12-02T12:53:02Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12913,
+   "sha256": "b3bb225315308e129f049797b4c8b84e69cd5e920876a8583e67281dece8ca33",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Coimbra&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:29Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "375394f5e5000e54f1c4c1f0a7d0d8a9cf8bbe500888bc2f49be1febde5273b1",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Coimbra&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:29Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "6899e2b7304af6e79461ceebe6ff1bede9c9f5c5fc7b84b6d15770ad56fc88e9",
+   "result": "town article"
+  }
+ ]
+}

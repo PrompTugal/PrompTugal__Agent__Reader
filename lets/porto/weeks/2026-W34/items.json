@@ -1,0 +1,57 @@
+{
+ "town": "porto",
+ "week": "2026-W34",
+ "count": 1,
+ "tech": 0,
+ "items": [
+  {
+   "id": "fb5e0b71195db2df",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2",
+   "date": "2026-08-21",
+   "date_kind": "dataset_modified",
+   "source": "dados.gov.pt",
+   "source_name": "dados.gov.pt (Portugal open data portal)",
+   "source_type": "open_data",
+   "categories": [
+    "ine",
+    "mercadorias",
+    "movimento",
+    "transportes-e-comunicacoes",
+    "transportes-por-agua",
+    "www-ine-pt"
+   ],
+   "topics": [
+    "environment",
+    "mobility"
+   ],
+   "tech": false,
+   "upcoming": false,
+   "companies": [],
+   "read_at": "2026-12-02T12:52:06Z",
+   "first_seen": "2026-12-02T12:52:06Z",
+   "licence": "CC BY (Creative Commons Attribution); publisher: Instituto Nacional de Estatística; read 2026-12-02; source https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2",
+   "content": "Movimento de mercadorias (t) nos portos por Localização geográfica (NUTS - 2024) e Tipo de fluxo das mercadorias; Anual - INE, Inquérito ao transporte marítimo de passageiros e mercadorias\nhttps://www.ine.pt/xurl/indx/0013176",
+   "facts": [
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "published_by",
+     "Instituto Nacional de Estatística",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "licensed_under",
+     "CC BY (Creative Commons Attribution)",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2"
+    ],
+    [
+     "Movimento de mercadorias (t) nos portos",
+     "last_modified",
+     "2026-08-21",
+     "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2"
+    ]
+   ]
+  }
+ ]
+}

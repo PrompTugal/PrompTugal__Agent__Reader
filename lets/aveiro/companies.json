@@ -1,0 +1,178 @@
+{
+ "town": "aveiro",
+ "source": "Wikidata (CC0)",
+ "orgs": [
+  {
+   "name": "Viarco",
+   "wikidata": "https://www.wikidata.org/entity/Q7924512",
+   "website": "http://viarco.pt/",
+   "industry": [
+    "list of art media"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q7924512",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Industrial do Distrito de Aveiro",
+   "wikidata": "https://www.wikidata.org/entity/Q130243835",
+   "website": "https://www.cci.aida.pt/cci_v1/inicio",
+   "industry": [
+    "associações empresariais e profissionais, sindicatos"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q130243835",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Outglocal Consulting",
+   "wikidata": "https://www.wikidata.org/entity/Q141247143",
+   "website": "https://outglocal.pt",
+   "industry": [
+    "Consultor empresarial",
+    "marketing"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q141247143",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Conservatório de Música de Aveiro Calouste Gulbenkian",
+   "wikidata": "https://www.wikidata.org/entity/Q133732183",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q133732183",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Centro de Estudos Ambientais e Marinhos",
+   "wikidata": "https://www.wikidata.org/entity/Q118314774",
+   "website": null,
+   "industry": [
+    "instituto",
+    "instituto de investigação"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q118314774",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Liceu Nacional de Aveiro",
+   "wikidata": "https://www.wikidata.org/entity/Q10274434",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q10274434",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola Comercial e Industrial de Aveiro",
+   "wikidata": "https://www.wikidata.org/entity/Q98348871",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q98348871",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Associação Recreativa Eixense",
+   "wikidata": "https://www.wikidata.org/entity/Q104590993",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104590993",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Banda Amizade",
+   "wikidata": "https://www.wikidata.org/entity/Q104597486",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104597486",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Escola de Música da Quinta do Picado",
+   "wikidata": "https://www.wikidata.org/entity/Q104627921",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104627921",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Instituto Superior de Ciências da Informação e da Administração",
+   "wikidata": "https://www.wikidata.org/entity/Q30253860",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q30253860",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Sociedade Musical de Santa Cecília",
+   "wikidata": "https://www.wikidata.org/entity/Q104629996",
+   "website": null,
+   "industry": [
+    "instituição de ensino"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q104629996",
+   "read_at": "2026-12-02T12:56:55Z"
+  },
+  {
+   "name": "Universidade de Aveiro",
+   "wikidata": "https://www.wikidata.org/entity/Q29671",
+   "website": null,
+   "industry": [
+    "instituição de ensino",
+    "universidade"
+   ],
+   "founded": null,
+   "tech": null,
+   "found_via": "wikidata",
+   "source_url": "https://www.wikidata.org/entity/Q29671",
+   "read_at": "2026-12-02T12:56:55Z"
+  }
+ ]
+}

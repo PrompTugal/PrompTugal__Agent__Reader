@@ -1,0 +1,85 @@
+{
+ "town": "covilha",
+ "searches": [
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fm%20WHERE%20%7B%20%3Fm%20wdt%3AP31%20wd%3AQ13217644%3B%20rdfs%3Alabel%20%22Covilh%C3%A3%22%40pt%20%7D",
+   "purpose": "api",
+   "at": "2026-12-02T12:48:14Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 196,
+   "sha256": "70ca8eccb9637764bc214a3bcebfa34838f39529e6d34661b61f814277248c22",
+   "result": "resolve municipality: Q849026"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3Fsite%20%3FindLabel%20%3FhqLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP159%20%3Fhq%20.%20%3Fhq%20wdt%3AP131%2A%20wd%3AQ849026%20.%20%3Fo%20wdt%3AP452%20%3Find%20.%20FILTER%20NOT%20EXISTS%20%7B%20%3Fo%20wdt%3AP31%20wd%3AQ5%20%7D%20OPTIONAL%20%7B%20%3Fo%20wdt%3AP856%20%3Fsite%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%203000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:47Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 124,
+   "sha256": "0f0c9141e09280d6fa4c0be18516692cef5d9debf0539a7d5ff5c097c20cca8a",
+   "result": "orgs"
+  },
+  {
+   "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fo%20%3FoLabel%20%3FtypeLabel%20WHERE%20%7B%20%3Fo%20wdt%3AP131%2A%20wd%3AQ849026%20%3B%20wdt%3AP31%2Fwdt%3AP279%2A%20%3Ftype%20.%20VALUES%20%3Ftype%20%7B%20wd%3AQ3918%20wd%3AQ31855%20wd%3AQ1664720%20wd%3AQ2385804%20%7D%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22pt%2Cen%22%20%7D%20%7D%20LIMIT%202000",
+   "purpose": "api",
+   "at": "2026-12-02T12:50:52Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 3233,
+   "sha256": "0d42e96f51e3dd587381ee31ddd7d22aa3d28b35fbddd26862c74425361239a0",
+   "result": "inst"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/?q=Covilh%C3%A3&page_size=50",
+   "purpose": "search",
+   "at": "2026-12-02T12:51:23Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 12455,
+   "sha256": "e6f373d2fd4add68e705487fb864c513529e530bb9f332e0528462bbd38c11ad",
+   "result": "dataset search"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/60d201db0781901dea633278/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:17Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 7271,
+   "sha256": "ff3ec897fcb47c1ef35a08fc2bfc521dbe03fc1a92d759a7f95350ad9714dccb",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://dados.gov.pt/api/1/datasets/68e799fee803183da9514095/",
+   "purpose": "record",
+   "at": "2026-12-02T12:54:19Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 5088,
+   "sha256": "0d5cbdda395f5f082923b6d9939d27d5458e3385c03381ef60c46c1feb87ed5a",
+   "result": "dataset record"
+  },
+  {
+   "url": "https://pt.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Covilh%C3%A3&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:55Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "3dda563b5e761d0467a9a229f080c7123f835be0e0dc461ccc1497bb784ecc88",
+   "result": "town article"
+  },
+  {
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Cinfo%7Cpageprops&explaintext=1&inprop=url&titles=Covilh%C3%A3&format=json&formatversion=2",
+   "purpose": "api",
+   "at": "2026-12-02T12:54:55Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 3223,
+   "sha256": "7f6bc13bdf8e0f3a8bd52e8a5c0577d1440d1e5c2fe481e72851e0f64f3432cd",
+   "result": "town article"
+  }
+ ]
+}

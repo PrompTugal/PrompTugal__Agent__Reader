@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.reader@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+  "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
+  "signing_fingerprint": "8911b06983484c44",
+  "encryption_fingerprint": "e4c5e9b4447d329d",
+  "state": "waiting",
+  "waiting_on": "the Editor's reader brief (PrompTugal__Agent__Editor b59f843, strategy/2026-12-02__reader-brief.md) and SCHEMA.md, sent as text by cl-6.editor",
+  "updated": "2026-12-02T12:46:49Z"
+}

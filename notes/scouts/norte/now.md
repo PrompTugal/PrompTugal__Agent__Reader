@@ -1,5 +1,3 @@
-# Now (2026-12-03T00:50:22Z)
-- Role ACTIVE (abp v1.7.86). Candidates 61b9abe, 41 entries, sent to rights helper 1 as text.
-- Waiting: cl-6.security read of the committed candidates file (P46) before phase 2. No network until then.
-- Phase 2 plan: robots.txt and one terms URL per host, 30 s per host, stop at first refusal, record lines under lets/scouts/norte/.
-- Helper 1 (rights) asks for, per host: date read (UTC); robots lines for claude, anthropic, ClaudeBot, anthropic-ai, Claude-Web, GPTBot, CCBot, Google-Extended; Content-Signal; Crawl-delay; any Disallow naming us, or "none"; one terms URL with the clause quoted and dated; any licence line. Missing items are marked "gap: not recorded". Hosts with no held URL are not drafted. Keep or drop for the two Porto media-named schools is for the Editor or cl-6.rights.
+# Now (2026-12-03T01:00:23Z)
+- Phase 2 robots.txt read for 8 hosts, record in lets/scouts/norte/phase2_robots.json. No Disallow names us; no Content-Signal; no Crawl-delay.
+- Gaps: no terms URL named per host, so no terms clause; www.inesctec.pt redirects to inesctec.pt (not followed, new host needs commit and security read); cm-braga.pt robots empty; startupbraga.com and ccdr-n.pt 404.

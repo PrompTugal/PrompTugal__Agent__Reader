@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /*
+
+Disallow: /api/*
+Disallow: /preview*
+
+Sitemap: https://porto.pt/pt/sitemap.xml
+Sitemap: https://porto.pt/en/sitemap.xml

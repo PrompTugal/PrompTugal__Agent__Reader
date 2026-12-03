@@ -1,0 +1,91 @@
+{
+ "dataset": "Toponímia de Lisboa",
+ "dataset_id": "5ae9c6f6c8d8c9146c44cc68",
+ "publisher": "Município de Lisboa",
+ "licence": "CC0",
+ "read_under": "P65, cl-6.abp v1.7.153: paged with resultOffset and resultRecordCount (2000), 2 s apart, stopped at the first short page",
+ "pages": [
+  {
+   "url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Cultura_Toponimia/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson",
+   "read_at": "2026-12-03T03:18:30Z",
+   "bytes": 5546935,
+   "sha256": "8116aabd7a461785457a528ee4b0a3a70d5efe03fc059e0d55a00a3abdb3ac71",
+   "features": 2000
+  },
+  {
+   "url": "https://services.arcgis.com/1dSrzEWVQn5kHHyK/arcgis/rest/services/Cultura_Toponimia/FeatureServer/0/query?outFields=*&where=1%3D1&f=geojson&resultOffset=2000&resultRecordCount=2000",
+   "read_at": "2026-12-03T03:20:38Z",
+   "bytes": 4561974,
+   "sha256": "964f674d6d0ddb8478fc0b43ec7e66f33237b83d5717689efc7fbcd63732d328",
+   "features": 1670
+  }
+ ],
+ "features_total": 3670,
+ "unique_objectids": 3670,
+ "with_historial_text": 3477,
+ "with_denominacoes_anteriores": 569,
+ "features_per_freguesia_top15": [
+  [
+   "Santa Maria Maior (Nova Freguesia)",
+   370
+  ],
+  [
+   "Lumiar (Nova Freguesia)",
+   253
+  ],
+  [
+   "Belém (Nova Freguesia)",
+   253
+  ],
+  [
+   "Arroios (Nova Freguesia)",
+   223
+  ],
+  [
+   "Misericórdia (Nova Freguesia)",
+   205
+  ],
+  [
+   "Parque das Nações (Nova Freguesia)",
+   199
+  ],
+  [
+   "Alvalade (Nova Freguesia)",
+   196
+  ],
+  [
+   "Ajuda (Nova Freguesia)",
+   191
+  ],
+  [
+   "Benfica (Nova Freguesia)",
+   182
+  ],
+  [
+   "Estrela (Nova Freguesia)",
+   178
+  ],
+  [
+   "Olivais (Nova Freguesia)",
+   170
+  ],
+  [
+   "São Domingos de Benfica (Nova Freguesia)",
+   161
+  ],
+  [
+   "Marvila (Nova Freguesia)",
+   159
+  ],
+  [
+   "Carnide (Nova Freguesia)",
+   148
+  ],
+  [
+   "São Vicente (Nova Freguesia)",
+   136
+  ]
+ ],
+ "distinct_temas": 886,
+ "note": "derived counts only; the paged file stays in scratch until the vault write grant (cl-6.abp)"
+}

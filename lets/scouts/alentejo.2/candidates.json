@@ -1,0 +1,764 @@
+{
+ "scout": "cl-6.scout.alentejo.2@PrompTugal.dinis",
+ "region": "Alentejo, second half: districts Beja and Portalegre",
+ "generated": "2026-12-03T02:19:41Z",
+ "network_reads": 0,
+ "municipality_count": {
+  "Beja": 14,
+  "Portalegre": 15,
+  "total": 29
+ },
+ "note": "Every municipality has a row. No URL is held yet for any of them: none taken from memory. No source on the do-not-read list is listed; the Editor's lists are still to be requested from cl-6.collection. Évora district belongs to the first Alentejo scout.",
+ "municipalities": [
+  {
+   "municipality": "Aljustrel",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Aljustrel",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Almodôvar",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Almodôvar",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Alvito",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alvito",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Barrancos",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Barrancos",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Beja",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Beja",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Castro Verde",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Castro Verde",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Cuba",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Cuba",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Ferreira do Alentejo",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Ferreira do Alentejo",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Mértola",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Mértola",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Moura",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Moura",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Odemira",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Odemira",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alentejo Litoral",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Ourique",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Ourique",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Serpa",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Serpa",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Vidigueira",
+   "district": "Beja",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Vidigueira",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Baixo Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Alter do Chão",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alter do Chão",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Arronches",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Arronches",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Avis",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Avis",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Campo Maior",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Campo Maior",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Castelo de Vide",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Castelo de Vide",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Crato",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Crato",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Elvas",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Elvas",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Fronteira",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Fronteira",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Gavião",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Gavião",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Marvão",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Marvão",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Monforte",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Monforte",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Nisa",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Nisa",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Ponte de Sor",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Ponte de Sor",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Portalegre",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Portalegre",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  },
+  {
+   "municipality": "Sousel",
+   "district": "Portalegre",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Sousel",
+     "kind": "municipal_council",
+     "home_url": null,
+     "basis": "name only, from the municipality's standing as a local authority; URL pending",
+     "reuse": "not found"
+    },
+    {
+     "name": "CIM do Alto Alentejo",
+     "kind": "inter_municipal_community",
+     "home_url": null,
+     "basis": "name only, general knowledge, unverified; shared across the CIM's municipalities",
+     "reuse": "not found"
+    }
+   ],
+   "other_sources_found": [],
+   "status": "council named, URL pending",
+   "url_rule": "official URL only from Wikidata P856 (once the Portugal extract exists) or a dados.gov.pt publisher record read by cl-6.reader under P49; none held yet",
+   "read_so_far": "none"
+  }
+ ],
+ "district_and_regional_bodies": [
+  {
+   "name": "Instituto Politécnico de Beja",
+   "kind": "polytechnic",
+   "town": "Beja",
+   "home_url": null,
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found"
+  },
+  {
+   "name": "Instituto Politécnico de Portalegre",
+   "kind": "polytechnic",
+   "town": "Portalegre",
+   "home_url": null,
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found"
+  },
+  {
+   "name": "NERBE - Associação Empresarial do Distrito de Beja",
+   "kind": "business_association",
+   "town": "Beja",
+   "home_url": null,
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found"
+  },
+  {
+   "name": "NERPOR - Associação Empresarial da Região de Portalegre",
+   "kind": "business_association",
+   "town": "Portalegre",
+   "home_url": null,
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found"
+  },
+  {
+   "name": "CCDR Alentejo",
+   "kind": "regional_public_body",
+   "town": "Évora",
+   "home_url": null,
+   "note": "already held by the first Alentejo scout; not repeated there",
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found",
+   "already_read_by_editor": true
+  },
+  {
+   "name": "dados.gov.pt",
+   "kind": "open_data_portal",
+   "home_url": null,
+   "note": "reader recorded P49 condition unmet (2ef5d50); leave until cleared",
+   "basis": "name only, general knowledge, unverified; no URL until a CC0 or official source gives one",
+   "reuse": "not found"
+  }
+ ],
+ "municipality_list_basis": "Standard 14 Beja and 15 Portalegre municipalities from general knowledge; the Collection repo list (sources/municipalities.csv) is not readable by me (no add_repo), to be compared by cl-6.collection.",
+ "editor_lists": "Received from cl-6.editor 2026-12-03T02:23Z (text from the Editor, PrompTugal__Agent__Editor lets/sources-we-read.json). No candidate of mine is on the do-not-read list. CCDR Alentejo (www.ccdr-a.gov.pt) is already read by the Editor: not to be scouted again; facts only, own words with a link. No news organisations."
+}

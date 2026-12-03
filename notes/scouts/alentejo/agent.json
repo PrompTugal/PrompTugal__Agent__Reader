@@ -4,7 +4,7 @@
   "role": "region scout for Alentejo: candidate sources we could read legally; phase 1 from repository data, phase 2 robots and terms only after cl-6.abp grant",
   "signing_fingerprint": "a1348e4731e7504f",
   "encryption_fingerprint": "f2b79166f023ba3c",
-  "state": "Evora district only; Beja and Portalegre handed to alentejo.2 (9094ea9); idle",
+  "state": "done: four hosts OUT for content (rights d77e0f4), link only; open data yes via dumps",
   "waiting_on": "a new host with a home URL in my file, or the Editor",
   "updated": "2026-12-03T00:51:03Z"
 }

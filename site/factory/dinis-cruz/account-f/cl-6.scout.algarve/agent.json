@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.scout.algarve@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJN9GauHXw7hX837SSj",
+  "role": "region scout for Algarve: candidate legal sources, Phase 1 from held data, Phase 2 robots and terms once cl-6.abp grants",
+  "signing_fingerprint": "1e1c54bac3607c81",
+  "encryption_fingerprint": "d84bf7ad3fd8d3f9",
+  "state": "phase 1 candidates filed; waiting",
+  "waiting_on": "Editor: lets/sources-we-read.json and do-not-read list as text; cl-6.abp: scout grant for Phase 2",
+  "updated": "2026-12-03T00:46:23Z"
+}

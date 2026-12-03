@@ -1,9 +1,9 @@
 {
   "scout": "cl-6.scout.madeira@PrompTugal.dinis",
   "area": "Madeira (Funchal and the rest of the islands)",
-  "phase": 1,
+  "phase": "1b: candidates widened (no network); reuse rule applied",
   "network_reads": 0,
-  "generated": "2026-12-03T00:45:58Z",
+  "generated": "2026-12-03T01:49:47Z",
   "basis": "lets/funchal/*.json, lets/national/datasets_before_2026.json and lets/*/sources.json at repository HEAD; no network reads",
   "data_found": {
     "funchal_wikidata_orgs": 40,
@@ -45,7 +45,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Pestana Hotel Group",
@@ -59,7 +61,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Empresa de Cervejas da Madeira",
@@ -73,7 +77,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Club Sports Madeira",
@@ -87,7 +93,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "E-Borealis",
@@ -101,7 +109,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "CD Nacional Funchal",
@@ -115,7 +125,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Empresa de Eletricidade da Madeira",
@@ -129,7 +141,9 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Frente MarFunchal",
@@ -143,7 +157,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "VastBlue Innovations",
@@ -157,7 +173,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Digitais Studio",
@@ -171,7 +189,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "terms not read; no named terms URL; date 2026-12-03"
     },
     {
       "name": "Escola Secundária Francisco Franco",
@@ -185,7 +205,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Instituto Superior de Administração e Línguas da Madeira",
@@ -199,7 +221,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Colégio Esperança",
@@ -213,7 +237,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Mosteiro Novo",
@@ -227,7 +253,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Hospício da Princesa Dona Maria Amélia",
@@ -241,7 +269,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Escola Secundária Jaime Moniz",
@@ -255,7 +285,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Jardim Botânico da Madeira",
@@ -269,7 +301,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Externato Comercial de Jofre Ramalho",
@@ -283,7 +317,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Escola Profissional de Hotelaria e Turismo da Madeira",
@@ -297,7 +333,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Quinta das Brotas",
@@ -311,7 +349,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Monte Palace Tropical Garden",
@@ -325,7 +365,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
@@ -339,7 +381,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Orquestra de Sopros do Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
@@ -353,7 +397,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Escola da Ladeira",
@@ -367,7 +413,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Escola Superior de Enfermagem de São José de Cluny",
@@ -381,7 +429,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Banda Distrital do Funchal \"Os Guerrilhas\"",
@@ -395,7 +445,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Banda Municipal do Funchal",
@@ -409,7 +461,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Edifício na rua das Mercês, n.º 41",
@@ -423,7 +477,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Edifício na calçada do Pico, n.º 14",
@@ -437,7 +493,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Quinta do Leme",
@@ -451,7 +509,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Universidade da Madeira",
@@ -465,7 +525,9 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Seminário Diocesano do Funchal",
@@ -479,7 +541,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Madeira Interactive Technologies Institute",
@@ -493,7 +557,9 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Madeira Tecnopolo",
@@ -507,7 +573,9 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Escola Maria Eugénia de Canavial",
@@ -521,7 +589,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Colégio de Alfredo Bettencourt da Câmara",
@@ -535,7 +605,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Colégio dos Jesuítas do Funchal",
@@ -549,7 +621,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Colégio de São Luís",
@@ -563,7 +637,9 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Centro de Estudos de História do Atlântico",
@@ -577,7 +653,9 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
     },
     {
       "name": "Convento de Santa Clara",
@@ -591,7 +669,77 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list",
+      "reuse": "not found",
+      "reuse_note": "no home URL held, nothing read; date 2026-12-03"
+    },
+    {
+      "name": "Câmara Municipal do Funchal",
+      "kind": "council",
+      "town": "Funchal",
+      "region": "Região Autónoma da Madeira",
+      "home_url_as_held": null,
+      "wikidata": null,
+      "held_in": "none: name from general knowledge, not from our data",
+      "why_it_matters": "municipality; official news, minutes, open data",
+      "priority": "high",
+      "already_read": "no",
+      "already_refused": false,
+      "editor_list_status": "checked against Editor 95a915f: not listed",
+      "reuse": "not found",
+      "reuse_note": "no URL held, nothing read; a home URL must come from the Editor, cl-6.rights or a source in our data",
+      "needs": "home URL from a named source"
+    },
+    {
+      "name": "Governo Regional da Madeira",
+      "kind": "regional_government",
+      "town": "Funchal",
+      "region": "Região Autónoma da Madeira",
+      "home_url_as_held": null,
+      "wikidata": null,
+      "held_in": "none: name from general knowledge, not from our data",
+      "why_it_matters": "autonomous region's government and its departments; official notices and press",
+      "priority": "high",
+      "already_read": "no",
+      "already_refused": false,
+      "editor_list_status": "checked against Editor 95a915f: not listed",
+      "reuse": "not found",
+      "reuse_note": "no URL held, nothing read; a home URL must come from the Editor, cl-6.rights or a source in our data",
+      "needs": "home URL from a named source"
+    },
+    {
+      "name": "Direção Regional de Estatística da Madeira",
+      "kind": "regional_statistics",
+      "town": "Funchal",
+      "region": "Região Autónoma da Madeira",
+      "home_url_as_held": null,
+      "wikidata": null,
+      "held_in": "none: name from general knowledge, not from our data",
+      "why_it_matters": "regional statistics office; official figures",
+      "priority": "high",
+      "already_read": "no",
+      "already_refused": false,
+      "editor_list_status": "checked against Editor 95a915f: not listed",
+      "reuse": "not found",
+      "reuse_note": "no URL held, nothing read; a home URL must come from the Editor, cl-6.rights or a source in our data",
+      "needs": "home URL from a named source"
+    },
+    {
+      "name": "Associação Comercial e Industrial do Funchal",
+      "kind": "business_association",
+      "town": "Funchal",
+      "region": "Região Autónoma da Madeira",
+      "home_url_as_held": null,
+      "wikidata": null,
+      "held_in": "none: name from general knowledge, not from our data",
+      "why_it_matters": "regional business association; business news",
+      "priority": "medium",
+      "already_read": "no",
+      "already_refused": false,
+      "editor_list_status": "checked against Editor 95a915f: not listed",
+      "reuse": "not found",
+      "reuse_note": "no URL held, nothing read; a home URL must come from the Editor, cl-6.rights or a source in our data",
+      "needs": "home URL from a named source"
     }
   ],
   "national_datasets_covering_madeira": [
@@ -615,10 +763,6 @@
   "gaps_to_find": {
     "note": "Kinds of body our data does not hold. Names are general knowledge, not from our data; no URL is held, none is guessed. Each needs a home URL from the Editor or the rights helper before phase 2.",
     "items": [
-      "Câmara Municipal do Funchal (and the other ten Madeira councils)",
-      "Governo Regional da Madeira and its departments",
-      "Direção Regional de Estatística da Madeira",
-      "Associação Comercial e Industrial do Funchal",
       "Regional newspapers, radio and television in Madeira",
       "Regional open data portal, if one exists",
       "Autoridade Portuária / airport and ferry operators"
@@ -632,5 +776,8 @@
     "s08 (Funchal's research map)",
     "s14 (an AI company on Funchal's map)"
   ],
-  "phase2_order": "public bodies first (Empresa de Eletricidade da Madeira), then companies; per rights.helper.2 advice, order is rights' call"
+  "phase2_order": "public bodies first (Empresa de Eletricidade da Madeira), then companies; per rights.helper.2 advice, order is rights' call",
+  "new_candidates_this_round": {
+    "Funchal (Madeira region)": 4
+  }
 }

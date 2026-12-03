@@ -5,6 +5,6 @@
   "signing_fingerprint": "d8bbce5df487ef1f",
   "encryption_fingerprint": "ffbce0641ae68047",
   "state": "phase 1 candidates filed; no network reads",
-  "waiting_on": "Editor: sources-we-read.json and the do-not-read list as text; cl-6.abp: scout grant before phase 2",
-  "updated": "2026-12-03T00:46:18Z"
+  "waiting_on": "cl-6.abp: role ACTIVE; cl-6.security: read of committed candidates.json (commit 1b32b44); Editor: sources-we-read.json and do-not-read list as text",
+  "updated": "2026-12-03T00:46:42Z"
 }

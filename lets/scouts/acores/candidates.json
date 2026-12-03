@@ -28,7 +28,14 @@
    "evidence": "https://www.wikidata.org/entity/Q17318704",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "no terms or copyright page read: none named to this scout, home page not read; goes to cl-6.rights"
+   }
   },
   {
    "name": "Clube Kairós",
@@ -40,7 +47,14 @@
    "evidence": "https://www.wikidata.org/entity/Q110818704",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q110818704",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Jardim António Borges",
@@ -52,7 +66,14 @@
    "evidence": "https://www.wikidata.org/entity/Q10305456",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q10305456",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Estação Sísmica de Ponta Delgada",
@@ -64,7 +85,14 @@
    "evidence": "https://www.wikidata.org/entity/Q118523903",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q118523903",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Escola Secundária Antero de Quental",
@@ -76,7 +104,14 @@
    "evidence": "https://www.wikidata.org/entity/Q10274414",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q10274414",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Academia das Artes dos Açores",
@@ -88,7 +123,14 @@
    "evidence": "https://www.wikidata.org/entity/Q62523026",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q62523026",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Sociedade Filarmónica União Musical Nossa Senhora da Saúde",
@@ -100,7 +142,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105528888",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105528888",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Filarmónica Lira Nossa Senhora da Estrela",
@@ -112,7 +161,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105450376",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105450376",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Filarmónica Minerva dos Ginetes",
@@ -124,7 +180,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105450735",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105450735",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Associação Recreativa Filarmónica Nossa Senhora dos Remédios",
@@ -136,7 +199,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105492198",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105492198",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Filarmónica Lira Nossa Senhora Oliveira",
@@ -148,7 +218,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105426904",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105426904",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Banda União dos Amigos",
@@ -160,7 +237,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105433855",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105433855",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Sociedade Recreativa Filarmónica Fundação Brasileira",
@@ -172,7 +256,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105541243",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105541243",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Banda Harmonia Mosteirense",
@@ -184,7 +275,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105550859",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105550859",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Banda Nossa Senhora da Luz",
@@ -196,7 +294,14 @@
    "evidence": "https://www.wikidata.org/entity/Q105424039",
    "status": "not read",
    "already_read": false,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes (facts only)",
+    "quoted_line": "CC0 (Wikidata record)",
+    "link": "https://www.wikidata.org/entity/Q105424039",
+    "date_read": "2026-12-02",
+    "basis": "the Wikidata record only; the organisation's own site is not held and not assessed"
+   }
   },
   {
    "name": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
@@ -212,7 +317,14 @@
    "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
    "already_read": false,
    "already_refused": false,
-   "via": "dados.gov.pt (already read)"
+   "via": "dados.gov.pt (already read)",
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC BY (Creative Commons Attribution)",
+    "link": "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regi",
+    "date_read": "2026-12-02",
+    "basis": "licence field of the dataset record already read through the dados.gov.pt API; credit the publisher"
+   }
   },
   {
    "name": "Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
@@ -227,7 +339,14 @@
    "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
    "already_read": false,
    "already_refused": false,
-   "via": "dados.gov.pt (already read)"
+   "via": "dados.gov.pt (already read)",
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC BY (Creative Commons Attribution)",
+    "link": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-mi",
+    "date_read": "2026-12-02",
+    "basis": "licence field of the dataset record already read through the dados.gov.pt API; credit the publisher"
+   }
   },
   {
    "name": "Município de Ponta Delgada",
@@ -242,7 +361,14 @@
    "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
    "already_read": false,
    "already_refused": false,
-   "via": "dados.gov.pt (already read)"
+   "via": "dados.gov.pt (already read)",
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC BY (Creative Commons Attribution)",
+    "link": "https://dados.gov.pt/datasets/ponta-delgada-rede-viaria",
+    "date_read": "2026-12-02",
+    "basis": "licence field of the dataset record already read through the dados.gov.pt API; credit the publisher"
+   }
   },
   {
    "name": "Instituto Hidrográfico",
@@ -257,7 +383,14 @@
    "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
    "already_read": false,
    "already_refused": false,
-   "via": "dados.gov.pt (already read)"
+   "via": "dados.gov.pt (already read)",
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC BY (Creative Commons Attribution)",
+    "link": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+    "date_read": "2026-12-02",
+    "basis": "licence field of the dataset record already read through the dados.gov.pt API; credit the publisher"
+   }
   },
   {
    "name": "dados.gov.pt",
@@ -269,7 +402,13 @@
    "evidence": "lets/ponta-delgada/sources.json",
    "status": "already read: usable feed (API), 7 Açores-related datasets in 2026 plus 1 older, rights class A",
    "already_read": true,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "open licences only (CC0, CC BY, OGL, ODbL, CC BY-SA kept), per lets/ponta-delgada/sources.json",
+    "link": "https://dados.gov.pt/",
+    "date_read": "2026-12-02"
+   }
   },
   {
    "name": "Wikidata",
@@ -281,7 +420,13 @@
    "evidence": "lets/ponta-delgada/sources.json",
    "status": "already read: usable feed, 15 organisations returned, CC0",
    "already_read": true,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC0",
+    "link": "https://www.wikidata.org/",
+    "date_read": "2026-12-02"
+   }
   },
   {
    "name": "Wikipedia pt and en",
@@ -293,8 +438,14 @@
    "evidence": "lets/ponta-delgada/sources.json",
    "status": "already read: on the Editor's read list (class A, CC BY-SA 4.0) at the polite rate; a 429 rate limit is not a refusal (Editor, sources-we-read.json 95a915f)",
    "already_read": true,
-   "already_refused": false
+   "already_refused": false,
+   "reuse": {
+    "reuse": "yes",
+    "quoted_line": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+    "link": "https://pt.wikipedia.org/wiki/Ponta_Delgada",
+    "date_read": "2026-12-02"
+   }
   }
  ],
- "updated": "2026-12-03T00:50:19Z"
+ "updated": "2026-12-03T01:34:31Z"
 }

@@ -3,7 +3,7 @@
   "region": "Algarve",
   "phase": 1,
   "network_reads": 0,
-  "generated": "2026-12-03T00:49:17Z",
+  "generated": "2026-12-03T01:49:48Z",
   "basis": "lets/faro, lets/loule, lets/national in this repository; Editor lets/sources-we-read.json not yet received; updated with the Editor's sources-we-read.json 95a915f",
   "candidates": [
     {
@@ -17,7 +17,9 @@
       "status": "candidate_not_read",
       "held_in": "lets/loule/companies.json (Wikidata Q7930065)",
       "wikidata": "https://www.wikidata.org/entity/Q7930065",
-      "home_url_note": "not held in our data"
+      "home_url_note": "not held in our data",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Escola Secundária de Loulé",
@@ -30,7 +32,9 @@
       "status": "candidate_not_read",
       "held_in": "lets/loule/companies.json (Wikidata Q30256482)",
       "wikidata": "https://www.wikidata.org/entity/Q30256482",
-      "home_url_note": "not held in our data"
+      "home_url_note": "not held in our data",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Direção-Geral do Território (DGT)",
@@ -42,7 +46,9 @@
       "already_refused": false,
       "status": "read_via_dados_gov_pt",
       "held_in": "lets/faro/weeks/2026-W10/items.json",
-      "home_url_note": "not held in our data"
+      "home_url_note": "not held in our data",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Laboratório Nacional de Energia e Geologia (LNEG)",
@@ -55,7 +61,9 @@
       "status": "read_via_dados_gov_pt",
       "held_in": "lets/national/weeks/2026-W24/items.json",
       "home_url_note": "not held in our data",
-      "note": "coverage match is by dataset text; confirm Algarve relevance before use"
+      "note": "coverage match is by dataset text; confirm Algarve relevance before use",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Instituto Hidrográfico",
@@ -68,7 +76,9 @@
       "status": "read_via_dados_gov_pt",
       "held_in": "lets/national/weeks/2026-W38/items.json",
       "home_url_note": "not held in our data",
-      "note": "coverage match is by dataset text; confirm Algarve relevance before use"
+      "note": "coverage match is by dataset text; confirm Algarve relevance before use",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "dados.gov.pt",
@@ -79,7 +89,9 @@
       "already_read": true,
       "already_refused": false,
       "status": "read",
-      "held_in": "lets/faro/sources.json, lets/loule/sources.json"
+      "held_in": "lets/faro/sources.json, lets/loule/sources.json",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Wikidata",
@@ -90,7 +102,9 @@
       "already_read": true,
       "already_refused": false,
       "status": "read",
-      "held_in": "lets/faro/sources.json, lets/loule/sources.json"
+      "held_in": "lets/faro/sources.json, lets/loule/sources.json",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "Wikipedia (pt and en)",
@@ -102,7 +116,9 @@
       "already_refused": false,
       "status": "read",
       "held_in": "lets/faro/sources.json, lets/loule/sources.json",
-      "note": "Editor's list (sources-we-read.json 95a915f) has Wikipedia pt and en as READ open (CC BY-SA 4.0); our run of 2026-12-02 got 429s and stopped. Read status per Editor."
+      "note": "Editor's list (sources-we-read.json 95a915f) has Wikipedia pt and en as READ open (CC BY-SA 4.0); our run of 2026-12-02 got 429s and stopped. Read status per Editor.",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "CCDR Algarve",
@@ -114,7 +130,9 @@
       "already_refused": false,
       "status": "read",
       "held_in": "Editor lets/sources-we-read.json 95a915f",
-      "note": "class B or B+, 10 items; titles and facts as pointers"
+      "note": "class B or B+, 10 items; titles and facts as pointers",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
     },
     {
       "name": "NERA (business association, Algarve)",
@@ -126,12 +144,211 @@
       "already_refused": false,
       "status": "read",
       "held_in": "Editor lets/sources-we-read.json 95a915f",
-      "note": "class B or B+, 19 items, no headline text. Full name not stated in our data: confirm before use"
+      "note": "class B or B+, 19 items, no headline text. Full name not stated in our data: confirm before use",
+      "reuse": "not found",
+      "reuse_basis": "no terms read by me"
+    },
+    {
+      "name": "Câmara Municipal de Albufeira",
+      "kind": "council",
+      "town": "Albufeira",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Albufeira, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Alcoutim",
+      "kind": "council",
+      "town": "Alcoutim",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Alcoutim, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Aljezur",
+      "kind": "council",
+      "town": "Aljezur",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Aljezur, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Castro Marim",
+      "kind": "council",
+      "town": "Castro Marim",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Castro Marim, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Lagoa",
+      "kind": "council",
+      "town": "Lagoa",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Lagoa, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Lagos",
+      "kind": "council",
+      "town": "Lagos",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Lagos, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Monchique",
+      "kind": "council",
+      "town": "Monchique",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Monchique, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Olhão",
+      "kind": "council",
+      "town": "Olhão",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Olhão, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Portimão",
+      "kind": "council",
+      "town": "Portimão",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Portimão, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de São Brás de Alportel",
+      "kind": "council",
+      "town": "São Brás de Alportel",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for São Brás de Alportel, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Silves",
+      "kind": "council",
+      "town": "Silves",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Silves, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Tavira",
+      "kind": "council",
+      "town": "Tavira",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Tavira, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Vila do Bispo",
+      "kind": "council",
+      "town": "Vila do Bispo",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Vila do Bispo, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
+    },
+    {
+      "name": "Câmara Municipal de Vila Real de Santo António",
+      "kind": "council",
+      "town": "Vila Real de Santo António",
+      "home_url": null,
+      "home_url_note": "not held in our data; to be named by the Editor, rights or abp, never from memory",
+      "why_it_matters": "Official municipal notices and news for Vila Real de Santo António, a municipality of the Algarve district.",
+      "already_read": false,
+      "already_refused": false,
+      "status": "candidate_not_read",
+      "reuse": "not found",
+      "reuse_basis": "no terms read; no grant names a terms URL",
+      "held_in": "name only: municipality of the Algarve district"
     }
   ],
   "gaps": [
     "No regional newspaper, radio, council or other association is held as readable. Nothing invented.",
-    "Source of do-not-read and read lists: Editor message 2026-12-03, sources-we-read.json 95a915f."
+    "Source of do-not-read and read lists: Editor message 2026-12-03, sources-we-read.json 95a915f.",
+    "Algarve has no separate polytechnic in our data and the University of Algarve host is on the do-not-read list; no business association beyond NERA is held; no URLs invented."
   ],
   "do_not_read": [
     "www.cm-faro.pt (TLS reset)",
@@ -141,6 +358,8 @@
     "www.ualg.pt (robots bars Anthropic), so the university's schools and institutes are dropped",
     "Algarve repository (reset)",
     "OpenStreetMap via Overpass (not cleared)",
-    "Sul Informação, Jornal do Algarve (news organisations)"
-  ]
+    "Sul Informação, Jornal do Algarve (news organisations)",
+    "Municipalities of Faro and Loulé: council hosts already on the list above (www.cm-faro.pt, www.cm-loule.pt)"
+  ],
+  "version_note": "adds the 14 other municipalities of the Algarve district as name-only council candidates; no network reads"
 }

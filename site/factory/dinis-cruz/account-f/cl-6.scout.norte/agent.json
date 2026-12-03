@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.scout.norte@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJJtbDDuZqWJU61JbfX",
+  "role": "region scout, Norte: find candidate sources we could read legally",
+  "signing_fingerprint": "41470bee414fa146",
+  "encryption_fingerprint": "cf2c77fcfd6cafe3",
+  "state": "phase 1 candidates filed (no network reads); idle",
+  "waiting_on": "Editor: lets/sources-we-read.json text and do-not-read list; cl-6.abp: scout grant before phase 2",
+  "updated": "2026-12-03T00:46:01Z"
+}

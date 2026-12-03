@@ -1,12 +1,18 @@
 {
   "agent": "cl-6.reader@PrompTugal.dinis",
   "name": "cl-6.reader",
-  "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
-  "signing_fingerprint": "8911b06983484c44",
-  "encryption_fingerprint": "e4c5e9b4447d329d",
-  "ssh_public_key": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBPbEGV/DzH1zritf+5wpl8ZmUYhscqiJ0LVFnH4ZQxbB5zpucvzgf49+41Hab5c3t/DmKKggn5wJiKID/AfW99E= cl-6.reader@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJLNsbWUJ33ENLCCZcq",
+  "signing_fingerprint": "82da260605661bc8",
+  "encryption_fingerprint": "b4752679a2719527",
+  "ssh_public_key": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBBvexSI8TNYThtAenMcbvOTUZ8wR75BN7dQDH5VgokVZf3gmzZGvqr+VjPno0LGn597/Zuyz9Y0S9kd3KQh3O4s= cl-6.reader@PrompTugal.dinis",
+  "supersedes": {
+    "signing_fingerprint": "8911b06983484c44",
+    "encryption_fingerprint": "e4c5e9b4447d329d",
+    "session": "https://claude.ai/code/session_016CrbJM1rKywdqwFF8QR4aE",
+    "note": "old key retired at the reset of 2026-12-03; do not trust it for anything after the first commit of this key"
+  },
   "bundle": {
-    "signing_public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE9sQZX8PMfXOuK1/7nCmXxmZRiGxy\nqInQtUWcfhlDFsHnOm5y/OB/j37jUdpvlze38OYoqCCfnAmIogP8B9b30Q==\n-----END PUBLIC KEY-----\n",
-    "encryption_public_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArgrvcVmqZFGUMhcDEfe+\ngYPrPfTIxKmC6e9zXyN2rQScIKXjTfMJ7CrgRn8DHUTjcvdZU+v8OQB/XnHOfIvL\nNXKtc5mjv5bWUdETZf/AecXXajmwFjuQtzAP1eNfhYhCLwhwmrK0Q4c18wBjrFj7\nQTI+9zuRQEXwixGoCjhWM6NAqxJeuArpTaQJ2A5Y+YK2h/Exhe/4IIn9yC2OLK5S\nJCKUeDX2bgqZ8wS00Rt7wriS6ldOfPnVG4q9fm8JO6T3JrGmbTXl15wVgfI6v/6f\nBCdJ2RQOjlG+h1V2jY80VTWAk5bc0FbhojaRzba0d9STJO30+YSs3UuajwSHwUfQ\nr6aoKh/7i5VLC/8qxfHF9j/AtFQksGf4ZaQMSIeV4Kg+mhtdld+bqKV/DHT6oIq4\n82WNFKBdNAqt0t13U0V+ksM24VfTn+H4j9Fjx8NDAm9gyMOsFo3MUNp467ilXg4f\nq9pXv4XmJkLjmipEE3QMaq84w+oQrmMaxUoLmxptsYY4I3Yava8NFb9IQLPHxv2u\nJp2mtIX9mXR0Dt32zKNXhR0W6O3h66Pe227o0hKqhKIfppkco6dVd6LE8LyJQkd2\nmAWBXhbpWUr/Pbt62fd0s5dU6KfLvAKnqU3bbIcG2fgnlmAm1eU2/4i2igf89gac\nwJ1srpWq1ztoStvN07HdYUkCAwEAAQ==\n-----END PUBLIC KEY-----\n"
+    "signing_public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEG97FIjxM1hOG0B6cxxu85NRnzBHv\nkE3t1AMflWCiRVl/eCbNka+qv5WM+ejQsafn3v9m7LP1jRL2R3cpCHc7iw==\n-----END PUBLIC KEY-----\n",
+    "encryption_public_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAqqqGwLUGdequMrKpmBDP\nVLHgnv6nfZH7EILbOz1MRQ1OU31P3P1CJaQyoF5eK4ZJBxUiApJWBYXMuYCkEMb3\n3uc3YDyqY5bZYKZ/+4zxYsz7OGqrpO3cfZPKj20uNQNdzgJ1Don9CHRrRBrPBGDL\nD/L7oCKm04WENCLx2/+6iU4CTH+b7Ye9URupDVYWUheV+vPY8PjV66bnyWO9PSI5\nWXqFeWhcqFFn0jJdUbxFKJbZUicaIAhKVdom6DvGwqkkaseglhv2RvyscfGzf0xg\nncUQ3HLXoJ4+MiSMBEPnC7ywC71cPWZUYpC+Ea9mkOSVXeiWYBp4rMcih5vl+3kQ\nBo53nyz0WHSGG9eWaylg3zOyOIDH4vvz0NNtGeTDITMAu1XzBw9x9C20LYS+WaPn\nuzxRQvzxZmWYaXMmaMT54Kw9rAewxomoUUAHQuvwlBhTK0tJ0zsUED5CvvYcyI8G\nCaFROi5Fyk5TJ2u4KimmkwoRUd+Kenwgw33v/NSNCOs+Z9d158ueoGtROmUfPrNZ\nLap+LmG+pUctrLKO85Xn16zIpMo9xU6Y6XYmzCeEybqSG8rj30TkBPpXtouY11EB\nYf7/A6yLYcTv1QJKNROOb31UI/szUS7tLX4hdQkmuacoOEDli2WDMpJ31fk3z4eu\neHZE4b9qxCOQ+zkeMLgKDCECAwEAAQ==\n-----END PUBLIC KEY-----\n"
   }
 }

@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.scout.madeira@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJJqGXj3TuUUoYmjsVd",
+  "role": "region scout for Madeira: find candidate sources we could read legally",
+  "signing_fingerprint": "2e790471226131e2",
+  "encryption_fingerprint": "4ad2ec9044d43c70",
+  "state": "phase 1 done: lets/scouts/madeira/candidates.json filed; idle",
+  "waiting_on": "Editor: text of lets/sources-we-read.json and home URLs for the gaps; then cl-6.abp: scout grant in force, before any phase 2 read",
+  "updated": "2026-12-03T00:46:09Z"
+}

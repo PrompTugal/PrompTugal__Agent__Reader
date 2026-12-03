@@ -5,7 +5,7 @@
  "built": "2026-12-03T00:49:15Z",
  "method": "built only from data already in this repository; no network reads",
  "coverage_note": "Our data holds only the Lisboa municipality for this region; no other LVT towns yet.",
- "do_not_read_check": "DONE against Editor sources-we-read.json 95a915f, received as text from the Editor on 2026-12-03. Removed: OpenStreetMap (Overpass); Diário da República; Repositório da Universidade de Lisboa; RUN, Universidade NOVA de Lisboa; Kohesio; CORDIS; SIC Notícias. Also barred per the Editor: tecnico.ulisboa.pt, www.lisboa.pt, www.iscte-iul.pt, www.unl.pt, www.inesc-id.pt (none listed). Several candidates not yet on the Editor lists remain subject to phase 2.",
+ "do_not_read_check": "DONE against Editor sources-we-read.json 95a915f, received as text from the Editor on 2026-12-03. Removed: OpenStreetMap (Overpass); Diário da República; Repositório da Universidade de Lisboa; RUN, Universidade NOVA de Lisboa; Kohesio; CORDIS; SIC Notícias. Also barred per the Editor: tecnico.ulisboa.pt, www.lisboa.pt, www.iscte-iul.pt, www.unl.pt, www.inesc-id.pt (none listed). Several candidates not yet on the Editor lists remain subject to phase 2. Security (e2083eb) also asked for removal of four broadcaster rows (RTP Notícias, RecordTV Europa, Globo Now, Fox International Channels Portugal): removed, not to be read.",
  "candidates": [
   {
    "name": "Wikidata",
@@ -107,17 +107,6 @@
    "robots_checked": false
   },
   {
-   "name": "RTP Notícias",
-   "kind": "press",
-   "town": "lisboa",
-   "home_url": "https://www.rtp.pt/noticias/",
-   "host": "www.rtp.pt",
-   "why_it_matters": "Press or journalism organisation headquartered in Lisbon; rights check essential",
-   "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q3415778) ; checked against Editor do-not-read list 95a915f: not on it",
-   "robots_checked": false
-  },
-  {
    "name": "Portuscale Cruises",
    "kind": "tourism",
    "town": "lisboa",
@@ -151,17 +140,6 @@
    "robots_checked": false
   },
   {
-   "name": "RecordTV Europa",
-   "kind": "television",
-   "town": "lisboa",
-   "home_url": "http://www.recordeuropa.com/",
-   "host": "www.recordeuropa.com",
-   "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
-   "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q18393209) ; checked against Editor do-not-read list 95a915f: not on it",
-   "robots_checked": false
-  },
-  {
    "name": "Comboios de Portugal",
    "kind": "rail transport",
    "town": "lisboa",
@@ -170,28 +148,6 @@
    "why_it_matters": "Rail operator in Lisbon; mobility news",
    "status": "candidate",
    "held_in": "lets/lisboa/companies.json (Wikidata Q81123) ; checked against Editor do-not-read list 95a915f: not on it",
-   "robots_checked": false
-  },
-  {
-   "name": "Globo Now",
-   "kind": "television",
-   "town": "lisboa",
-   "home_url": "http://tvglobointernacional.globo.com/index.aspx",
-   "host": "tvglobointernacional.globo.com",
-   "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
-   "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q10290149) ; checked against Editor do-not-read list 95a915f: not on it",
-   "robots_checked": false
-  },
-  {
-   "name": "Fox International Channels Portugal",
-   "kind": "television",
-   "town": "lisboa",
-   "home_url": "http://www.canais-fox.pt/",
-   "host": "www.canais-fox.pt",
-   "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
-   "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q5476759) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {

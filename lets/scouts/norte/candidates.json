@@ -3,7 +3,7 @@
  "region": "Norte",
  "phase": 1,
  "network_reads": 0,
- "generated": "2026-12-03T00:58:00Z",
+ "generated": "2026-12-03T00:49:44Z",
  "basis": "Reader lets/ plus host names from the Editor's sources-we-read.json at 95a915f. No network reads.",
  "gaps": "No councils other than Braga and Porto, no Vila Real council, no regional press or radio held. Home URLs null where only a host is held; none guessed.",
  "candidates": [
@@ -92,21 +92,6 @@
    "why": "Higher-education body; research news and press releases.",
    "held_in": "lets/braga/companies.json (Wikidata, CC0)",
    "wikidata": "https://www.wikidata.org/entity/Q10302640",
-   "reader_status": "not read by the Reader",
-   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
-   "refused": false,
-   "do_not_read": false
-  },
-  {
-   "name": "Medialivre",
-   "kind": "media",
-   "town": "Porto",
-   "region": "Norte",
-   "home_url": "http://www.cofina.pt/",
-   "home_url_held": true,
-   "why": "Media organisation or journalism school; possible news or press-release output.",
-   "held_in": "lets/porto/companies.json (Wikidata, CC0)",
-   "wikidata": "https://www.wikidata.org/entity/Q260669",
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
@@ -647,5 +632,5 @@
    "do_not_read": false
   }
  ],
- "screened_against": "Editor lets/sources-we-read.json at 95a915f, received 2026-12-03. Removed as do-not-read hosts: Universidade do Minho (uminho.pt), Universidade do Porto (up.pt), ISEP (ipp.pt)."
+ "screened_against": "Editor lets/sources-we-read.json at 95a915f, received 2026-12-03. Removed as do-not-read hosts: Universidade do Minho (uminho.pt), Universidade do Porto (up.pt), ISEP (ipp.pt). Medialivre removed (news organisation, per security 47ff9a9, unless cl-6.rights rules otherwise)."
 }

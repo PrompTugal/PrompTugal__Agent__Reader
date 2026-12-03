@@ -3,74 +3,9 @@
   "region": "Algarve",
   "phase": 1,
   "network_reads": 0,
-  "generated": "2026-12-03T00:46:23Z",
-  "basis": "lets/faro, lets/loule, lets/national in this repository; Editor lets/sources-we-read.json not yet received",
+  "generated": "2026-12-03T00:49:17Z",
+  "basis": "lets/faro, lets/loule, lets/national in this repository; Editor lets/sources-we-read.json not yet received; updated with the Editor's sources-we-read.json 95a915f",
   "candidates": [
-    {
-      "name": "Universidade do Algarve",
-      "kind": "university",
-      "town": "Faro",
-      "home_url": null,
-      "why_it_matters": "The region's main university; research, news and press releases are a likely regional source.",
-      "already_read": false,
-      "already_refused": false,
-      "status": "candidate_not_read",
-      "held_in": "lets/faro/companies.json (Wikidata https://www.wikidata.org/entity/Q1972136, CC0)",
-      "wikidata": "https://www.wikidata.org/entity/Q1972136",
-      "home_url_note": "not held in our data"
-    },
-    {
-      "name": "Escola Superior de Gestão, Hotelaria e Turismo da Universidade do Algarve",
-      "kind": "polytechnic_school",
-      "town": "Faro",
-      "home_url": null,
-      "why_it_matters": "Tourism and hospitality school in a tourism-led economy.",
-      "already_read": false,
-      "already_refused": false,
-      "status": "candidate_not_read",
-      "held_in": "lets/faro/companies.json (Wikidata Q135392469)",
-      "wikidata": "https://www.wikidata.org/entity/Q135392469",
-      "home_url_note": "not held in our data"
-    },
-    {
-      "name": "Centro de Ciências do Mar (CCMAR)",
-      "kind": "research_institute",
-      "town": "Faro",
-      "home_url": null,
-      "why_it_matters": "Marine research centre; maritime and fisheries science relevant to the region.",
-      "already_read": false,
-      "already_refused": false,
-      "status": "candidate_not_read",
-      "held_in": "lets/faro/companies.json (Wikidata Q64346559)",
-      "wikidata": "https://www.wikidata.org/entity/Q64346559",
-      "home_url_note": "not held in our data"
-    },
-    {
-      "name": "Centro de Investigação em Artes e Comunicação (CIAC)",
-      "kind": "research_institute",
-      "town": "Faro",
-      "home_url": null,
-      "why_it_matters": "Arts and communication research unit.",
-      "already_read": false,
-      "already_refused": false,
-      "status": "candidate_not_read",
-      "held_in": "lets/faro/companies.json (Wikidata Q29572084)",
-      "wikidata": "https://www.wikidata.org/entity/Q29572084",
-      "home_url_note": "not held in our data"
-    },
-    {
-      "name": "UATI - Universidade do Algarve para a Terceira Idade",
-      "kind": "education_outreach",
-      "town": "Faro",
-      "home_url": null,
-      "why_it_matters": "Senior-learning programme of the university; low priority.",
-      "already_read": false,
-      "already_refused": false,
-      "status": "candidate_not_read",
-      "held_in": "lets/faro/companies.json (Wikidata Q90828351)",
-      "wikidata": "https://www.wikidata.org/entity/Q90828351",
-      "home_url_note": "not held in our data"
-    },
     {
       "name": "Vilamoura International School",
       "kind": "school",
@@ -163,28 +98,49 @@
       "town": "national",
       "home_url": "https://pt.wikipedia.org/",
       "why_it_matters": "Background pages for towns.",
-      "already_read": false,
-      "already_refused": true,
-      "status": "refused",
+      "already_read": true,
+      "already_refused": false,
+      "status": "read",
       "held_in": "lets/faro/sources.json, lets/loule/sources.json",
-      "refusal": "2 requests answered 429; stopped, not retried (2026-12-02)"
+      "note": "Editor's list (sources-we-read.json 95a915f) has Wikipedia pt and en as READ open (CC BY-SA 4.0); our run of 2026-12-02 got 429s and stopped. Read status per Editor."
     },
     {
-      "name": "OpenStreetMap (Overpass)",
-      "kind": "open_data_portal",
-      "town": "national",
-      "home_url": "https://www.openstreetmap.org/",
-      "why_it_matters": "Place data.",
-      "already_read": false,
+      "name": "CCDR Algarve",
+      "kind": "public_body_regional",
+      "town": "Faro",
+      "home_url": "https://www.ccdr-alg.pt/",
+      "why_it_matters": "Regional coordination and development commission; official regional notices.",
+      "already_read": true,
       "already_refused": false,
-      "status": "not_started",
-      "held_in": "lets/faro/sources.json",
-      "note": "waits for cl-6.rights or a person to confirm in register 686a463"
+      "status": "read",
+      "held_in": "Editor lets/sources-we-read.json 95a915f",
+      "note": "class B or B+, 10 items; titles and facts as pointers"
+    },
+    {
+      "name": "NERA (business association, Algarve)",
+      "kind": "business_association",
+      "town": "Loulé",
+      "home_url": "https://www.nera.pt/",
+      "why_it_matters": "Business association of the Algarve; held as read.",
+      "already_read": true,
+      "already_refused": false,
+      "status": "read",
+      "held_in": "Editor lets/sources-we-read.json 95a915f",
+      "note": "class B or B+, 19 items, no headline text. Full name not stated in our data: confirm before use"
     }
   ],
   "gaps": [
-    "Councils (Faro, Loulé and the other municipalities), CCDR Algarve, business associations, regional newspapers and radio: none appear in our held data, so none are listed here. Not invented. Needs the Editor's sources-we-read.json and the rights helper.",
-    "The three private companies Alpha Club, GT Traduções and Waratah Properties Portugal hold websites in our Wikidata data but are commercial firms, not news or public sources; left out on purpose.",
-    "The do-not-read list was not available to me; every candidate must be checked against it before Phase 2."
+    "No regional newspaper, radio, council or other association is held as readable. Nothing invented.",
+    "Source of do-not-read and read lists: Editor message 2026-12-03, sources-we-read.json 95a915f."
+  ],
+  "do_not_read": [
+    "www.cm-faro.pt (TLS reset)",
+    "www.cm-loule.pt (TLS reset)",
+    "www.turismodoalgarve.pt (TLS reset)",
+    "www.louleconcelhoglobal.pt (reset)",
+    "www.ualg.pt (robots bars Anthropic), so the university's schools and institutes are dropped",
+    "Algarve repository (reset)",
+    "OpenStreetMap via Overpass (not cleared)",
+    "Sul Informação, Jornal do Algarve (news organisations)"
   ]
 }

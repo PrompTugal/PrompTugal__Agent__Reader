@@ -9,29 +9,74 @@
    "finding": "robots allow; no terms page found",
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
-   "read_by": "cl-6.rights, 2026-12-02"
+   "read_by": "cl-6.rights, 2026-12-02",
+   "reuse": "not found",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
   },
   {
    "host": "www.ccdr-a.gov.pt",
    "finding": "robots allow; no terms page found",
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
-   "read_by": "cl-6.rights, 2026-12-02"
+   "read_by": "cl-6.rights, 2026-12-02",
+   "reuse": "not found",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
   },
   {
    "host": "www.uevora.pt",
    "finding": "no robots.txt (404); no terms page found",
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
-   "read_by": "cl-6.rights, 2026-12-02"
+   "read_by": "cl-6.rights, 2026-12-02",
+   "reuse": "not found",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
   },
   {
    "host": "www.pact.pt",
    "finding": "robots allow; no terms page found; facts and notice titles as fact-pointers, link, read date; no text, images, logos",
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
-   "read_by": "cl-6.rights, 2026-12-02"
+   "read_by": "cl-6.rights, 2026-12-02",
+   "reuse": "not found",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
   }
  ],
- "news_organisations": "out of scope per cl-6.rights; lead stays withdrawn"
+ "news_organisations": "out of scope per cl-6.rights; lead stays withdrawn",
+ "reuse_gate": {
+  "set": "2026-12-03T01:34:30Z",
+  "rule": "Dinis via collection, 2026-12-03: use a source only if its terms or licence allow copying and redistribution; copyright reserved drops it; not found goes to cl-6.rights",
+  "open_data": [
+   {
+    "source": "Wikidata",
+    "reuse": "yes",
+    "quote": "CC0",
+    "link": "https://www.wikidata.org/",
+    "held_in": "lets/evora/sources.json (rights class A, register 686a463)",
+    "date_read": "2026-12-02"
+   },
+   {
+    "source": "dados.gov.pt, Gesamb waste datasets (3)",
+    "reuse": "yes",
+    "quote": "CC BY (Creative Commons Attribution); publisher: Gesamb - Gestão Ambiental e de Resíduos, EIM",
+    "link": "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos",
+    "date_read": "2026-12-02",
+    "note": "licence per dataset, attribution required"
+   },
+   {
+    "source": "dados.gov.pt, Carta do Regime de Uso do Solo - Évora",
+    "reuse": "yes",
+    "quote": "CC BY (Creative Commons Attribution); publisher: Direção-Geral do Território",
+    "link": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora",
+    "date_read": "2026-12-02"
+   },
+   {
+    "source": "Wikipedia pt and en",
+    "reuse": "yes",
+    "quote": "CC BY-SA 4.0 (as held in the Editor's list 95a915f)",
+    "link": "https://pt.wikipedia.org/",
+    "date_read": "not read by me; Reader hit 429 twice",
+    "note": "share-alike"
+   }
+  ]
+ }
 }

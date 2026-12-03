@@ -304,5 +304,21 @@
    "held_in": "Editor sources-we-read.json 95a915f: class B, no route yet",
    "robots_checked": false
   }
- ]
+ ],
+ "towns_added_2026-12-03": {
+  "santarem": {
+   "new_candidates": 0,
+   "reason": "no Santarém or Setúbal folder, organisation list or council/CCDR/polytechnic URL is held in this repository or in the Editor read list; no URL added from memory"
+  },
+  "setubal": {
+   "new_candidates": 0,
+   "reason": "same as Santarém"
+  },
+  "lisboa": {
+   "new_candidates": 0,
+   "reason": "unchanged from phase 1"
+  },
+  "needed": "a Wikidata or dados.gov.pt read by the reader for Santarém and Setúbal, or URLs named by the Editor or collection, before any official candidate can be listed"
+ },
+ "reuse_terms_note": "reuse = not found for every host (terms pages not read: no named terms URL); robots.txt gave no copyright or licence statement"
 }

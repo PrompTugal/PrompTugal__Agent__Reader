@@ -1,0 +1,12 @@
+{
+  "agent": "cl-6.scout.acores@PrompTugal.dinis",
+  "name": "cl-6.scout.acores",
+  "session": "https://claude.ai/code/session_016CrbJJ7q9o28juHBzo4T3Q",
+  "signing_fingerprint": "d8bbce5df487ef1f",
+  "encryption_fingerprint": "ffbce0641ae68047",
+  "ssh_public_key": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBC+lCI0KZzHNeYiLSkd6LdZTb7j2KUYmTNkRbOME8zAlIc9jDuX9IyncYGJ+IUlnBxLJUILcqRNWCYIK4y7K7qQ= cl-6.scout.acores@PrompTugal.dinis",
+  "bundle": {
+    "signing_public_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEL6UIjQpnMc15iItKR3ot1lNvuPYp\nRiZM2RFs4wTzMCUhz2MO5f0jKdxgYn4hSWcHEslQgtypE1YJggrjLsrupA==\n-----END PUBLIC KEY-----\n",
+    "encryption_public_pem": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxU5EdNRRyX2yuyYhjb/Z\nAUvNNPAi5LuNMBUxdz15LsLoQm1DwO2qjPv+y0sNh14bMLqhE89JLVXnyPftb+cp\n2Rr7gpsEjE3VQNGfo/ZCe627h/5xCxbmjYXh9fy/Gy/XM1ER/hjlEdCS4LeU0pzx\nfqTOHsjosm1nCa2N7Z/146rfpwtIUpE3CGiUMhfCA08SlUVjqxtGP7x+ZnYXdTVp\nA30q34oVY6Qc0mxVpW8yTz/pDZ8E2T43gdOXudQ3xCjrjbY5g1TDmsG70C8k4Llj\nshKhjfq4/CVFK5HLolRka1yppNrM0t1Z6gE+pKJ1mpIHdvXDRfCKyfpm1S9Lktoc\npdtqRj691bzjNSyu4CLxZIRnTklURaMjSHHHm8wJwzjULYxIRpojOiM/5yXAtvdM\nMxRwcZVU/bfpU4taAxcgz9a2qAIDMziKhr5Q23UvYzSqLxVwMU7q+17GmvwBVAqJ\nKFnS58LMQ9EyhdqtfuBdMaGCCaLLW8ZI/kQreeS7AWclRiuXC8IwZOAyYYxSR6NN\nuTdNlwYtPbq9F0jmpTYhw6VE14dao2BWlvzga70BiM/g5PsadzhXZMRz5IWtVlpf\nJxTR2a83ZXL8FUcPieu/3CjqNTD5xLlyjkztFSZmBKjBADBgcv41nnzxhk2g0vPy\nQs2nWm/hhwtWfuGI/1CxcS0CAwEAAQ==\n-----END PUBLIC KEY-----\n"
+  }
+}

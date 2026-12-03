@@ -4,7 +4,7 @@
  "phase": 1,
  "network_reads": 0,
  "generated": "2026-12-03T00:46:04Z",
- "note": "Built from repository data and the Editor list lets/sources-we-read.json (PrompTugal__Agent__Editor 95a915f), checked on every row. Rows on the do-not-read list (www.uc.pt and its faculties, www.cm-coimbra.pt, www.ccdrc.pt, UBI, IPV, Coimbra and Leiria repositories) were removed: 19 rows. Null home_url cannot be read in phase 2 until a URL is supplied. No network reads. Wikipedia kept as already read by the reader (open class A).",
+ "note": "Built from repository data and the Editor list lets/sources-we-read.json (PrompTugal__Agent__Editor 95a915f), checked on every row. Rows on the do-not-read list (www.uc.pt and its faculties, www.cm-coimbra.pt, www.ccdrc.pt, UBI, IPV, Coimbra and Leiria repositories) were removed: 19 rows. Null home_url cannot be read in phase 2 until a URL is supplied. No network reads. Wikipedia kept as already read by the reader (open class A). Update 2026-12-03T01:49:48Z: Guarda, Castelo Branco and further Viseu and Leiria roles added at the Collection cell's request, named only, with no URL; reuse is \"not found\" until a terms line is read. Existing rows carry reuse not found as well (no terms read).",
  "candidates": [
   {
    "name": "Associação Industrial do Distrito de Aveiro",
@@ -17,7 +17,8 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Conservatório de Música de Aveiro Calouste Gulbenkian",
@@ -30,7 +31,8 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Centro de Estudos Ambientais e Marinhos",
@@ -43,7 +45,8 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior de Ciências da Informação e da Administração",
@@ -56,7 +59,8 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Universidade de Aveiro",
@@ -69,7 +73,8 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Universitária Vasco da Gama",
@@ -82,7 +87,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Superior de Enfermagem de Coimbra",
@@ -96,7 +102,8 @@
    "already_read": true,
    "already_refused": false,
    "editor_list_checked": true,
-   "read_via": "www.ipc.pt"
+   "read_via": "www.ipc.pt",
+   "reuse": "not found"
   },
   {
    "name": "Escola Superior de Tecnologia da Saúde de Coimbra",
@@ -110,7 +117,8 @@
    "already_read": true,
    "already_refused": false,
    "editor_list_checked": true,
-   "read_via": "www.ipc.pt"
+   "read_via": "www.ipc.pt",
+   "reuse": "not found"
   },
   {
    "name": "Conservatório de Música de Coimbra",
@@ -123,7 +131,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Técnico Artístico e Profissional de Coimbra",
@@ -136,7 +145,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Universitária das Artes de Coimbra",
@@ -149,7 +159,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior Miguel Torga",
@@ -162,7 +173,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior de Contabilidade e Administração de Coimbra",
@@ -176,7 +188,8 @@
    "already_read": true,
    "already_refused": false,
    "editor_list_checked": true,
-   "read_via": "www.ipc.pt"
+   "read_via": "www.ipc.pt",
+   "reuse": "not found"
   },
   {
    "name": "Universidade Politécnica de Coimbra",
@@ -190,7 +203,8 @@
    "already_read": true,
    "already_refused": false,
    "editor_list_checked": true,
-   "read_via": "www.ipc.pt"
+   "read_via": "www.ipc.pt",
+   "reuse": "not found"
   },
   {
    "name": "Coimbra iParque",
@@ -203,7 +217,8 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior de Engenharia de Coimbra",
@@ -217,7 +232,8 @@
    "already_read": true,
    "already_refused": false,
    "editor_list_checked": true,
-   "read_via": "www.ipc.pt"
+   "read_via": "www.ipc.pt",
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior de Línguas e Administração",
@@ -230,7 +246,8 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Universidade de Leiria e Oeste",
@@ -243,7 +260,8 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Superior de Educação e Ciências Sociais de Leiria",
@@ -256,7 +274,8 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Superior de Tecnologia e Gestão de Leiria",
@@ -269,7 +288,8 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Escola Superior de Saúde de Leiria",
@@ -282,7 +302,8 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Museu Nacional Grão Vasco",
@@ -295,7 +316,8 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Piaget",
@@ -308,7 +330,8 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Superior de Estudos Interculturais e Transdisciplinares de Viseu",
@@ -321,7 +344,8 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
@@ -334,7 +358,8 @@
    "basis": "dados.gov.pt publisher in licence field",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto Hidrográfico",
@@ -347,7 +372,8 @@
    "basis": "dados.gov.pt publisher",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Direção-Geral do Território",
@@ -360,7 +386,8 @@
    "basis": "dados.gov.pt publisher",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -373,7 +400,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikidata",
@@ -386,7 +414,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -399,7 +428,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikidata",
@@ -412,7 +442,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -425,7 +456,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikidata",
@@ -438,7 +470,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -451,7 +484,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikidata",
@@ -464,7 +498,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -477,7 +512,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikidata",
@@ -490,7 +526,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "yes"
   },
   {
    "name": "Wikipedia pt and en",
@@ -503,7 +540,8 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": true,
-   "editor_list_checked": true
+   "editor_list_checked": true,
+   "reuse": "not found"
   },
   {
    "name": "Instituto de Telecomunicações",
@@ -516,7 +554,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
-   "basis": "Editor list"
+   "basis": "Editor list",
+   "reuse": "not found"
   },
   {
    "name": "Município de Aveiro",
@@ -529,7 +568,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
-   "basis": "Editor list"
+   "basis": "Editor list",
+   "reuse": "not found"
   },
   {
    "name": "PCI Creative Science Park",
@@ -542,7 +582,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
-   "basis": "Editor list"
+   "basis": "Editor list",
+   "reuse": "not found"
   },
   {
    "name": "Instituto Pedro Nunes",
@@ -555,7 +596,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
-   "basis": "Editor list"
+   "basis": "Editor list",
+   "reuse": "not found"
   },
   {
    "name": "Instituto Politécnico de Coimbra",
@@ -568,7 +610,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
-   "basis": "Editor list"
+   "basis": "Editor list",
+   "reuse": "not found"
   },
   {
    "name": "Regional newspapers (Centro)",
@@ -581,7 +624,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
-   "basis": "Editor"
+   "basis": "Editor",
+   "reuse": "not found"
   },
   {
    "name": "Regional radio (Centro)",
@@ -594,7 +638,8 @@
    "already_refused": false,
    "editor_list_checked": true,
    "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
-   "basis": "Editor"
+   "basis": "Editor",
+   "reuse": "not found"
   },
   {
    "name": "Municipalities other than Aveiro (Coimbra refused)",
@@ -607,7 +652,8 @@
    "already_refused": true,
    "editor_list_checked": true,
    "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
-   "basis": "Editor"
+   "basis": "Editor",
+   "reuse": "not found"
   },
   {
    "name": "CCDR Centro (refused, bot challenge)",
@@ -620,8 +666,144 @@
    "already_refused": true,
    "editor_list_checked": true,
    "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
-   "basis": "Editor"
+   "basis": "Editor",
+   "reuse": "not found"
+  },
+  {
+   "name": "Câmara Municipal de Viseu",
+   "kind": "council",
+   "town": "Viseu",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "District capital council; notices and news.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Câmara Municipal de Leiria",
+   "kind": "council",
+   "town": "Leiria",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "District capital council; notices and news.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Politécnico de Leiria (higher-education institution)",
+   "kind": "polytechnic",
+   "town": "Leiria",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "Regional polytechnic; research and notices. Its repository is on the do-not-read list, the main site is not.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Município da Guarda",
+   "kind": "council",
+   "town": "Guarda",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "District capital council; notices and news.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Instituto Politécnico da Guarda",
+   "kind": "polytechnic",
+   "town": "Guarda",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "Regional polytechnic; research and notices.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Município de Castelo Branco",
+   "kind": "council",
+   "town": "Castelo Branco",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "District capital council; notices and news.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "Instituto Politécnico de Castelo Branco",
+   "kind": "polytechnic",
+   "town": "Castelo Branco",
+   "home_url": null,
+   "home_url_basis": "not held in our data; to be supplied (not added from memory)",
+   "why_it_matters": "Regional polytechnic; research and notices.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "not found",
+   "reuse_basis": "no terms read; no terms URL named to the scout",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "dados.gov.pt (Portugal open data portal)",
+   "kind": "open data portal",
+   "town": "Guarda",
+   "home_url": "https://dados.gov.pt/",
+   "home_url_basis": "https://dados.gov.pt/ as held by the reader",
+   "why_it_matters": "Open datasets by publisher or coverage; open licences only.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "yes",
+   "reuse_basis": "open licence per item, open licences only (reader record)",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
+  },
+  {
+   "name": "dados.gov.pt (Portugal open data portal)",
+   "kind": "open data portal",
+   "town": "Castelo Branco",
+   "home_url": "https://dados.gov.pt/",
+   "home_url_basis": "https://dados.gov.pt/ as held by the reader",
+   "why_it_matters": "Open datasets by publisher or coverage; open licences only.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "reuse": "yes",
+   "reuse_basis": "open licence per item, open licences only (reader record)",
+   "evidence": "Collection request 2026-12-03T01:49Z; role named only, no URL",
+   "basis": "named role, added 2026-12-03T01:49:48Z"
   }
  ],
- "updated": "2026-12-03T00:49:21Z"
+ "updated": "2026-12-03T01:49:48Z"
 }

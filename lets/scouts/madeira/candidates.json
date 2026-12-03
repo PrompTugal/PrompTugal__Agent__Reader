@@ -89,7 +89,7 @@
       "home_url_as_held": "http://www.clubsportsmadeira.pt.vu/",
       "wikidata": "https://www.wikidata.org/entity/Q18470733",
       "held_in": "lets/funchal/companies.json (Wikidata, CC0)",
-      "why_it_matters": "Wikidata entry for an education, heritage or culture body in Funchal; no home URL held; low value as a news source.",
+      "why_it_matters": "Wikidata entry for a sports club in Funchal; low value as a news source.",
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
@@ -636,5 +636,6 @@
   "stories_using_area": [
     "s08 (Funchal's research map)",
     "s14 (an AI company on Funchal's map)"
-  ]
+  ],
+  "phase2_order": "public bodies first (Empresa de Eletricidade da Madeira), then companies; per rights.helper.2 advice, order is rights' call"
 }

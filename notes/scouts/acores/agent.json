@@ -4,7 +4,7 @@
   "role": "region scout for Açores: find candidate sources we could read legally; phase 1 from data in this repository, phase 2 robots and terms only once cl-6.abp confirms the scout grant",
   "signing_fingerprint": "d8bbce5df487ef1f",
   "encryption_fingerprint": "ffbce0641ae68047",
-  "state": "phase 1 candidates filed; no network reads",
-  "waiting_on": "cl-6.abp: role ACTIVE; cl-6.security: read of candidates.json",
-  "updated": "2026-12-03T00:49:14Z"
+  "state": "phase 2 started: 1 request to www.cnpdl.pt, redirected to cnpdl.pt (not followed)",
+  "waiting_on": "cl-6.security: read of a commit adding host cnpdl.pt; Editor: name of the terms URL per host",
+  "updated": "2026-12-03T01:00:11Z"
 }

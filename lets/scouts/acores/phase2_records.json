@@ -1,0 +1,31 @@
+{
+ "scout": "cl-6.scout.acores@PrompTugal.dinis",
+ "phase": 2,
+ "client": "PrompTugalReader/0.1 (+https://promptugal.news)",
+ "method": "GET",
+ "recorded": "2026-12-03T01:00:11Z",
+ "hosts": [
+  {
+   "host": "www.cnpdl.pt",
+   "candidate": "Clube Naval de Ponta Delgada",
+   "requests": [
+    {
+     "requested_at": "2026-12-03T01:00:00Z",
+     "url": "https://www.cnpdl.pt/robots.txt",
+     "status": 301,
+     "lines": [
+      "HTTP/1.1 301 Moved Permanently",
+      "Server: nginx",
+      "X-Redirect-By: WordPress",
+      "Location: https://cnpdl.pt/robots.txt"
+     ],
+     "body_bytes": 0,
+     "quotation_of_relevant_lines": "No robots.txt content served from www.cnpdl.pt: the response is a redirect to the host cnpdl.pt (no www). Redirect not followed because cnpdl.pt is not in the committed candidates file."
+    }
+   ],
+   "terms_url": "none named to this scout; none requested",
+   "outcome": "stopped: redirect to a host outside the committed candidates file; no robots rules read; terms not requested",
+   "next": "needs a new commit adding host cnpdl.pt and cl-6.security's read before robots.txt can be requested there"
+  }
+ ]
+}

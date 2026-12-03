@@ -56,16 +56,23 @@
    "read_at": "2026-12-03T01:00:01Z",
    "url": "https://www.inesctec.pt/robots.txt",
    "http": 301,
-   "robots_text": "(not followed: redirect to https://inesctec.pt/robots.txt, a host not in the committed candidates file; needs a new commit and security read)",
-   "named_agent_rules": "gap: not recorded",
-   "content_signal": "gap: not recorded",
-   "crawl_delay": "gap: not recorded",
-   "disallow_naming_us": "gap: not recorded",
+   "robots_text": "User-Agent: *  Allow: /  Disallow: /admin/  Disallow: /api/  Disallow: /_next/  Disallow: /private/ ; second group User-Agent: * Allow: /api/sitemap ; Host: https://inesctec.pt ; 11 Sitemap lines on inesctec.pt",
+   "named_agent_rules": "none (only User-Agent: *)",
+   "content_signal": "none",
+   "crawl_delay": "none",
+   "disallow_naming_us": "none; for * : /admin/, /api/, /_next/, /private/",
    "client": "PrompTugalReader/0.1 (+https://promptugal.news)",
    "agents_checked": "claude, anthropic, ClaudeBot, anthropic-ai, Claude-Web, GPTBot, CCBot, Google-Extended",
    "terms_url": null,
    "terms_clause": "gap: not recorded (no terms URL named to the scout; none guessed)",
-   "licence_line": "gap: not recorded"
+   "licence_line": "gap: not recorded",
+   "followed_redirect": {
+    "rule": "security 01:01Z: www. add/remove on same registered domain, https to https, followed once",
+    "first_status": 301,
+    "location": "https://inesctec.pt/robots.txt",
+    "second_read_at": "2026-12-03T01:01:41Z",
+    "second_status": 200
+   }
   },
   {
    "host": "uptec.up.pt",

@@ -8,7 +8,7 @@
   "lets/evora/*",
   "lets/national/*"
  ],
- "do_not_read_check": "PENDING: lets/sources-we-read.json (Editor 4bfd7c3) is not in this repository; requested from the Editor as text. Nothing here has been checked against the do-not-read list yet, so no entry may be read until that is done.",
+ "do_not_read_check": "DONE 2026-12-03 against Editor lets/sources-we-read.json 95a915f (text from the Editor). Removed: dspace.uevora.pt (TLS failure, do not read). Not cleared, not listed for reading: OpenStreetMap via Overpass. No Alentejo news organisation is on the read list; Sul Informação is do not read.",
  "note": "Our data holds only Évora for the region (no Beja, Portalegre or Setúbal-Alentejo town folders), so the first list is thin by construction. Most Wikidata records carry no website.",
  "candidates": [
   {
@@ -54,12 +54,12 @@
    "name": "Universidade de Évora",
    "kind": "university",
    "town": "Évora",
-   "home_url": null,
-   "home_url_note": "no website held in our Wikidata record",
+   "home_url": "https://www.uevora.pt/",
+   "home_url_note": "as held in Editor lets/sources-we-read.json 95a915f",
    "wikidata": "https://www.wikidata.org/entity/Q1557861",
    "why_it_matters": "Évora organisation in the reader's Wikidata record (CC0); possible own publication channel, not yet checked",
    "status": "candidate",
-   "already_read": "as a Wikidata record only (CC0, rights class A)",
+   "already_read": "READ, official (class B/B+), no route yet; plus Wikidata record",
    "already_refused": false,
    "origin": "lets/evora/companies.json"
   },
@@ -314,25 +314,13 @@
    "name": "Câmara Municipal de Évora",
    "kind": "council",
    "town": "Évora",
-   "home_url": null,
-   "home_url_note": "not held in our data; home to be found in Phase 2 only from a listed source",
+   "home_url": "https://www.cm-evora.pt/",
+   "home_url_note": "as held in Editor lets/sources-we-read.json 95a915f",
    "why_it_matters": "Municipality named in the Gesamb waste datasets; council notices and minutes are the likeliest local news source",
    "status": "candidate",
-   "already_read": false,
+   "already_read": "READ, official, 485 items, every week",
    "already_refused": false,
    "origin": "lets/evora/weeks/2026-W44/items.json (municipality list)"
-  },
-  {
-   "name": "dspace.uevora.pt (Universidade de Évora repository)",
-   "kind": "university repository",
-   "town": "Évora",
-   "home_url": "https://dspace.uevora.pt/",
-   "home_url_note": "as held in lets/national/sources.json",
-   "why_it_matters": "Research output of the regional university",
-   "status": "unreachable in the Reader's probe (2026-12-02)",
-   "already_read": false,
-   "already_refused": false,
-   "origin": "lets/national/sources.json"
   },
   {
    "name": "Wikipedia pt and en (Évora)",
@@ -342,67 +330,85 @@
    "home_url_note": "as held in lets/evora/sources.json",
    "why_it_matters": "Background on towns and institutions",
    "status": "stopped: 2 answers of 429; Editor holds one retry",
-   "already_read": false,
+   "already_read": "READ, open (CC BY-SA 4.0) per Editor list; Reader retry pending after 429",
    "already_refused": "no refusal of terms; rate-limited only",
    "origin": "lets/evora/sources.json"
-  }
- ],
- "leads_not_in_data": [
+  },
   {
    "name": "CCDR Alentejo",
    "kind": "regional public body (CCDR)",
    "town": "Évora",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "home_url": "https://www.ccdr-a.gov.pt/",
+   "home_url_note": "as held in Editor lets/sources-we-read.json 95a915f",
+   "why_it_matters": "Regional development coordination body for the Alentejo",
+   "status": "already read",
+   "already_read": "READ, official, 251 items, every week",
+   "already_refused": false,
+   "origin": "Editor sources-we-read.json 95a915f"
   },
+  {
+   "name": "PACT (Parque do Alentejo de Ciência e Tecnologia)",
+   "kind": "science and technology park",
+   "town": "Évora",
+   "home_url": "https://www.pact.pt/",
+   "home_url_note": "as held in Editor lets/sources-we-read.json 95a915f; name expansion from my general knowledge",
+   "why_it_matters": "Regional innovation and start-up site",
+   "status": "already read",
+   "already_read": "READ, official, no route yet",
+   "already_refused": false,
+   "origin": "Editor sources-we-read.json 95a915f"
+  }
+ ],
+ "leads_not_in_data": [
   {
    "name": "CIM Alentejo Central",
    "kind": "inter-municipal community",
    "town": "Évora",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "CIM do Alto Alentejo",
    "kind": "inter-municipal community",
    "town": "Portalegre",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "CIM do Baixo Alentejo",
    "kind": "inter-municipal community",
    "town": "Beja",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "CIM do Alentejo Litoral",
    "kind": "inter-municipal community",
    "town": "Santiago do Cacém",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "Instituto Politécnico de Beja",
    "kind": "polytechnic",
    "town": "Beja",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "Instituto Politécnico de Portalegre",
    "kind": "polytechnic",
    "town": "Portalegre",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   },
   {
    "name": "Regional newspapers and radio of the region",
    "kind": "regional press",
    "town": "Alentejo",
-   "home_url": null,
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read"
+   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
+   "status": "unverified lead, no URL until a source gives one"
   }
- ]
+ ],
+ "phase_note": "Phase 1 only. No network reads."
 }

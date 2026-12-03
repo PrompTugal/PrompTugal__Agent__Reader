@@ -3,7 +3,7 @@
  "region": "Norte",
  "phase": 1,
  "network_reads": 0,
- "generated": "2026-12-03T00:49:44Z",
+ "generated": "2026-12-03T01:49:46Z",
  "basis": "Reader lets/ plus host names from the Editor's sources-we-read.json at 95a915f. No network reads.",
  "gaps": "No councils other than Braga and Porto, no Vila Real council, no regional press or radio held. Home URLs null where only a host is held; none guessed.",
  "candidates": [
@@ -20,7 +20,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "QuantaLab",
@@ -35,7 +37,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Escola Técnica Superior Profissional - IPCA",
@@ -50,7 +54,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Centro de Investigação em Psicologia",
@@ -65,7 +71,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "lab2pt",
@@ -80,7 +88,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade Politécnica do Cávado e do Ave",
@@ -95,7 +105,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Associação dos Industriais de Cordoaria e Redes",
@@ -110,7 +122,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Associação dos Industriais de Ourivesaria e Relojoaria do Norte",
@@ -125,7 +139,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Associação dos Industriais Metalúrgicos e Metalomecânicos do Norte",
@@ -140,7 +156,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Associação dos Industriais de Calçado (Porto)",
@@ -155,7 +173,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Associação de Indústria Fabril Portuense",
@@ -170,7 +190,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Centro de Astrofísica da Universidade do Porto",
@@ -185,7 +207,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Jardim Botânico do Porto",
@@ -200,7 +224,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade Lusófona do Porto",
@@ -215,7 +241,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Instituto de Medicina Legal do Porto",
@@ -230,7 +258,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade Lusíada do Porto",
@@ -245,7 +275,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Escola Superior de Saúde do Porto",
@@ -260,7 +292,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade Portucalense Infante D. Henrique",
@@ -275,7 +309,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade Fernando Pessoa",
@@ -290,7 +326,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "i3S - Instituto de Investigação e Inovação em Saúde",
@@ -305,7 +343,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Instituto de Astrofísica e Ciências do Espaço",
@@ -320,7 +360,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Faculdade de Media Artes e Design",
@@ -335,7 +377,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Escola de Jornalismo do Porto",
@@ -350,7 +394,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "INESC TEC",
@@ -365,7 +411,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Escola Superior de Enfermagem do Porto",
@@ -380,7 +428,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "TUVR - Urbanos de Vila Real",
@@ -395,7 +445,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Universidade de Trás-os-Montes e Alto Douro",
@@ -410,7 +462,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Regia Douro Park",
@@ -425,7 +479,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -440,7 +496,9 @@
    "reader_status": "already read by the Reader (usable feed, rights class A)",
    "editor_status": "read, open class A per Editor 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Wikidata",
@@ -455,7 +513,9 @@
    "reader_status": "already read by the Reader (usable feed, rights class A)",
    "editor_status": "read, open class A per Editor 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Direção-Geral do Território",
@@ -470,7 +530,9 @@
    "reader_status": "dataset records read via dados.gov.pt only",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Porto Digital (opendata-porto-digital)",
@@ -485,7 +547,9 @@
    "reader_status": "dataset records read via dados.gov.pt only",
    "editor_status": "not in Editor's sources-we-read.json at 95a915f",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Wikipedia (pt and en)",
@@ -501,7 +565,9 @@
    "editor_status": "read, open class A (CC BY-SA 4.0) per Editor 95a915f; the Reader's earlier refusal is superseded by the Editor",
    "refused": false,
    "do_not_read": false,
-   "note": "Reader record said refused; Editor lists it as read. Follow the Editor."
+   "note": "Reader record said refused; Editor lists it as read. Follow the Editor.",
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Braga council",
@@ -517,7 +583,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read: 10 items 2026, pointers and facts only, credit Source: cm-braga.pt",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Porto council",
@@ -533,7 +601,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read: 2,157 items",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Startup Braga",
@@ -549,7 +619,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "INESC TEC",
@@ -565,7 +637,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "UPTEC",
@@ -581,7 +655,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Porto Digital",
@@ -597,7 +673,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "Fraunhofer Portugal",
@@ -613,7 +691,9 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
   },
   {
    "name": "CCDR Norte",
@@ -629,8 +709,106 @@
    "reader_status": "not read by the Reader",
    "editor_status": "read, no route yet",
    "refused": false,
-   "do_not_read": false
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read (no terms URL named to the scout)"
+  },
+  {
+   "name": "Município de Viana do Castelo",
+   "kind": "council",
+   "town": "Viana do Castelo",
+   "region": "Norte",
+   "home_url": null,
+   "home_url_held": false,
+   "host": null,
+   "why": "Official body of a district capital named in the widened coverage (cl-6.collection, 01:49Z).",
+   "held_in": "none: name only, no URL or host held in Reader or Editor data",
+   "wikidata": null,
+   "reader_status": "not read by the Reader",
+   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
+   "refused": false,
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read; URL needed from Editor or rights before any network request",
+   "status": "name only, awaiting a held URL and security read"
+  },
+  {
+   "name": "Instituto Politécnico de Viana do Castelo",
+   "kind": "university or polytechnic",
+   "town": "Viana do Castelo",
+   "region": "Norte",
+   "home_url": null,
+   "home_url_held": false,
+   "host": null,
+   "why": "Official body of a district capital named in the widened coverage (cl-6.collection, 01:49Z).",
+   "held_in": "none: name only, no URL or host held in Reader or Editor data",
+   "wikidata": null,
+   "reader_status": "not read by the Reader",
+   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
+   "refused": false,
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read; URL needed from Editor or rights before any network request",
+   "status": "name only, awaiting a held URL and security read"
+  },
+  {
+   "name": "Município de Vila Real",
+   "kind": "council",
+   "town": "Vila Real",
+   "region": "Norte",
+   "home_url": null,
+   "home_url_held": false,
+   "host": null,
+   "why": "Official body of a district capital named in the widened coverage (cl-6.collection, 01:49Z).",
+   "held_in": "none: name only, no URL or host held in Reader or Editor data",
+   "wikidata": null,
+   "reader_status": "not read by the Reader",
+   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
+   "refused": false,
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read; URL needed from Editor or rights before any network request",
+   "status": "name only, awaiting a held URL and security read"
+  },
+  {
+   "name": "Município de Bragança",
+   "kind": "council",
+   "town": "Bragança",
+   "region": "Norte",
+   "home_url": null,
+   "home_url_held": false,
+   "host": null,
+   "why": "Official body of a district capital named in the widened coverage (cl-6.collection, 01:49Z).",
+   "held_in": "none: name only, no URL or host held in Reader or Editor data",
+   "wikidata": null,
+   "reader_status": "not read by the Reader",
+   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
+   "refused": false,
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read; URL needed from Editor or rights before any network request",
+   "status": "name only, awaiting a held URL and security read"
+  },
+  {
+   "name": "Instituto Politécnico de Bragança",
+   "kind": "university or polytechnic",
+   "town": "Bragança",
+   "region": "Norte",
+   "home_url": null,
+   "home_url_held": false,
+   "host": null,
+   "why": "Official body of a district capital named in the widened coverage (cl-6.collection, 01:49Z).",
+   "held_in": "none: name only, no URL or host held in Reader or Editor data",
+   "wikidata": null,
+   "reader_status": "not read by the Reader",
+   "editor_status": "not in Editor's sources-we-read.json at 95a915f",
+   "refused": false,
+   "do_not_read": false,
+   "reuse": "not found",
+   "reuse_note": "no terms read; URL needed from Editor or rights before any network request",
+   "status": "name only, awaiting a held URL and security read"
   }
  ],
- "screened_against": "Editor lets/sources-we-read.json at 95a915f, received 2026-12-03. Removed as do-not-read hosts: Universidade do Minho (uminho.pt), Universidade do Porto (up.pt), ISEP (ipp.pt). Medialivre removed (news organisation, per security 47ff9a9, unless cl-6.rights rules otherwise)."
+ "screened_against": "Editor lets/sources-we-read.json at 95a915f, received 2026-12-03. Removed as do-not-read hosts: Universidade do Minho (uminho.pt), Universidade do Porto (up.pt), ISEP (ipp.pt). Medialivre removed (news organisation, per security 47ff9a9, unless cl-6.rights rules otherwise).",
+ "coverage_note": "Widened 2026-12-03 to Viana do Castelo, Braga, Vila Real, Bragança, Porto. Added 5 name-only entries, no URL from memory. Not added by name for want of a held name: business associations for these towns, other than those already listed."
 }

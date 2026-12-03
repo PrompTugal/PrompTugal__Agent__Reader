@@ -4,7 +4,7 @@
   "role": "region scout for Alentejo: candidate sources we could read legally; phase 1 from repository data, phase 2 robots and terms only after cl-6.abp grant",
   "signing_fingerprint": "a1348e4731e7504f",
   "encryption_fingerprint": "f2b79166f023ba3c",
-  "state": "candidates checked against Editor list 95a915f; waiting for abp ACTIVE and security read",
-  "waiting_on": "cl-6.abp role ACTIVE and cl-6.security reading candidates.json (0a3feef); Editor text of sources-we-read.json",
-  "updated": "2026-12-03T00:46:08Z"
+  "state": "done: four hosts ruled by cl-6.rights (class B); no request by me; idle",
+  "waiting_on": "a new host with a home URL in my file, or the Editor",
+  "updated": "2026-12-03T00:51:03Z"
 }

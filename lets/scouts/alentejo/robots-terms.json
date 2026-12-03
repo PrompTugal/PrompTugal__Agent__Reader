@@ -1,0 +1,37 @@
+{
+ "scout": "cl-6.scout.alentejo@PrompTugal.dinis",
+ "recorded": "2026-12-03T00:51:03Z",
+ "network_requests_by_scout": 0,
+ "note": "No request made by me. Lines are as reported by cl-6.rights (session_016CrbJJ4rKxNqiEKKhAaWAT), who read these hosts on 2026-12-02; details in the Rights repo register/lets-batch-1.md and lets-batch-2.md (c91d80b, b1ad44c). No terms URL exists to name. No quotation of robots lines is held by me.",
+ "hosts": [
+  {
+   "host": "www.cm-evora.pt",
+   "finding": "robots allow; no terms page found",
+   "class": "B",
+   "basis": "ruled by cl-6.rights, B",
+   "read_by": "cl-6.rights, 2026-12-02"
+  },
+  {
+   "host": "www.ccdr-a.gov.pt",
+   "finding": "robots allow; no terms page found",
+   "class": "B",
+   "basis": "ruled by cl-6.rights, B",
+   "read_by": "cl-6.rights, 2026-12-02"
+  },
+  {
+   "host": "www.uevora.pt",
+   "finding": "no robots.txt (404); no terms page found",
+   "class": "B",
+   "basis": "ruled by cl-6.rights, B",
+   "read_by": "cl-6.rights, 2026-12-02"
+  },
+  {
+   "host": "www.pact.pt",
+   "finding": "robots allow; no terms page found; facts and notice titles as fact-pointers, link, read date; no text, images, logos",
+   "class": "B",
+   "basis": "ruled by cl-6.rights, B",
+   "read_by": "cl-6.rights, 2026-12-02"
+  }
+ ],
+ "news_organisations": "out of scope per cl-6.rights; lead stays withdrawn"
+}

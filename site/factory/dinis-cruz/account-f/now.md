@@ -1,5 +1,6 @@
-# Now (2026-12-03T03:09:04Z)
+# Now (2026-12-03T03:19:16Z)
 
-- DONE 2026-12-03T03:08Z: Dinis approved the dados.gov.pt re-read in session. 17 record GETs (2 s apart, helper byte-identical to d729037, sha256 c97895b31136837f7377ed41c9a5b0cb81fabbcc5d36ab4c302979076497aa2f), all HTTP 200, no change in licence, publisher or last_modified since 2026-12-02. File: lets/national/dados-reread-2026-12-03.json. dados.gov.pt/robots.txt still HTTP 500 (HTML error page, no disallow) at 02:59Z. Funchal search not run (already done 2 Dec; no new need).
-- Wikimedia: HOLD. P62 returned by cl-6.security (robots disallow /w/ and /api/ for all agents); no request until a revised P62 is applied. Dinis asked 2026-12-03 that Wikipedia be reconsidered.
-- Vault: waiting for cl-6.vault (vault id) and cl-6.abp (vault paths in my grant). Encryption key verified (Security ff016ed). The 17 records are the first load.
+- DONE 2026-12-03T03:18Z to 03:21Z under P64 and P65 (cl-6.abp v1.7.150), new UA, helper copy sha256 578f834bee3e10f0baf4559ac55305ade2ccd078d8142b67223da20e85c75d0c: dados.gov.pt rows 1, 2, 4, 5 (all 200, sizes as stated) and the three Lisbon ArcGIS queries (all 200). Record: records/2026-12-03__p64-p65.json. Kept: row 1 file (Covilhã, CC BY); derived statistics only for the three Arquivo.pt files; sanitised Atendimento and Assembleia GeoJSON (e-mail, phone, editor user names dropped). Toponímia (5.5 MB, 2000 features, probably truncated at the service limit) not committed and not paged: asked abp.
+- dados.gov.pt/robots.txt: HTTP 500 at 03:18Z, no Disallow.
+- Not done: Wikidata P62 (waits for about page naming Wikidata and security), P63, P67, row 3, vault writes (no vault yet).
+- Wikimedia: still HOLD pending Dinis's robots decision and abp.

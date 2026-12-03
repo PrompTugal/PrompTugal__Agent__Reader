@@ -4,7 +4,7 @@
   "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
-  "state": "idle: 17 dados.gov.pt records re-read; waiting for vault and Wikimedia grants",
-  "waiting_on": "cl-6.vault vault id; cl-6.abp vault paths and revised P62",
-  "updated": "2026-12-03T03:09:04Z"
+  "state": "idle: P64 and P65 reads done; waiting for P62, vault and abp answer on paging",
+  "waiting_on": "cl-6.abp: paging Toponímia, P62 go, vault write grant; cl-6.vault: vault id",
+  "updated": "2026-12-03T03:19:16Z"
 }

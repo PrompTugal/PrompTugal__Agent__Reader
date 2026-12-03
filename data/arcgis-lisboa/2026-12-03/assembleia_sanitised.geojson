@@ -1,0 +1,32 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.1382097202504,
+     38.7436936859823
+    ]
+   },
+   "properties": {
+    "OBJECTID": 1,
+    "COD_SIG": "3975",
+    "INF_NOME": "Assembleia Municipal de Lisboa ",
+    "INF_MORADA": "Avenida de Roma 14 P - 2º ",
+    "INF_SITE": "www.am-lisboa.pt",
+    "INF_DESCRICAO": "Fórum Lisboa foi a designação adotada pela Câmara Municipal para o antigo Cinema Roma, adquirido pela autarquia em 1997 para servir de sede à Assembleia Municipal.",
+    "INF_FONTE": "-",
+    "COD_SIG_RMOG": "4300801026001001",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Areeiro",
+    "DTM_UPD": 1669302466000,
+    "DTM_ADD": 1669302466000,
+    "IDTIPO_RMOG": "999",
+    "GlobalID": "0280943c-ca81-4ed7-be5b-98bcc5fb9fd4"
+   }
+  }
+ ]
+}

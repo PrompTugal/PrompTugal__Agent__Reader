@@ -1,0 +1,143 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.13921064558779,
+     38.7086216967878
+    ]
+   },
+   "properties": {
+    "OBJECTID": 2,
+    "COD_SIG": "4061",
+    "INF_NOME": "Loja Lisboa - Baixa",
+    "INF_MORADA": "Largo de S. Julião, 8",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": null,
+    "INF_FONTE": "-",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Santa Maria Maior",
+    "GlobalID": "ec4adb1d-50cb-4f02-b822-8a0ecd301374"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 3,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.14436863174797,
+     38.731083089967
+    ]
+   },
+   "properties": {
+    "OBJECTID": 3,
+    "COD_SIG": "4062",
+    "INF_NOME": "Loja Lisboa - Saldanha (Iniciativa Lisboa/Quiosque Europeu)",
+    "INF_MORADA": "Rua Engenheiro Vieira da Silva \nMercado 31 de Janeiro",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": "Atendimento especializado de aconselhamento e apoio aos investidores e empreendedores, para abertura e funcionamento de um negócio ou atividade económica, filmar em Lisboa e comunicações ao abrigo do Regime Jurídico das Atividades de Comércio, Serviços e Restauração (RJACSR).\n\nEste espaço oferece um serviço simples e rápido, concentrando num único local de atendimento a realização de todos estes pedidos:\n. Comunicações ao abrigo do RJACSR\n. Filmagens e sessões fotográficas\n. Horários de funcionamento de estabelecimentos\n. Ocupação do espaço público com mobiliário urbano\n. Dispositivos publicitários",
+    "INF_FONTE": "-",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Arroios",
+    "GlobalID": "e532a78e-6e59-4839-8e4d-3fa91b24a26d"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 4,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.11776946683691,
+     38.7496225835967
+    ]
+   },
+   "properties": {
+    "OBJECTID": 4,
+    "COD_SIG": "4063",
+    "INF_NOME": "Loja Lisboa - Marvila",
+    "INF_MORADA": "Loja do Cidadão de Marvila; Centro Comercial Pingo Doce da Bela Vista; Avenida do Santo Condestável,  Lt 8 - Lj 34\n\n",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": null,
+    "INF_FONTE": "-",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Marvila",
+    "GlobalID": "c34e41e9-818e-451a-bcaa-1fbe0ff01f48"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 5,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.15027383498769,
+     38.7494795144276
+    ]
+   },
+   "properties": {
+    "OBJECTID": 5,
+    "COD_SIG": "4064",
+    "INF_NOME": "Câmara Municipal de Lisboa - Edifício Central do Campo Grande",
+    "INF_MORADA": "Campo Grande, 23/27 B",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": null,
+    "INF_FONTE": "-",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Alvalade",
+    "GlobalID": "e424e99d-a0e9-4e43-871b-6058bcdde1d4"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 6,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.15018203107189,
+     38.7498245330947
+    ]
+   },
+   "properties": {
+    "OBJECTID": 6,
+    "COD_SIG": "4065",
+    "INF_NOME": "Loja Lisboa - Entrecampos",
+    "INF_MORADA": "Edificio Central do Municipio; Campo Grande, 25 - Piso 0\n",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": "Serviços prestados:\n\n- atendimento geral;\n- balcão social:\n- EMEL;\n- serviço de execuções fiscais;\n- gestor do munícipe;\n- tesouraria; \n- urbanismo e obras.",
+    "INF_FONTE": "-",
+    "IDTIPO": 14000,
+    "FREGUESIA": "Alvalade",
+    "GlobalID": "44579f11-83fc-49d3-9754-f7b5fd31dbf9"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.15073726986091,
+     38.7090700809806
+    ]
+   },
+   "properties": {
+    "OBJECTID": 7,
+    "COD_SIG": "4622",
+    "INF_NOME": "Loja Lisboa Cultura",
+    "INF_MORADA": "Rua da Boavista, 184",
+    "INF_SITE": "www.lisboa.pt",
+    "INF_DESCRICAO": null,
+    "INF_FONTE": null,
+    "IDTIPO": 14000,
+    "FREGUESIA": "Misericórdia",
+    "GlobalID": "4c4b7976-75cd-4cbe-a802-6e4f4f70649f"
+   }
+  }
+ ]
+}

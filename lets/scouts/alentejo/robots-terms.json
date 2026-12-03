@@ -10,8 +10,10 @@
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
    "read_by": "cl-6.rights, 2026-12-02",
-   "reuse": "not found",
-   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
+   "reuse": "no: not permitted by any terms found; link only",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling.",
+   "reuse_ruling": "cl-6.rights re-ruling, record d77e0f4, register/sources-that-stay-1.md: OUT for content under Dinis's bar (no terms page means no permission)",
+   "exception": "official acts and notices (editais, avisos, regulations) are not protected by Portuguese copyright, so they stay, as law not terms (rights)"
   },
   {
    "host": "www.ccdr-a.gov.pt",
@@ -19,8 +21,10 @@
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
    "read_by": "cl-6.rights, 2026-12-02",
-   "reuse": "not found",
-   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
+   "reuse": "no: not permitted by any terms found; link only",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling.",
+   "reuse_ruling": "cl-6.rights re-ruling, record d77e0f4, register/sources-that-stay-1.md: OUT for content under Dinis's bar (no terms page means no permission)",
+   "exception": "official acts and notices (editais, avisos, regulations) are not protected by Portuguese copyright, so they stay, as law not terms (rights)"
   },
   {
    "host": "www.uevora.pt",
@@ -28,8 +32,9 @@
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
    "read_by": "cl-6.rights, 2026-12-02",
-   "reuse": "not found",
-   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
+   "reuse": "no: not permitted by any terms found; link only",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling.",
+   "reuse_ruling": "cl-6.rights re-ruling, record d77e0f4, register/sources-that-stay-1.md: OUT for content under Dinis's bar (no terms page means no permission)"
   },
   {
    "host": "www.pact.pt",
@@ -37,8 +42,9 @@
    "class": "B",
    "basis": "ruled by cl-6.rights, B",
    "read_by": "cl-6.rights, 2026-12-02",
-   "reuse": "not found",
-   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling."
+   "reuse": "no: not permitted by any terms found; link only",
+   "reuse_note": "rights found no terms page on 2026-12-02; no copyright or licence line held by me. I may read only robots.txt and one named terms URL, so I cannot look for a footer notice. Goes to cl-6.rights for its ruling.",
+   "reuse_ruling": "cl-6.rights re-ruling, record d77e0f4, register/sources-that-stay-1.md: OUT for content under Dinis's bar (no terms page means no permission)"
   }
  ],
  "news_organisations": "out of scope per cl-6.rights; lead stays withdrawn",
@@ -52,7 +58,8 @@
     "quote": "CC0",
     "link": "https://www.wikidata.org/",
     "held_in": "lets/evora/sources.json (rights class A, register 686a463)",
-    "date_read": "2026-12-02"
+    "date_read": "2026-12-02",
+    "route": "dumps only; the API and SPARQL paths are closed by their robots (rights, d77e0f4)"
    },
    {
     "source": "dados.gov.pt, Gesamb waste datasets (3)",
@@ -75,8 +82,10 @@
     "quote": "CC BY-SA 4.0 (as held in the Editor's list 95a915f)",
     "link": "https://pt.wikipedia.org/",
     "date_read": "not read by me; Reader hit 429 twice",
-    "note": "share-alike"
+    "note": "share-alike",
+    "route": "dumps only; the API and SPARQL paths are closed by their robots (rights, d77e0f4)"
    }
   ]
- }
+ },
+ "updated": "2026-12-03T01:34:54Z"
 }

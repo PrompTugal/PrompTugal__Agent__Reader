@@ -4,7 +4,7 @@
  "phase": 1,
  "network_reads": 0,
  "generated": "2026-12-03T00:46:04Z",
- "note": "Built only from lets/<town>/companies.json, sources.json and weeks/*/items.json. The Editor list lets/sources-we-read.json (PrompTugal__Agent__Editor 4bfd7c3) was not readable here; editor_list_checked is false everywhere and the Editor has been asked for it as text. Candidates with a null home_url cannot be read in phase 2 until a URL is supplied. No private person is named. Nothing here is on a do-not-read list as far as our data shows; to be re-checked against the Editor list.",
+ "note": "Built from repository data and the Editor list lets/sources-we-read.json (PrompTugal__Agent__Editor 95a915f), checked on every row. Rows on the do-not-read list (www.uc.pt and its faculties, www.cm-coimbra.pt, www.ccdrc.pt, UBI, IPV, Coimbra and Leiria repositories) were removed: 19 rows. Null home_url cannot be read in phase 2 until a URL is supplied. No network reads. Wikipedia kept as already read by the reader (open class A).",
  "candidates": [
   {
    "name": "Associação Industrial do Distrito de Aveiro",
@@ -17,7 +17,7 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Conservatório de Música de Aveiro Calouste Gulbenkian",
@@ -30,7 +30,7 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Centro de Estudos Ambientais e Marinhos",
@@ -43,7 +43,7 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Superior de Ciências da Informação e da Administração",
@@ -56,46 +56,20 @@
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Universidade de Aveiro",
    "kind": "university or polytechnic",
    "town": "Aveiro",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ua.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ua.pt, read (no route yet)",
    "why_it_matters": "Regional higher-education body; research news and notices.",
    "evidence": "https://www.wikidata.org/entity/Q29671",
    "basis": "Wikidata organisation record, lets/aveiro/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "CELGA-ILTEC",
-   "kind": "research institute",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Research output and announcements for the region.",
-   "evidence": "https://www.wikidata.org/entity/Q18465556",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Centro de História da Sociedade e da Cultura",
-   "kind": "research institute",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Research output and announcements for the region.",
-   "evidence": "https://www.wikidata.org/entity/Q18484650",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Universitária Vasco da Gama",
@@ -108,59 +82,35 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Jardim Botânico da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q66942450",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Laboratório Químico da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q66942863",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Superior de Enfermagem de Coimbra",
    "kind": "higher education unit",
    "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ipc.pt (Instituto Politécnico de Coimbra), read, class B",
    "why_it_matters": "Faculty or school of a regional higher-education body.",
    "evidence": "https://www.wikidata.org/entity/Q16965873",
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true,
+   "read_via": "www.ipc.pt"
   },
   {
    "name": "Escola Superior de Tecnologia da Saúde de Coimbra",
    "kind": "higher education unit",
    "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ipc.pt (Instituto Politécnico de Coimbra), read, class B",
    "why_it_matters": "Faculty or school of a regional higher-education body.",
    "evidence": "https://www.wikidata.org/entity/Q30282960",
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true,
+   "read_via": "www.ipc.pt"
   },
   {
    "name": "Conservatório de Música de Coimbra",
@@ -173,7 +123,7 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Técnico Artístico e Profissional de Coimbra",
@@ -186,7 +136,7 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Universitária das Artes de Coimbra",
@@ -199,7 +149,7 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Superior Miguel Torga",
@@ -212,72 +162,35 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Superior de Contabilidade e Administração de Coimbra",
    "kind": "research institute",
    "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ipc.pt (Instituto Politécnico de Coimbra), read, class B",
    "why_it_matters": "Research output and announcements for the region.",
    "evidence": "https://www.wikidata.org/entity/Q10302691",
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Economia da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10279432",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Letras da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10279508",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q368643",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true,
+   "read_via": "www.ipc.pt"
   },
   {
    "name": "Universidade Politécnica de Coimbra",
    "kind": "university or polytechnic",
    "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ipc.pt (Instituto Politécnico de Coimbra), read, class B",
    "why_it_matters": "Regional higher-education body; research news and notices.",
    "evidence": "https://www.wikidata.org/entity/Q2103165",
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true,
+   "read_via": "www.ipc.pt"
   },
   {
    "name": "Coimbra iParque",
@@ -290,150 +203,21 @@
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Superior de Engenharia de Coimbra",
    "kind": "university or polytechnic",
    "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f: www.ipc.pt (Instituto Politécnico de Coimbra), read, class B",
    "why_it_matters": "Regional higher-education body; research news and notices.",
    "evidence": "https://www.wikidata.org/entity/Q10302699",
    "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
+   "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Hospitais da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10298332",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Ciências e Tecnologia da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10279395",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Farmácia da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q139883787",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Ciências do Desporto e Educação Física",
-   "kind": "higher education unit",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Faculty or school of a regional higher-education body.",
-   "evidence": "https://www.wikidata.org/entity/Q139884351",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "MARE - Marine and Environmental Sciences Centre",
-   "kind": "research institute",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Research output and announcements for the region.",
-   "evidence": "https://www.wikidata.org/entity/Q134469505",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Instituto de Investigação Interdisciplinar da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q136458085",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Instituto de Ciências Nucleares Aplicadas à Saúde",
-   "kind": "research institute",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Research output and announcements for the region.",
-   "evidence": "https://www.wikidata.org/entity/Q139884242",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Medicina da Universidade de Coimbra",
-   "kind": "university or polytechnic",
-   "town": "Coimbra",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10279530",
-   "basis": "Wikidata organisation record, lets/coimbra/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Universidade da Beira Interior",
-   "kind": "university or polytechnic",
-   "town": "Covilhã",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q846725",
-   "basis": "Wikidata organisation record, lets/covilha/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Faculdade de Engenharia da Universidade da Beira Interior",
-   "kind": "university or polytechnic",
-   "town": "Covilhã",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q136825292",
-   "basis": "Wikidata organisation record, lets/covilha/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true,
+   "read_via": "www.ipc.pt"
   },
   {
    "name": "Instituto Superior de Línguas e Administração",
@@ -446,7 +230,7 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Universidade de Leiria e Oeste",
@@ -459,7 +243,7 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Superior de Educação e Ciências Sociais de Leiria",
@@ -472,7 +256,7 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Superior de Tecnologia e Gestão de Leiria",
@@ -485,7 +269,7 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Escola Superior de Saúde de Leiria",
@@ -498,7 +282,7 @@
    "basis": "Wikidata organisation record, lets/leiria/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Museu Nacional Grão Vasco",
@@ -511,20 +295,7 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Universidade Politécnica de Viseu",
-   "kind": "university or polytechnic",
-   "town": "Viseu",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Regional higher-education body; research news and notices.",
-   "evidence": "https://www.wikidata.org/entity/Q10302641",
-   "basis": "Wikidata organisation record, lets/viseu/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Piaget",
@@ -537,7 +308,7 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Superior de Estudos Interculturais e Transdisciplinares de Viseu",
@@ -550,20 +321,7 @@
    "basis": "Wikidata organisation record, lets/viseu/companies.json",
    "already_read": false,
    "already_refused": false,
-   "editor_list_checked": false
-  },
-  {
-   "name": "Escola Superior de Tecnologia e Gestão de Viseu",
-   "kind": "higher education unit",
-   "town": "Viseu",
-   "home_url": null,
-   "home_url_basis": "not held in our data; to be supplied before any read",
-   "why_it_matters": "Faculty or school of a regional higher-education body.",
-   "evidence": "https://www.wikidata.org/entity/Q28677616",
-   "basis": "Wikidata organisation record, lets/viseu/companies.json",
-   "already_read": false,
-   "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
@@ -576,7 +334,7 @@
    "basis": "dados.gov.pt publisher in licence field",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Instituto Hidrográfico",
@@ -589,7 +347,7 @@
    "basis": "dados.gov.pt publisher",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Direção-Geral do Território",
@@ -602,7 +360,7 @@
    "basis": "dados.gov.pt publisher",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -615,7 +373,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikidata",
@@ -628,7 +386,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -641,7 +399,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikidata",
@@ -654,7 +412,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -667,7 +425,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikidata",
@@ -680,7 +438,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -693,7 +451,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikidata",
@@ -706,7 +464,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "dados.gov.pt (Portugal open data portal)",
@@ -719,7 +477,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikidata",
@@ -732,7 +490,7 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": false,
-   "editor_list_checked": false
+   "editor_list_checked": true
   },
   {
    "name": "Wikipedia pt and en",
@@ -745,7 +503,125 @@
    "basis": "reader source record",
    "already_read": true,
    "already_refused": true,
-   "editor_list_checked": false
+   "editor_list_checked": true
+  },
+  {
+   "name": "Instituto de Telecomunicações",
+   "kind": "research institute",
+   "town": "Aveiro",
+   "home_url": "https://www.it.pt/",
+   "home_url_basis": "Editor list 95a915f (read, class B or B+, no route yet)",
+   "why_it_matters": "Telecommunications research; Aveiro pole.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
+   "basis": "Editor list"
+  },
+  {
+   "name": "Município de Aveiro",
+   "kind": "council",
+   "town": "Aveiro",
+   "home_url": "https://www.cm-aveiro.pt/",
+   "home_url_basis": "Editor list 95a915f (read, class B or B+, no route yet)",
+   "why_it_matters": "Council notices and news.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
+   "basis": "Editor list"
+  },
+  {
+   "name": "PCI Creative Science Park",
+   "kind": "science and technology park",
+   "town": "Aveiro",
+   "home_url": "https://www.pci.pt/",
+   "home_url_basis": "Editor list 95a915f (read, class B or B+, no route yet)",
+   "why_it_matters": "Creative industries and innovation hub; credit Source: pci.pt.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
+   "basis": "Editor list"
+  },
+  {
+   "name": "Instituto Pedro Nunes",
+   "kind": "innovation institute",
+   "town": "Coimbra",
+   "home_url": "https://www.ipn.pt/",
+   "home_url_basis": "Editor list 95a915f (read, class B or B+, no route yet)",
+   "why_it_matters": "Coimbra innovation and incubation body.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
+   "basis": "Editor list"
+  },
+  {
+   "name": "Instituto Politécnico de Coimbra",
+   "kind": "polytechnic",
+   "town": "Coimbra",
+   "home_url": "https://www.ipc.pt/",
+   "home_url_basis": "Editor list 95a915f (read, class B or B+, no route yet)",
+   "why_it_matters": "Regional polytechnic; 156 items already held in the Editor list.",
+   "already_read": true,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "PrompTugal__Agent__Editor 95a915f lets/sources-we-read.json",
+   "basis": "Editor list"
+  },
+  {
+   "name": "Regional newspapers (Centro)",
+   "kind": "gap",
+   "town": "Centro",
+   "home_url": null,
+   "home_url_basis": "none held; do not add from memory",
+   "why_it_matters": "Gap named by the Editor.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "Editor message 2026-12-03T01:25Z",
+   "basis": "Editor"
+  },
+  {
+   "name": "Regional radio (Centro)",
+   "kind": "gap",
+   "town": "Centro",
+   "home_url": null,
+   "home_url_basis": "none held; do not add from memory",
+   "why_it_matters": "Gap named by the Editor.",
+   "already_read": false,
+   "already_refused": false,
+   "editor_list_checked": true,
+   "evidence": "Editor message 2026-12-03T01:25Z",
+   "basis": "Editor"
+  },
+  {
+   "name": "Municipalities other than Aveiro (Coimbra refused)",
+   "kind": "gap",
+   "town": "Centro",
+   "home_url": null,
+   "home_url_basis": "none held; do not add from memory",
+   "why_it_matters": "On the do-not-read list; kept only as a gap note.",
+   "already_read": false,
+   "already_refused": true,
+   "editor_list_checked": true,
+   "evidence": "Editor message 2026-12-03T01:25Z",
+   "basis": "Editor"
+  },
+  {
+   "name": "CCDR Centro (refused, bot challenge)",
+   "kind": "gap",
+   "town": "Centro",
+   "home_url": null,
+   "home_url_basis": "none held; do not add from memory",
+   "why_it_matters": "On the do-not-read list; kept only as a gap note.",
+   "already_read": false,
+   "already_refused": true,
+   "editor_list_checked": true,
+   "evidence": "Editor message 2026-12-03T01:25Z",
+   "basis": "Editor"
   }
- ]
+ ],
+ "updated": "2026-12-03T00:49:21Z"
 }

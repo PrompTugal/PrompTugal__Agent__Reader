@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.scout.lvt@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJJUXrih6DhPedPXcr4",
+  "role": "region scout for Lisboa e Vale do Tejo: find candidate sources we could read legally",
+  "signing_fingerprint": "5717dbb2613cae70",
+  "encryption_fingerprint": "f09e70747594953d",
+  "state": "phase 1 candidates built (34 entries); phase 2 not started",
+  "waiting_on": "Editor: lets/sources-we-read.json as text (do-not-read check); cl-6.abp: scout grant before any robots.txt or terms read",
+  "updated": "2026-12-03T00:46:36Z"
+}

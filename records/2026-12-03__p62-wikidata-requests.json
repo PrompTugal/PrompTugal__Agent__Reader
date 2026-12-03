@@ -1,0 +1,46 @@
+{
+ "read_under": "P62, cl-6.abp v1.7.154; cleared helper copy sha256 578f834bee3e10f0baf4559ac55305ade2ccd078d8142b67223da20e85c75d0c",
+ "stopped": "2026-12-03T03:35:50Z on the first 429; no further Wikimedia request today",
+ "requests": [
+  {
+   "url": "https://www.wikidata.org/robots.txt",
+   "purpose": "robots",
+   "at": "2026-12-03T03:32:21Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 15896,
+   "sha256": "31077e60ea72809fd71fdb414951397be2f141e1e23ea2408e69d77aefa62593",
+   "result": "P62 daily robots check"
+  },
+  {
+   "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&type=property&language=pt&search=DICOFRE&format=json",
+   "purpose": "api",
+   "at": "2026-12-03T03:33:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 738,
+   "sha256": "80d75e05e5cebe415b57519d7ac984eb65a7880ee0237e051b88e25c030a4940",
+   "result": "P62 property search DICOFRE | result: one hit, P6324 'INE ID (Portugal)' (alias DICOFRE)"
+  },
+  {
+   "url": "https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P6324=1104%7C1105%7C1106%7C1107%7C1108%7C1109%7C1110%7C1111%7C1112%7C1113%7C1114%7C1115%7C1116%7C1201%7C1202%7C1203%7C1204%7C1205%7C1206%7C1207%7C1208%7C1209%7C1210%7C1211%7C1212%7C1213%7C1214%7C1215%7C1301%7C1302%7C1303%7C1304%7C1305%7C1306%7C1307%7C1308%7C1309%7C1310%7C1311%7C1312%7C1313%7C1314%7C1315%7C1316%7C1317%7C1318%7C1401%7C1402%7C1403%7C1404&srlimit=50&format=json&maxlag=5",
+   "purpose": "api",
+   "at": "2026-12-03T03:34:13Z",
+   "status": 200,
+   "curl_error": null,
+   "bytes": 508,
+   "sha256": "eda59bd52eb951437c3e9817d9cf41c8cd6182a53bf47a93552255b320e32149",
+   "result": "P62 list=search list 4 | Retry-After 5 | HTTP 200 with API error code maxlag (query-service replica lagging about 134 s), no data"
+  },
+  {
+   "url": "https://www.wikidata.org/w/api.php?action=query&list=search&srsearch=haswbstatement:P6324=1104%7C1105%7C1106%7C1107%7C1108%7C1109%7C1110%7C1111%7C1112%7C1113%7C1114%7C1115%7C1116%7C1201%7C1202%7C1203%7C1204%7C1205%7C1206%7C1207%7C1208%7C1209%7C1210%7C1211%7C1212%7C1213%7C1214%7C1215%7C1301%7C1302%7C1303%7C1304%7C1305%7C1306%7C1307%7C1308%7C1309%7C1310%7C1311%7C1312%7C1313%7C1314%7C1315%7C1316%7C1317%7C1318%7C1401%7C1402%7C1403%7C1404&srlimit=50&format=json&maxlag=5",
+   "purpose": "api",
+   "at": "2026-12-03T03:35:50Z",
+   "status": 429,
+   "curl_error": null,
+   "bytes": 274,
+   "sha256": "4707fdb1b4caf5a5b87a296931f475a19e52e2416a309ebf057289f2148c060d",
+   "result": "P62 list=search list 4 (retry after maxlag) | Retry-After 9 | HTTP 429 'too many requests': first 429, all Wikimedia reads stopped for the day (P62 rule)"
+  }
+ ]
+}

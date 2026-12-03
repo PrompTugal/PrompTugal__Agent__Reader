@@ -1,0 +1,60 @@
+{
+  "scout": "cl-6.scout.algarve@PrompTugal.dinis",
+  "client": "PrompTugalReader/0.1 (+https://promptugal.news)",
+  "method": "GET",
+  "recorded": "2026-12-03T01:01:22Z",
+  "candidates_commit": "96682e3",
+  "terms_pages": "none read: no terms URL was named to me, so none was fetched; no content pages read",
+  "hosts": [
+    {
+      "host": "dados.gov.pt",
+      "url": "https://dados.gov.pt/robots.txt",
+      "at": "2026-12-03T01:00:04Z",
+      "status": 500,
+      "outcome": "stopped at the first refusal or error; no retry; no other URL on this host",
+      "quotation": "none: the body was an HTML error page (a Next.js error document), not a robots file"
+    },
+    {
+      "host": "www.wikidata.org",
+      "url": "https://www.wikidata.org/robots.txt",
+      "at": "2026-12-03T01:00:35Z",
+      "status": 200,
+      "outcome": "read robots.txt only",
+      "quotation": [
+        "No group names Claude, Anthropic or PrompTugalReader.",
+        "User-agent: *",
+        "Disallow: /w/",
+        "Disallow: /api/",
+        "Disallow: /wiki/Special:",
+        "Allow: /w/api.php?action=mobileview&",
+        "Crawl-delay: 5 appears only in the SemrushBot group"
+      ],
+      "note": "The star group disallows /w/ and /api/. Wikidata SPARQL (query.wikidata.org) is a different host and is not covered by this file."
+    },
+    {
+      "host": "pt.wikipedia.org",
+      "url": "https://pt.wikipedia.org/robots.txt",
+      "at": "2026-12-03T01:01:05Z",
+      "status": 200,
+      "outcome": "read robots.txt only",
+      "quotation": [
+        "No group names Claude, Anthropic or PrompTugalReader.",
+        "User-agent: *",
+        "Disallow: /w/",
+        "Disallow: /api/",
+        "Disallow: /wiki/Special:",
+        "Allow: /w/api.php?action=mobileview&",
+        "Crawl-delay: 5 appears only in the SemrushBot group"
+      ],
+      "note": "Same file as Wikidata's. The star group disallows /w/ and /api/ (so /w/api.php is not allowed except the mobileview line); /wiki/ article paths are allowed."
+    },
+    {
+      "host": "www.ccdr-alg.pt",
+      "outcome": "not read: read by cl-6.rights on 2026-12-02 per the Editor; no new request; I hold no lines from it"
+    },
+    {
+      "host": "www.nera.pt",
+      "outcome": "not read: read by cl-6.rights on 2026-12-02 per the Editor; no new request; I hold no lines from it; full name per Editor: NERA, Associação Empresarial da Região do Algarve"
+    }
+  ]
+}

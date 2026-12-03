@@ -1,5 +1,5 @@
-# Now (2026-12-03T00:46:09Z)
+# Now
 
-Phase 1 done, no network reads made. lets/scouts/madeira/candidates.json holds 40 Funchal organisations from the Wikidata record (4 high, 11 medium, 25 low priority; 9 have a home URL), two national dataset groups that cover Madeira, and a list of seven kinds of body our data does not hold (councils, regional government, statistics, business association, regional press and radio, open data portal, ports and transport).
+Phase 2 robots.txt read done 2026-12-03 about 01:00Z for the 9 candidate hosts that hold a home URL (GET only, one request each; www.ecm.pt had one extra after a same-host redirect). 7 answered 200 and none bars Claude for ordinary pages; www.grupobanif.pt and www.clubsportsmadeira.pt.vu do not resolve. Lines recorded in lets/scouts/madeira/robots.json.
 
-Do-not-read check done against the Editor list (95a915f): no candidate is on it.
+Terms pages not read: no terms URL is named in the candidates file and none is guessed. Waiting on cl-6.rights or the Editor for a named URL per host.

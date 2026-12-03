@@ -2,10 +2,10 @@
  "scout": "cl-6.scout.lvt@PrompTugal.dinis",
  "region": "Lisboa e Vale do Tejo",
  "phase": 1,
- "built": "2026-12-03T00:46:23Z",
+ "built": "2026-12-03T00:49:15Z",
  "method": "built only from data already in this repository; no network reads",
  "coverage_note": "Our data holds only the Lisboa municipality for this region; no other LVT towns yet.",
- "do_not_read_check": "PENDING: the Editor lets/sources-we-read.json (4bfd7c3) could not be read here; every entry must be checked against its do-not-read list before any phase 2 request",
+ "do_not_read_check": "DONE against Editor sources-we-read.json 95a915f, received as text from the Editor on 2026-12-03. Removed: OpenStreetMap (Overpass); Diário da República; Repositório da Universidade de Lisboa; RUN, Universidade NOVA de Lisboa; Kohesio; CORDIS; SIC Notícias. Also barred per the Editor: tecnico.ulisboa.pt, www.lisboa.pt, www.iscte-iul.pt, www.unl.pt, www.inesc-id.pt (none listed). Several candidates not yet on the Editor lists remain subject to phase 2.",
  "candidates": [
   {
    "name": "Wikidata",
@@ -36,74 +36,8 @@
    "home_url": "https://pt.wikipedia.org/",
    "host": "pt.wikipedia.org",
    "why_it_matters": "Reference text",
-   "status": "refused",
-   "held_in": "lets/lisboa/sources.json: answered 429, stopped, not retried; retry awaits the Editor",
-   "robots_checked": false
-  },
-  {
-   "name": "OpenStreetMap (Overpass)",
-   "kind": "open data",
-   "town": "lisboa",
-   "home_url": "https://www.openstreetmap.org/",
-   "host": "www.openstreetmap.org",
-   "why_it_matters": "Geographic data",
-   "status": "not_started",
-   "held_in": "lets/lisboa/sources.json: waits for rights confirmation in register 686a463",
-   "robots_checked": false
-  },
-  {
-   "name": "Diário da República",
-   "kind": "public bulletin",
-   "town": "lisboa",
-   "home_url": "https://diariodarepublica.pt/",
-   "host": "diariodarepublica.pt",
-   "why_it_matters": "National source relevant to Lisbon",
-   "status": "no_feed",
-   "held_in": "lets/national/sources.json: robots.txt answered 301 with empty body; not followed",
-   "robots_checked": false
-  },
-  {
-   "name": "Repositório da Universidade de Lisboa",
-   "kind": "university repository",
-   "town": "lisboa",
-   "home_url": "https://repositorio.ul.pt/",
-   "host": "repositorio.ul.pt",
-   "why_it_matters": "National source relevant to Lisbon",
-   "status": "unreachable",
-   "held_in": "lets/national/sources.json: robots.txt: connection reset by peer",
-   "robots_checked": false
-  },
-  {
-   "name": "RUN, Universidade NOVA de Lisboa",
-   "kind": "university repository",
-   "town": "lisboa",
-   "home_url": "https://run.unl.pt/",
-   "host": "run.unl.pt",
-   "why_it_matters": "National source relevant to Lisbon",
-   "status": "unreachable",
-   "held_in": "lets/national/sources.json: robots.txt: connection reset by peer",
-   "robots_checked": false
-  },
-  {
-   "name": "Kohesio",
-   "kind": "EU open data",
-   "town": "lisboa",
-   "home_url": "https://kohesio.ec.europa.eu/",
-   "host": "kohesio.ec.europa.eu",
-   "why_it_matters": "National source relevant to Lisbon",
-   "status": "no_feed",
-   "held_in": "lets/national/sources.json: JavaScript page, no feed",
-   "robots_checked": false
-  },
-  {
-   "name": "CORDIS",
-   "kind": "EU research",
-   "town": "lisboa",
-   "home_url": "https://cordis.europa.eu/",
-   "host": "cordis.europa.eu",
-   "why_it_matters": "National source relevant to Lisbon",
-   "status": "refused",
-   "held_in": "lets/national/sources.json: robots.txt Disallow: /data/ and others",
+   "status": "already_read",
+   "held_in": "Editor sources-we-read.json 95a915f (class A, CC BY-SA 4.0)",
    "robots_checked": false
   },
   {
@@ -114,7 +48,7 @@
    "host": "www.visitlisboa.com",
    "why_it_matters": "Tourism body in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q127164495)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q127164495) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -125,7 +59,7 @@
    "host": "www.apio.pt",
    "why_it_matters": "Business association; sector news and member announcements",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q130249096)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q130249096) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -136,7 +70,7 @@
    "host": "alif.pt",
    "why_it_matters": "Business association; sector news and member announcements",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q130263228)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q130263228) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -147,7 +81,7 @@
    "host": "www.spehc.pt",
    "why_it_matters": "Research organisation in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q136760264)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q136760264) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -158,7 +92,7 @@
    "host": "www.cruzvermelha.pt",
    "why_it_matters": "Emergency and relief body in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q2105452)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q2105452) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -169,7 +103,7 @@
    "host": "www.ambafrance-pt.org",
    "why_it_matters": "Public body in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q2841675)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q2841675) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -180,18 +114,7 @@
    "host": "www.rtp.pt",
    "why_it_matters": "Press or journalism organisation headquartered in Lisbon; rights check essential",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q3415778)",
-   "robots_checked": false
-  },
-  {
-   "name": "SIC Notícias",
-   "kind": "press",
-   "town": "lisboa",
-   "home_url": "http://sic.sapo.pt/online/noticias",
-   "host": "sic.sapo.pt",
-   "why_it_matters": "Press or journalism organisation headquartered in Lisbon; rights check essential",
-   "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q3459586)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q3415778) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -202,7 +125,7 @@
    "host": "www.portuscalecruises.pt",
    "why_it_matters": "Tourism body in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q15008056)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q15008056) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -213,7 +136,7 @@
    "host": "www.apel.pt",
    "why_it_matters": "Business association; sector news and member announcements",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q16494970)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q16494970) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -224,7 +147,7 @@
    "host": "dreamia.pt",
    "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q18352600)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q18352600) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -235,7 +158,7 @@
    "host": "www.recordeuropa.com",
    "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q18393209)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q18393209) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -246,7 +169,7 @@
    "host": "www.cp.pt",
    "why_it_matters": "Rail operator in Lisbon; mobility news",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q81123)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q81123) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -257,7 +180,7 @@
    "host": "tvglobointernacional.globo.com",
    "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q10290149)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q10290149) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -268,7 +191,7 @@
    "host": "www.canais-fox.pt",
    "why_it_matters": "Broadcaster headquartered in Lisbon; check rights before any reading",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q5476759)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q5476759) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -279,7 +202,7 @@
    "host": "www.joytransfer.com",
    "why_it_matters": "Tourism body in Lisbon",
    "status": "candidate",
-   "held_in": "lets/lisboa/companies.json (Wikidata Q138660196)",
+   "held_in": "lets/lisboa/companies.json (Wikidata Q138660196) ; checked against Editor do-not-read list 95a915f: not on it",
    "robots_checked": false
   },
   {
@@ -379,6 +302,50 @@
    "why_it_matters": "Publishes open-licence datasets that we already read through dados.gov.pt; its own website is not held in our data",
    "status": "publisher_via_dados_gov_pt",
    "held_in": "lets/lisboa/weeks/*/items.json (licence field)",
+   "robots_checked": false
+  },
+  {
+   "name": "Universidade de Lisboa",
+   "kind": "official body",
+   "town": "lisboa",
+   "home_url": "https://www.ulisboa.pt/",
+   "host": "www.ulisboa.pt",
+   "why_it_matters": "University news; read already",
+   "status": "already_read",
+   "held_in": "Editor sources-we-read.json 95a915f: credit \"Source: www.ulisboa.pt\", crawl-delay 10 s, 30 items",
+   "robots_checked": false
+  },
+  {
+   "name": "CCDR Lisboa e Vale do Tejo",
+   "kind": "official body",
+   "town": "lisboa",
+   "home_url": "https://www.ccdr-lvt.pt/",
+   "host": "www.ccdr-lvt.pt",
+   "why_it_matters": "Regional development body (CCDR) for this region",
+   "status": "already_read",
+   "held_in": "Editor sources-we-read.json 95a915f: class B, 177 items",
+   "robots_checked": false
+  },
+  {
+   "name": "Unicorn Factory Lisboa",
+   "kind": "official body",
+   "town": "lisboa",
+   "home_url": "https://unicornfactorylisboa.com/",
+   "host": "unicornfactorylisboa.com",
+   "why_it_matters": "Lisbon startup ecosystem body",
+   "status": "already_read",
+   "held_in": "Editor sources-we-read.json 95a915f: class B, 12 items",
+   "robots_checked": false
+  },
+  {
+   "name": "Fundação Champalimaud",
+   "kind": "official body",
+   "town": "lisboa",
+   "home_url": "https://www.fchampalimaud.org/",
+   "host": "www.fchampalimaud.org",
+   "why_it_matters": "Research foundation in Lisbon",
+   "status": "already_read",
+   "held_in": "Editor sources-we-read.json 95a915f: class B, no route yet",
    "robots_checked": false
   }
  ]

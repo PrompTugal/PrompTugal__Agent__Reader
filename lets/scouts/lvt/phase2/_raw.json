@@ -1,0 +1,90 @@
+[
+ {
+  "name": "Turismo de Lisboa",
+  "host": "www.visitlisboa.com",
+  "url": "https://www.visitlisboa.com/robots.txt",
+  "at": "2026-12-03T01:00:11Z",
+  "result": "200||text/plain|98",
+  "error": ""
+ },
+ {
+  "name": "Associação Portuguesa da Indústria de Ourivesaria",
+  "host": "www.apio.pt",
+  "url": "https://www.apio.pt/robots.txt",
+  "at": "2026-12-03T01:00:12Z",
+  "result": "404||text/html; charset=UTF-8|80644",
+  "error": ""
+ },
+ {
+  "name": "Associação Livre dos Industriais pelo Frio",
+  "host": "alif.pt",
+  "url": "https://alif.pt/robots.txt",
+  "at": "2026-12-03T01:00:13Z",
+  "result": "200||text/plain; charset=utf-8|108",
+  "error": ""
+ },
+ {
+  "name": "Sociedade Portuguesa de Estudos da História da Construção",
+  "host": "www.spehc.pt",
+  "url": "https://www.spehc.pt/robots.txt",
+  "at": "2026-12-03T01:00:17Z",
+  "result": "404||text/html|103",
+  "error": ""
+ },
+ {
+  "name": "Cruz Vermelha Portuguesa",
+  "host": "www.cruzvermelha.pt",
+  "url": "https://www.cruzvermelha.pt/robots.txt",
+  "at": "2026-12-03T01:00:18Z",
+  "result": "200||text/plain; charset=utf-8|204",
+  "error": ""
+ },
+ {
+  "name": "Embaixada da França em Lisboa",
+  "host": "www.ambafrance-pt.org",
+  "url": "http://www.ambafrance-pt.org/robots.txt",
+  "at": "2026-12-03T01:00:21Z",
+  "result": "000|||0",
+  "error": "curl: (6) Could not resolve host: www.ambafrance-pt.org"
+ },
+ {
+  "name": "Portuscale Cruises",
+  "host": "www.portuscalecruises.pt",
+  "url": "http://www.portuscalecruises.pt/robots.txt",
+  "at": "2026-12-03T01:00:21Z",
+  "result": "503||text/plain|114",
+  "error": ""
+ },
+ {
+  "name": "Associação Portuguesa de Editores e Livreiros",
+  "host": "www.apel.pt",
+  "url": "http://www.apel.pt/robots.txt",
+  "at": "2026-12-03T01:00:37Z",
+  "result": "301|https://www.apel.pt/robots.txt|text/html; charset=iso-8859-1|278",
+  "error": ""
+ },
+ {
+  "name": "Dreamia",
+  "host": "dreamia.pt",
+  "url": "http://dreamia.pt/robots.txt",
+  "at": "2026-12-03T01:00:38Z",
+  "result": "301|https://dreamia.pt/robots.txt|text/html|162",
+  "error": ""
+ },
+ {
+  "name": "Comboios de Portugal",
+  "host": "www.cp.pt",
+  "url": "https://www.cp.pt/robots.txt",
+  "at": "2026-12-03T01:00:39Z",
+  "result": "200||text/plain|109",
+  "error": ""
+ },
+ {
+  "name": "Vip on Wheels, Luxury Tours & Transports",
+  "host": "www.joytransfer.com",
+  "url": "https://www.joytransfer.com/robots.txt",
+  "at": "2026-12-03T01:00:39Z",
+  "result": "200||text/plain;charset=UTF-8|109",
+  "error": ""
+ }
+]

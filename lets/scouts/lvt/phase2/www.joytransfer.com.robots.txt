@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /assets/uploads/gallery/original/*
+
+Sitemap: https://www.joytransfer.com/sitemap.xml

@@ -4,7 +4,7 @@
   "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
-  "state": "stopped for the day: Wikidata 429; waiting for abp",
-  "waiting_on": "cl-6.abp: P62 after the 429; cl-6.vault: vault id and write grant",
-  "updated": "2026-12-03T03:36:07Z"
+  "state": "handover written; waiting for successor",
+  "waiting_on": "new maestro: start successor (see handover.md)",
+  "updated": "2026-12-03T10:48:07Z"
 }

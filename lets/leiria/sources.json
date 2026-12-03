@@ -50,8 +50,8 @@
    "type": "open_data",
    "home": "https://pt.wikipedia.org/",
    "host": "pt.wikipedia.org / en.wikipedia.org",
-   "status": "refused",
-   "reason": "1 responses read, 1 answered 429 (too many requests); stopped, not retried",
+   "status": "blocked",
+   "reason": "held: answers kept are pending, not used; pt.wikipedia.org robots.txt disallows /w/ for *, and the API is at /w/api.php; awaiting cl-6.rights' ruling; earlier HTTP 429s also recorded",
    "method": "api",
    "feeds": [],
    "sitemaps": [],
@@ -64,7 +64,7 @@
    "terms": "rights class A, register 686a463 (CC BY-SA 4.0 with title, link and change note)",
    "items_2026": 0,
    "probed_at": "2026-12-02T12:56:55Z",
-   "counted_as": "refused_us"
+   "counted_as": "no_route"
   },
   {
    "name": "OpenStreetMap (Overpass)",

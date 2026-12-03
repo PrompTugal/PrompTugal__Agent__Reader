@@ -188,5 +188,6 @@
    "extract": "A Faculdade de Media Artes e Design (FMAD) da Universidade Técnica do Porto, anteriormente conhecida como Escola Superior de Media Artes e Design (ESMAD), é uma instituição de ensino superior pública portuguesa especializada em cinema, produção audiovisual, design, fotografia, multimédia, jogos digitais e desenvolvimento web. A faculdade está localizada no Campus 2, situado na fronteira entre os municípios da Póvoa de Varzim e de Vila do Conde.",
    "scope": "introduction"
   }
- ]
+ ],
+ "status": "pending, not used: held by the Editor pending cl-6.rights' ruling on whether the documented API (/w/api.php) is inside pt.wikipedia.org's robots.txt rule (Disallow: /w/ for *)"
 }

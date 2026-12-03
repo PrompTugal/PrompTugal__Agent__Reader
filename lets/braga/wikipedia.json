@@ -56,5 +56,6 @@
    "extract": "The Colégio Dom Diogo de Sousa is a Catholic school located in São Vicente, Braga, Portugal.",
    "scope": "introduction"
   }
- ]
+ ],
+ "status": "pending, not used: held by the Editor pending cl-6.rights' ruling on whether the documented API (/w/api.php) is inside pt.wikipedia.org's robots.txt rule (Disallow: /w/ for *)"
 }

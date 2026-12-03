@@ -4,7 +4,7 @@
   "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
-  "state": "idle: run 1 filed; archive until the Wikipedia retry is released",
-  "waiting_on": "Editor: About contact line live, then one Wikipedia retry",
-  "updated": "2026-12-03T00:40:47Z"
+  "state": "idle: run 1 filed; Wikipedia on hold pending cl-6.rights",
+  "waiting_on": "cl-6.rights ruling on Wikipedia API vs robots.txt",
+  "updated": "2026-12-03T01:02:29Z"
 }

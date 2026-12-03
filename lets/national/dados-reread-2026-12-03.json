@@ -1,0 +1,596 @@
+{
+ "read_under": "P49 (cl-6.abp policy v1.7.135), cl-6.rights 6a3a19b; Dinis approval in session 2026-12-03",
+ "count": 17,
+ "records": [
+  {
+   "id": "61044516078190824c49105a",
+   "slug": "universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "title": "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "publisher": "Arquivo.pt - pesquise páginas do passado",
+   "licence": "CC BY",
+   "last_modified": "2026-09-11",
+   "read_at": "2026-12-03T03:08:02Z",
+   "sha256": "87413d66bb930da478bc96bf50798ac95154bf1644991630d61ed81173365ae9",
+   "size_bytes": 15901,
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 240326,
+     "mime": "application/pdf",
+     "url": "https://dados.gov.pt/s/resources/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260828-164724-476fd62d/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo.pt-ensino-universitario-e-politecnico-2026.pdf"
+    },
+    {
+     "format": "csv",
+     "filesize": 90491,
+     "mime": "text/csv",
+     "url": "https://dados.gov.pt/s/resources/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260828-164431-66bb9501/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo.pt-ensino-universitario-e-politecnico-2026.csv"
+    },
+    {
+     "format": "pdf",
+     "filesize": 149175,
+     "mime": "application/pdf",
+     "url": "https://dados.gov.pt/s/resources/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260805-123055-d235cd57/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo.pt-universidades-e-de-institutos-politecnicos-2020.pdf"
+    },
+    {
+     "format": "ods",
+     "filesize": 39930,
+     "mime": "application/octet-stream",
+     "url": "https://dados.gov.pt/s/resources/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260828-164315-7568d770/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo.pt.ods"
+    },
+    {
+     "format": "csv",
+     "filesize": 32911,
+     "mime": "text/csv",
+     "url": "https://dados.gov.pt/s/resources/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260805-123031-44072672/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo.pt-universidades-e-de-institutos-politecnicos-2020.csv"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "65395279e9beadc6985cc137",
+   "slug": "dashboard-challenge-resultados",
+   "title": "Dashboard Challenge - Resultados",
+   "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
+   "publisher": "Município de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2026-11-30",
+   "read_at": "2026-12-03T03:08:04Z",
+   "sha256": "53d2fdb10d241c5744e4b5df14e35fe138a234daf36a2922116efff79a2e87a7",
+   "size_bytes": 8039,
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null,
+     "url": "https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/c3b49465-8e63-4d45-8629-5e51857ff5fd/download/1-explorar-a-mobilidade-em-lisboa.pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null,
+     "url": "https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/42ef4178-7649-4f47-8d3e-e815d5c9121b/download/3-habitacaoemlisboamiguelpiresdashboardchallenge2023-1.pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null,
+     "url": "https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/b576c939-11bf-4c4b-8a3a-435e942081f9/download/2-relatoriociclisboa.pdf"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6b008f53fa48b346337ae695",
+   "slug": "sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "title": "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+   "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "publisher": "Âncora",
+   "licence": "CC BY",
+   "last_modified": "2026-11-30",
+   "read_at": "2026-12-03T03:08:07Z",
+   "sha256": "7bea63f499c35bdfb2dbbd09edd82e6963142979b4f0a72b120a00183a171a4f",
+   "size_bytes": 11891,
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv",
+     "url": "https://sonar.ancora.pt/terminologia/dados.csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv",
+     "url": "https://sonar.ancora.pt/visao-2045/dados.csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv",
+     "url": "https://sonar.ancora.pt/necessidade/dados-dicionario.csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv",
+     "url": "https://sonar.ancora.pt/necessidade/dados.csv"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6964dc9a8573d692792bfe65",
+   "slug": "rede-ciclavel-2",
+   "title": "Rede Ciclável",
+   "url": "https://dados.gov.pt/datasets/rede-ciclavel-2",
+   "publisher": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+   "licence": "CC BY",
+   "last_modified": "2026-11-23",
+   "read_at": "2026-12-03T03:08:10Z",
+   "sha256": "a62c88cd26593ff7c9e9ead1a10ab575d3130cc20bf6876b87626d12019ff4a9",
+   "size_bytes": 12844,
+   "resources": [
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/static/metadados/rede_ciclavel_existente_aml.jsonld"
+    },
+    {
+     "format": "SCHEMA+JSON",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_arte_rede_ciclavel/schema?f=json"
+    },
+    {
+     "format": "GeoJSON",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_arte_rede_ciclavel/items?f=json"
+    },
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_arte_rede_ciclavel/items?f=jsonld"
+    },
+    {
+     "format": "CSV; CHARSET=UTF-8",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_arte_rede_ciclavel/items?f=csv"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6964dc9a8573d692792bfe67",
+   "slug": "paragens-carris-metropolitana",
+   "title": "Paragens Carris Metropolitana",
+   "url": "https://dados.gov.pt/datasets/paragens-carris-metropolitana",
+   "publisher": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+   "licence": "CC BY",
+   "last_modified": "2026-11-23",
+   "read_at": "2026-12-03T03:08:13Z",
+   "sha256": "27323d534118f6a2aad1faf612580a25bde2f9bd04c47d72347023713bb31a29",
+   "size_bytes": 12208,
+   "resources": [
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/static/metadados/paragens_carris_metropolitana.jsonld"
+    },
+    {
+     "format": "SCHEMA+JSON",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_paragens_cm/schema?f=json"
+    },
+    {
+     "format": "GeoJSON",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_paragens_cm/items?f=json"
+    },
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_paragens_cm/items?f=jsonld"
+    },
+    {
+     "format": "CSV; CHARSET=UTF-8",
+     "filesize": null,
+     "mime": null,
+     "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_paragens_cm/items?f=csv"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6a698fe3b345214dd62fcd6c",
+   "slug": "cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+   "title": "Cobertura Aérea LiDAR da ilha de São Miguel com 15pt/m2 - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-08-04",
+   "read_at": "2026-12-03T03:08:15Z",
+   "sha256": "93c2c2da8d4205fb35d54521aa21ae4463186c68c4b30a2a4e7f04514d55b1b5",
+   "size_bytes": 5884,
+   "resources": [
+    {
+     "format": "remote",
+     "filesize": null,
+     "mime": null,
+     "url": "https://cdd.dgterritorio.gov.pt/dgt-fe/mapa?collection=LAZ"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6a698fe4b345214dd62fcd70",
+   "slug": "cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "title": "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-10-29",
+   "read_at": "2026-12-03T03:08:18Z",
+   "sha256": "09e2f5029a9424e8e2f2c3321798efb407073af70b0c01bd242d664cefbb8821",
+   "size_bytes": 4491,
+   "resources": [],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "67807499a5481dc604590065",
+   "slug": "modelo-batimetrico-ponta-delgada",
+   "title": "Modelo Batimétrico - Ponta Delgada",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-11-16",
+   "read_at": "2026-12-03T03:08:21Z",
+   "sha256": "8254ce7d30dd70cd84a932b5f6c8a9f9034bda3a79e13a87025708bb870d8260",
+   "size_bytes": 7158,
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null,
+     "url": "https://webgeo1.hidrografico.pt/geoserver/mbat25m/wms?service=WMS&version=1.3.0&request=GetCapabilities"
+    },
+    {
+     "format": "wcs",
+     "filesize": null,
+     "mime": null,
+     "url": "https://webgeo1.hidrografico.pt/geoserver/mbat25m/wcs?service=WCS&version=2.0.0&request=GetCapabilities"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6af7459426256a8f1531a673",
+   "slug": "plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "title": "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-11-11",
+   "read_at": "2026-12-03T03:08:23Z",
+   "sha256": "12baf93cb6ff6e53976578ab174dbfb381d2732c8686a73952b9b97a45ae8554",
+   "size_bytes": 8462,
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null,
+     "url": "https://visualizador-idea.ambiente.azores.gov.pt/postgresql/idea/public/pooc_smg/cgi-bin/qgis_mapserv.fcgi?request=GetCapabilities&service=WMS&version=1.3.0"
+    },
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null,
+     "url": "https://visualizador-idea.ambiente.azores.gov.pt/postgresql/idea/public/pooc_smg/cgi-bin/qgis_mapserv.fcgi?request=GetCapabilities&service=WFS&version=1.0.0"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "653b211fb8a40d00b41529cf",
+   "slug": "area-dos-portos-regiao-autonoma-dos-acores-raa",
+   "title": "Área dos Portos - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-10-29",
+   "read_at": "2026-12-03T03:08:26Z",
+   "sha256": "e078f15dbc457f2197493fef2912f535542f24f98afe74fdd42ee874f4eccfb0",
+   "size_bytes": 6240,
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null,
+     "url": "https://multimedia-idea.ambiente.azores.gov.pt/DadosAbertos/AreaPortos.zip"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6adb4a8177dde1e9054a95ed",
+   "slug": "smtuc-siri",
+   "title": "SMTUC SIRI",
+   "url": "https://dados.gov.pt/datasets/smtuc-siri",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-11-02",
+   "read_at": "2026-12-03T03:08:29Z",
+   "sha256": "8248eb5fdf42de2d0f40bba927228c239b17b0009600ded0d03598657e4d8859",
+   "size_bytes": 9978,
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 6854,
+     "mime": "application/zip",
+     "url": "https://dados.gov.pt/s/resources/smtuc-siri/20261102-173420-fc30e359/smtuc-siri-vm.zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/smtuc/realtime/siri/et/download"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/smtuc/realtime/siri/vm/download"
+    },
+    {
+     "format": "zip",
+     "filesize": 65636,
+     "mime": "application/zip",
+     "url": "https://dados.gov.pt/s/resources/smtuc-siri/20261102-174041-c233f05f/smtuc-siri-et.zip"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6a67a2653337769f9952d561",
+   "slug": "metro-mondego-netex",
+   "title": "METRO MONDEGO NETEX",
+   "url": "https://dados.gov.pt/datasets/metro-mondego-netex",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "read_at": "2026-12-03T03:08:31Z",
+   "sha256": "426b0947fdc9f497a89bfbe9f7f7c416aa13997361841a900c1aa3926bc6eac1",
+   "size_bytes": 12913,
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 789948,
+     "mime": "application/zip",
+     "url": "https://dados.gov.pt/s/resources/metro-mondego-netex/20261024-200518-b5d28613/metro-mondego-netex.zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/metro-mondego/distributions/netex/download"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/metro-mondego/distributions"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/metro-mondego/metadata"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/metro-mondego"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6a67a7c5ed8808d9838f6d7e",
+   "slug": "sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "title": "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+   "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "read_at": "2026-12-03T03:08:34Z",
+   "sha256": "3d207d7343240e4489c3dd20b9d673518f26b49dbc0fe1ef89b64cfc0ad77d81",
+   "size_bytes": 11771,
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 6882736,
+     "mime": "application/zip",
+     "url": "https://dados.gov.pt/s/resources/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex/20261024-200459-beef2df7/sit-netex.zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/sit/distributions/netex/download"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/sit/distributions"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/sit/metadata"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://api.planner.agit.pt/v1/datasets/sit"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6abe87adf25c54149efb608e",
+   "slug": "gestao-de-residuos-niveis-de-enchimento",
+   "title": "Gestão de resíduos - Níveis de enchimento",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
+   "publisher": "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+   "licence": "CC BY",
+   "last_modified": "2026-10-28",
+   "read_at": "2026-12-03T03:08:37Z",
+   "sha256": "4de8f846f2d59701fbd842ab93caa85a61a46cb78bc7dcfa78fe99a6732b9331",
+   "size_bytes": 7566,
+   "resources": [
+    {
+     "format": null,
+     "filesize": 0,
+     "mime": null,
+     "url": "https://gesamb.360waste.pt/manager/externalws/ama/Collectwaste/metadata"
+    },
+    {
+     "format": "pdf",
+     "filesize": 161410,
+     "mime": "application/pdf",
+     "url": "https://dados.gov.pt/s/resources/gestao-de-residuos-niveis-de-enchimento/20261002-150227-5781f533/manual-tecnico-ama-opendatagesamb.pdf"
+    },
+    {
+     "format": "json",
+     "filesize": 0,
+     "mime": null,
+     "url": "https://gesamb.360waste.pt/manager/externalws/ama/Containerfillinglevels [query removed]"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "68f8b4fb3931d355f20592f3",
+   "slug": "gestao-de-residuos-contentores-e-ecopontos",
+   "title": "Gestão de resíduos - contentores e ecopontos",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
+   "publisher": "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+   "licence": "CC BY",
+   "last_modified": "2026-10-28",
+   "read_at": "2026-12-03T03:08:39Z",
+   "sha256": "a9d8e77580b3e6aa1e91b70291589235d4c238b5ea22fb88778466ebc9f0b5fa",
+   "size_bytes": 7855,
+   "resources": [
+    {
+     "format": null,
+     "filesize": 0,
+     "mime": null,
+     "url": "https://gesamb.360waste.pt/manager/externalws/ama/Collectwaste/metadata"
+    },
+    {
+     "format": "pdf",
+     "filesize": 161410,
+     "mime": "application/pdf",
+     "url": "https://dados.gov.pt/s/resources/gestao-de-residuos-contentores-e-ecopontos/20261002-150403-72e2bf5e/manual-tecnico-ama-opendatagesamb.pdf"
+    },
+    {
+     "format": "json",
+     "filesize": 0,
+     "mime": null,
+     "url": "https://gesamb.360waste.pt/manager/externalws/ama/Collectwaste [query removed]"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "6abe5aa35f7a9a80ba51598f",
+   "slug": "processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "title": "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+   "url": "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "publisher": "Flat In Portugal",
+   "licence": "CC BY",
+   "last_modified": "2026-10-01",
+   "read_at": "2026-12-03T03:08:42Z",
+   "sha256": "4661a1d601e54ab7cd9f2e37088ded9440f989e8392621d08f329837ebc0f165",
+   "size_bytes": 13466,
+   "resources": [
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://flatin.pt/pt/barometro-construcao/"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://flatin.pt/pt/barometro-construcao/metodologia/"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://flatin.pt/api/v1/barometer/series"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://flatin.pt/api/v1/barometer/series.csv?granularity=year"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null,
+     "url": "https://flatin.pt/api/v1/barometer/series.csv"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  },
+  {
+   "id": "67a5e99aa29548c4521cd61a",
+   "slug": "urban-platform-weather-observed",
+   "title": "Registos de meteorologia (rede sensores da Porto Digital)",
+   "url": "https://dados.gov.pt/datasets/urban-platform-weather-observed",
+   "publisher": "Porto Digital",
+   "licence": "CC0",
+   "last_modified": "2026-02-27",
+   "read_at": "2026-12-03T03:08:45Z",
+   "sha256": "bf38aed415937379e6f0229e49832a7ee5a8b30d81c30f4115cd04fa2ff23e03",
+   "size_bytes": 8552,
+   "resources": [
+    {
+     "format": "ngsi",
+     "filesize": null,
+     "mime": null,
+     "url": "https://broker.fiware.urbanplatform.portodigital.pt/v2/entities?type=WeatherObserved"
+    },
+    {
+     "format": "ngsi",
+     "filesize": null,
+     "mime": null,
+     "url": "https://broker.fiware.urbanplatform.portodigital.pt/v2/entities?id=urn:ngsi-ld:WeatherObserved:porto:weather:ubiwhere:5b87a6eb0dde591949bb8b5e"
+    },
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null,
+     "url": "https://opendata.porto.digital/dataset/2a267aaf-ec1e-47b7-a175-08e26609b8d9/resource/22ea451a-a50e-4424-a654-fff4e1b6688f/download/urban-platform-weather-observed-2024.xlsx"
+    }
+   ],
+   "changed_since_2026-12-02": null
+  }
+ ]
+}

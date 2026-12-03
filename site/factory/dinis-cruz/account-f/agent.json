@@ -4,7 +4,7 @@
   "role": "reader: batch-2 first full pass from reusable (class A) sources, writing lets/<town>/ week folders in the Editor's SCHEMA v0.1",
   "signing_fingerprint": "8911b06983484c44",
   "encryption_fingerprint": "e4c5e9b4447d329d",
-  "state": "blocked: permission check refused the dados.gov.pt re-read batch",
-  "waiting_on": "Dinis or cl-6.maestro: approve the dados.gov.pt re-read (17 records, 1 search) or say how to proceed",
-  "updated": "2026-12-03T02:59:37Z"
+  "state": "idle: 17 dados.gov.pt records re-read; waiting for vault and Wikimedia grants",
+  "waiting_on": "cl-6.vault vault id; cl-6.abp vault paths and revised P62",
+  "updated": "2026-12-03T03:09:04Z"
 }

@@ -29,12 +29,6 @@
       "host": "pt.wikipedia.org / en.wikipedia.org",
       "status": "usable_feed",
       "terms": "rights class A, register 686a463 (CC BY-SA 4.0 with title, link and change note)"
-    },
-    {
-      "name": "OpenStreetMap (Overpass)",
-      "host": "overpass-api.de",
-      "status": "no_feed",
-      "terms": "not yet confirmed"
     }
   ],
   "do_not_read_check": "done 2026-12-03 against lets/sources-we-read.json at PrompTugal__Agent__Editor 95a915f (text from the Editor): no candidate host is on the do-not-read list. The UMa repository (digituma.uma.pt) is do not read (robots bars Claude) and is not a candidate.",
@@ -631,7 +625,8 @@
     ]
   },
   "do_not_read_noted": [
-    "digituma.uma.pt (UMa repository, robots bars Claude)"
+    "digituma.uma.pt (UMa repository, robots bars Claude)",
+    "overpass-api.de (OpenStreetMap Overpass; on the Editor's do-not-read list, not cleared)"
   ],
   "stories_using_area": [
     "s08 (Funchal's research map)",

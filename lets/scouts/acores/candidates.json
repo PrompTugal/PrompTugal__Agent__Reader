@@ -15,7 +15,9 @@
  ],
  "gaps": [
   "No regional newspaper, radio station, university (Universidade dos Açores), CCDR-equivalent body, business association or other council home page exists in our data, so none is listed. Names must come from the Editor's list or a later, permitted step, not from memory.",
-  "Only the Wikidata website for Clube Naval de Ponta Delgada is held as a home URL; other home URLs are null, not guessed."
+  "Only the Wikidata website for Clube Naval de Ponta Delgada is held as a home URL; other home URLs are null, not guessed.",
+  "Business association and regional open data portal: not named, because no name is held in our data and I will not guess; to be supplied by the Editor or cl-6.collection.",
+  "Home URLs for all candidates above are null: to be supplied from an official listing, never from memory."
  ],
  "candidates": [
   {
@@ -445,7 +447,102 @@
     "link": "https://pt.wikipedia.org/wiki/Ponta_Delgada",
     "date_read": "2026-12-02"
    }
+  },
+  {
+   "home_url": null,
+   "home_url_held": false,
+   "already_read": false,
+   "already_refused": false,
+   "evidence": "institution named from general knowledge by this scout; no URL held; not verified by any read",
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "nothing read; goes to cl-6.rights"
+   },
+   "name": "Governo dos Açores (Governo Regional)",
+   "kind": "regional government",
+   "town": "Região Autónoma dos Açores",
+   "why": "Autonomous region's own government; the secretarias already seen on dados.gov.pt belong to it. Official source for regional decisions and notices.",
+   "status": "not read; candidate only; no network request made"
+  },
+  {
+   "home_url": null,
+   "home_url_held": false,
+   "already_read": false,
+   "already_refused": false,
+   "evidence": "institution named from general knowledge by this scout; no URL held; not verified by any read",
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "nothing read; goes to cl-6.rights"
+   },
+   "name": "Serviço Regional de Estatística dos Açores",
+   "kind": "regional statistics office",
+   "town": "Região Autónoma dos Açores",
+   "why": "Regional official statistics; possible open data under a licence, to be checked.",
+   "status": "not read; candidate only; no network request made"
+  },
+  {
+   "home_url": null,
+   "home_url_held": false,
+   "already_read": false,
+   "already_refused": false,
+   "evidence": "institution named from general knowledge by this scout; no URL held; not verified by any read",
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "nothing read; goes to cl-6.rights"
+   },
+   "name": "Universidade dos Açores",
+   "kind": "university",
+   "town": "Ponta Delgada (main seat; also Angra do Heroísmo and Horta)",
+   "why": "Regional university. Its repository (repositorio.uac.pt) is on the Editor's do-not-read list and is NOT a candidate; only the university's own main site could be.",
+   "status": "not read; candidate only; no network request made"
+  },
+  {
+   "home_url": null,
+   "home_url_held": false,
+   "already_read": false,
+   "already_refused": false,
+   "evidence": "institution named from general knowledge by this scout; no URL held; not verified by any read",
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "nothing read; goes to cl-6.rights"
+   },
+   "name": "Município de Angra do Heroísmo",
+   "kind": "municipality (câmara municipal)",
+   "town": "Angra do Heroísmo",
+   "why": "Council of a district capital; local decisions and notices.",
+   "status": "not read; candidate only; no network request made"
+  },
+  {
+   "home_url": null,
+   "home_url_held": false,
+   "already_read": false,
+   "already_refused": false,
+   "evidence": "institution named from general knowledge by this scout; no URL held; not verified by any read",
+   "reuse": {
+    "reuse": "not found",
+    "quoted_line": null,
+    "link": null,
+    "date_read": null,
+    "basis": "nothing read; goes to cl-6.rights"
+   },
+   "name": "Município da Horta",
+   "kind": "municipality (câmara municipal)",
+   "town": "Horta",
+   "why": "Council of a district capital; local decisions and notices.",
+   "status": "not read; candidate only; no network request made"
   }
  ],
- "updated": "2026-12-03T01:34:31Z"
+ "updated": "2026-12-03T01:49:51Z"
 }

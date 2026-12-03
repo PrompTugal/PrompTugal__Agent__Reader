@@ -1,0 +1,594 @@
+{
+ "scout": "cl-6.scout.lvt.2@PrompTugal.dinis",
+ "region": "Lisboa e Vale do Tejo (second half: Setúbal and Santarém)",
+ "phase": 1,
+ "network_reads": 0,
+ "generated": "2026-12-03T02:19:41Z",
+ "coverage": {
+  "municipalities": 34,
+  "setubal": 13,
+  "santarem": 21,
+  "with_official_url": 0
+ },
+ "url_rule": "home_url only from Wikidata P856 or dados.gov.pt publisher records (via cl-6.reader P49); none held yet, so all null",
+ "do_not_read_check": "DONE 3 Dec against the Editor's lists (received as text from cl-6.editor, 02:23Z, from lets/sources-we-read.json). No host in this file is on either list, because no row holds a URL yet. Already read by the Editor and not to be scouted again: www.ccdr-lvt.pt among others (reuse: facts only). Do not read: lisboa.pt and the other hosts the Editor named, all news organisations, universities and repositories on its list. Rules kept: robots.txt first, obey the * group and any group naming ClaudeBot, Claude-User, Claude-Web or anthropic-ai; reset, 403, challenge, block or a 500 on robots.txt is a refusal; record the terms URL for cl-6.rights; no private person named.",
+ "reuse_terms_note": "reuse = not found for every row; no terms page read",
+ "municipalities": [
+  {
+   "municipality": "Alcácer do Sal",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alcácer do Sal",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Alcochete",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alcochete",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Almada",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Almada",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Barreiro",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Barreiro",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Grândola",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Grândola",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Moita",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Moita",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Montijo",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Montijo",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Palmela",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Palmela",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Santiago do Cacém",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Santiago do Cacém",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Seixal",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Seixal",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Sesimbra",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Sesimbra",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Setúbal",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Setúbal",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    },
+    {
+     "name": "Instituto Politécnico de Setúbal",
+     "kind": "polytechnic",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed",
+     "name_note": "body name from the scout's general knowledge, existence to be confirmed against Wikidata"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Sines",
+   "district": "Setúbal",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Sines",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Abrantes",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Abrantes",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Alcanena",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alcanena",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Almeirim",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Almeirim",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Alpiarça",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Alpiarça",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Benavente",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Benavente",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Cartaxo",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Cartaxo",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Chamusca",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Chamusca",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Constância",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Constância",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Coruche",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Coruche",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Entroncamento",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Entroncamento",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Ferreira do Zêzere",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Ferreira do Zêzere",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Golegã",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Golegã",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Mação",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Mação",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Ourém",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Ourém",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Rio Maior",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Rio Maior",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Salvaterra de Magos",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Salvaterra de Magos",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Santarém",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Santarém",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    },
+    {
+     "name": "Instituto Politécnico de Santarém",
+     "kind": "polytechnic",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed",
+     "name_note": "body name from the scout's general knowledge, existence to be confirmed against Wikidata"
+    },
+    {
+     "name": "NERSANT - Associação Empresarial da Região de Santarém",
+     "kind": "business_association",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed",
+     "name_note": "body name from the scout's general knowledge, existence to be confirmed against Wikidata"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Sardoal",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Sardoal",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Tomar",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Tomar",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    },
+    {
+     "name": "Instituto Politécnico de Tomar",
+     "kind": "polytechnic",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed",
+     "name_note": "body name from the scout's general knowledge, existence to be confirmed against Wikidata"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Torres Novas",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Torres Novas",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  },
+  {
+   "municipality": "Vila Nova da Barquinha",
+   "district": "Santarém",
+   "candidates": [
+    {
+     "name": "Câmara Municipal de Vila Nova da Barquinha",
+     "kind": "council",
+     "home_url": null,
+     "home_url_source": null,
+     "status": "url_needed"
+    }
+   ],
+   "found": false,
+   "reuse": "not found",
+   "note": "no official URL held in our CC0 or official data yet; none added from memory"
+  }
+ ]
+}

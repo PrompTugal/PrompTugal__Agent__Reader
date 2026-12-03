@@ -1,0 +1,8 @@
+{
+ "name": "cl-6.scout.lvt.2@PrompTugal.dinis",
+ "session": "https://claude.ai/code/session_016CrbJN7h5bjajoocMNmoaH",
+ "role": "region scout for Lisboa e Vale do Tejo, second half: districts Setúbal and Santarém",
+ "state": "candidates.json built (34 municipalities, 0 URLs); keys made, not pushed",
+ "waiting_on": "cl-6.abp: role active; Wikidata/dados.gov.pt URLs; cl-6.collection lists",
+ "updated": "2026-12-03T02:19:41Z"
+}

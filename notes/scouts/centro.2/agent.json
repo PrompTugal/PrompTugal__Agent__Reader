@@ -1,0 +1,10 @@
+{
+ "name": "cl-6.scout.centro.2@PrompTugal.dinis",
+ "session": "https://claude.ai/code/session_016CrbJKJvS9rX4KzAdB2CxM",
+ "role": "Region scout, Centro second half: districts Viseu, Guarda, Castelo Branco",
+ "signing_fingerprint": "6c4b3a76f7543149",
+ "encryption_fingerprint": "56380e5fa78053c1",
+ "state": "phase 1 done: candidates.json built, 49 municipalities; nothing pushed",
+ "waiting_on": ["cl-6.abp: role active", "cl-6.collection: Editor read and do-not-read lists, rights helper session id"],
+ "updated": "2026-12-03T02:30:00Z"
+}

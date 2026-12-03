@@ -1,0 +1,3137 @@
+{
+ "source": "dados.gov.pt search results read 2026-12-02 (14 searches, q=<town>, page_size=50)",
+ "note": "towns_matched_by_name is the search term only; for town assignment see lets/<town>/weeks (assigned_by). Sizes are as the record gave them (null when absent). Open licences only: CC0, CC BY, ODbL (no CC BY-SA hits).",
+ "count": 109,
+ "licence_mix": {
+  "CC BY": 83,
+  "CC0": 25,
+  "ODbL": 1
+ },
+ "datasets": [
+  {
+   "id": "6adb4cb777dde1e9054a9671",
+   "slug": "intervencoes",
+   "title": "Intervenções",
+   "url": "https://dados.gov.pt/datasets/intervencoes",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 2517,
+     "mime": "application/zip"
+    },
+    {
+     "format": "zip",
+     "filesize": 2519,
+     "mime": "application/zip"
+    },
+    {
+     "format": "zip",
+     "filesize": 2528,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6a67a2653337769f9952d561",
+   "slug": "metro-mondego-netex",
+   "title": "METRO MONDEGO NETEX",
+   "url": "https://dados.gov.pt/datasets/metro-mondego-netex",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 789948,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6a832b3bef32b1feac7eaac4",
+   "slug": "metro-mondego",
+   "title": "Metro Mondego",
+   "url": "https://dados.gov.pt/datasets/metro-mondego",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-08-17",
+   "resources": [
+    {
+     "format": "kmz",
+     "filesize": 50399,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "zip",
+     "filesize": 86243,
+     "mime": "application/zip"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6adb4d86850e2802b9832801",
+   "slug": "ocorrencias-1",
+   "title": "Ocorrências",
+   "url": "https://dados.gov.pt/datasets/ocorrencias-1",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 2568,
+     "mime": "application/zip"
+    },
+    {
+     "format": "zip",
+     "filesize": 2571,
+     "mime": "application/zip"
+    },
+    {
+     "format": "zip",
+     "filesize": 2580,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6adb4a8177dde1e9054a95ed",
+   "slug": "smtuc-siri",
+   "title": "SMTUC SIRI",
+   "url": "https://dados.gov.pt/datasets/smtuc-siri",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-11-02",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 6854,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": 65636,
+     "mime": "application/zip"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6a7dd872acbd1f40e072503c",
+   "slug": "sistema-intermunicipal-de-transportes",
+   "title": "Sistema Intermunicipal de Transportes",
+   "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-08-17",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 4972245,
+     "mime": "application/zip"
+    },
+    {
+     "format": "kmz",
+     "filesize": 3318713,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "kmz",
+     "filesize": 213222,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "gpkg",
+     "filesize": 17870848,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "kml",
+     "filesize": 18374966,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "kml",
+     "filesize": 2892543,
+     "mime": "application/octet-stream"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6a67a7c5ed8808d9838f6d7e",
+   "slug": "sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "title": "Sistema Intermunicipal de Transportes da Região de Coimbra NETEX",
+   "url": "https://dados.gov.pt/datasets/sistema-intermunicipal-de-transportes-da-regiao-de-coimbra-netex",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 6882736,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6a67a6c3a00932f3ebe9e263",
+   "slug": "transportes-urbanos-de-coimbra-netex",
+   "title": "Transportes Urbanos de Coimbra NETEX",
+   "url": "https://dados.gov.pt/datasets/transportes-urbanos-de-coimbra-netex",
+   "publisher": "AGIT (Agência para a Gestão do Sistema Intermodal da Região de Coimbra)",
+   "licence": "CC BY",
+   "last_modified": "2026-10-24",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 9675846,
+     "mime": "application/zip"
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": 1770086,
+     "mime": "application/zip"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "649bb046078190f899e771a0",
+   "slug": "agregados-economico-financeiros",
+   "title": "Agregados Económico Financeiros",
+   "url": "https://dados.gov.pt/datasets/agregados-economico-financeiros",
+   "publisher": "Administração Central do Sistema de Saúde (ACSS), I.P",
+   "licence": "CC BY",
+   "last_modified": "2023-06-28",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": "application/json"
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": "application/vnd.geo+json"
+    },
+    {
+     "format": "shp",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "braga",
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:06Z"
+  },
+  {
+   "id": "649a5ec9078190f89ae7714f",
+   "slug": "emissao-de-informacoes-de-custo",
+   "title": "Emissão de Informações de Custo",
+   "url": "https://dados.gov.pt/datasets/emissao-de-informacoes-de-custo",
+   "publisher": "Administração Central do Sistema de Saúde (ACSS), I.P",
+   "licence": "CC BY",
+   "last_modified": "2023-06-27",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": "application/json"
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": "application/vnd.geo+json"
+    },
+    {
+     "format": "shp",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "6203cf9d078190db35f3f061",
+   "slug": "dados-relacionados-com-criptomoedas-maio-2022",
+   "title": "Dados relacionados com Criptomoedas  (Maio 2022)",
+   "url": "https://dados.gov.pt/datasets/dados-relacionados-com-criptomoedas-maio-2022",
+   "publisher": "Arquivo.pt - pesquise páginas do passado",
+   "licence": "CC BY",
+   "last_modified": "2026-08-13",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 155016,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "csv",
+     "filesize": 77158,
+     "mime": "text/csv"
+    },
+    {
+     "format": "ods",
+     "filesize": 15453656,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "csv",
+     "filesize": 157800,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 9095733,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 5396143,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 21110629,
+     "mime": "text/csv"
+    },
+    {
+     "format": "xlsx",
+     "filesize": 20630710,
+     "mime": "application/octet-stream"
+    }
+   ],
+   "towns_matched_by_name": [
+    "viseu"
+   ],
+   "read_at": "2026-12-02T12:51:28Z"
+  },
+  {
+   "id": "62024883078190eee8a920ce",
+   "slug": "para-sempre-arte-contemporanea-no-arquivo-pt",
+   "title": "Para Sempre: Arte Contemporânea no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/para-sempre-arte-contemporanea-no-arquivo-pt",
+   "publisher": "Arquivo.pt - pesquise páginas do passado",
+   "licence": "CC BY",
+   "last_modified": "2026-04-23",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": 20801,
+     "mime": "text/csv"
+    },
+    {
+     "format": "xlsx",
+     "filesize": 23945,
+     "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+     "format": "zip",
+     "filesize": 108600333,
+     "mime": "application/zip"
+    },
+    {
+     "format": "xlsx",
+     "filesize": 1781034,
+     "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6919bab4c28daa7615a7abba",
+   "slug": "teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "title": "Teatro em Portugal: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/teatro-em-portugal-websites-e-historico-no-arquivo-pt",
+   "publisher": "Arquivo.pt - pesquise páginas do passado",
+   "licence": "CC BY",
+   "last_modified": "2026-09-10",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 141323,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": 86837,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": 86540,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": 110019,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": 54984,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "ods",
+     "filesize": 16712719,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "ods",
+     "filesize": 45805,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "csv",
+     "filesize": 29088,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 15305,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 15657,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 2682,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": 25659,
+     "mime": "text/csv"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "61044516078190824c49105a",
+   "slug": "universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "title": "Universidades e Institutos Politécnicos: websites e histórico no Arquivo.pt",
+   "url": "https://dados.gov.pt/datasets/universidades-e-institutos-politecnicos-websites-e-historico-no-arquivo-pt",
+   "publisher": "Arquivo.pt - pesquise páginas do passado",
+   "licence": "CC BY",
+   "last_modified": "2026-09-11",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 240326,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "csv",
+     "filesize": 90491,
+     "mime": "text/csv"
+    },
+    {
+     "format": "pdf",
+     "filesize": 149175,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "ods",
+     "filesize": 39930,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "csv",
+     "filesize": 32911,
+     "mime": "text/csv"
+    }
+   ],
+   "towns_matched_by_name": [
+    "leiria"
+   ],
+   "read_at": "2026-12-02T12:51:30Z"
+  },
+  {
+   "id": "5ae9c633c8d8c9146a44cc46",
+   "slug": "despesa-media-de-turistas-na-cidade",
+   "title": "Despesa Média de Turistas na Cidade",
+   "url": "https://dados.gov.pt/datasets/despesa-media-de-turistas-na-cidade",
+   "publisher": "Associação de Turismo de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2024-07-02",
+   "resources": [
+    {
+     "format": "xls",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "68e78cf1e10b1d005a514095",
+   "slug": "estrategias-integradas-de-desenvolvimento-territorial-eidt-2021-2027",
+   "title": "Estratégias Integradas de Desenvolvimento Territorial (EIDT - 2021-2027)",
+   "url": "https://dados.gov.pt/datasets/estrategias-integradas-de-desenvolvimento-territorial-eidt-2021-2027",
+   "publisher": "Comunidade Intermunicipal da Região de Coimbra",
+   "licence": "CC BY",
+   "last_modified": "2025-10-09",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 4534060,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "67a6e85e78959b30d3127ce1",
+   "slug": "ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno",
+   "title": "EHH: Áreas Inundáveis da Ribeira de Porto Salvo - Períodos de Retorno 20, 50, 100, 500 anos",
+   "url": "https://dados.gov.pt/datasets/ehh-areas-inundaveis-ribeira-porto-salvo-periodos-retorno",
+   "publisher": "Câmara Municipal de Oeiras",
+   "licence": "CC BY",
+   "last_modified": "2026-07-28",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "67a5e923a3ee7360b61cd5d4",
+   "slug": "pmaaco-estudo-tecnico-analise-cientifica-tomo-1",
+   "title": "PMAACO: Estudo Técnico - Análise Científica: Tomo 1",
+   "url": "https://dados.gov.pt/datasets/pmaaco-estudo-tecnico-analise-cientifica-tomo-1",
+   "publisher": "Câmara Municipal de Oeiras",
+   "licence": "CC BY",
+   "last_modified": "2026-07-29",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "649cd794078190ea972176fa",
+   "slug": "rua-de-aveiro-2-1",
+   "title": "Rua de Aveiro 2",
+   "url": "https://dados.gov.pt/datasets/rua-de-aveiro-2-1",
+   "publisher": "Câmara Municipal de Águeda",
+   "licence": "CC BY",
+   "last_modified": "2020-11-13",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ods",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "5c5b8321454ae3052dcdc50c",
+   "slug": "rua-de-aveiro-2",
+   "title": "Rua de Aveiro 2",
+   "url": "https://dados.gov.pt/datasets/rua-de-aveiro-2",
+   "publisher": "Câmara Municipal de Águeda",
+   "licence": "CC BY",
+   "last_modified": "2020-11-13",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ods",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "5ae9c92ac8d8c9146c44cc79",
+   "slug": "rua-de-aveiro-cidade-de-agueda",
+   "title": "Rua de Aveiro, cidade de Águeda",
+   "url": "https://dados.gov.pt/datasets/rua-de-aveiro-cidade-de-agueda",
+   "publisher": "Câmara Municipal de Águeda",
+   "licence": "CC BY",
+   "last_modified": "2020-11-13",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ods",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ods",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "60d201800781901de8633257",
+   "slug": "atlas-urbano-2006",
+   "title": "Atlas Urbano 2006",
+   "url": "https://dados.gov.pt/datasets/atlas-urbano-2006",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2025-09-16",
+   "resources": [
+    {
+     "format": "remote",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "braga",
+    "aveiro",
+    "coimbra",
+    "faro",
+    "funchal",
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:06Z"
+  },
+  {
+   "id": "60d201800781901dea633258",
+   "slug": "atlas-urbano-2012",
+   "title": "Atlas Urbano 2012",
+   "url": "https://dados.gov.pt/datasets/atlas-urbano-2012",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2025-09-16",
+   "resources": [
+    {
+     "format": "remote",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "braga",
+    "aveiro",
+    "coimbra",
+    "faro",
+    "funchal",
+    "ponta-delgada",
+    "viseu"
+   ],
+   "read_at": "2026-12-02T12:51:06Z"
+  },
+  {
+   "id": "60d2014c0781901de8633240",
+   "slug": "carta-do-regime-de-uso-do-solo-aveiro",
+   "title": "Carta do Regime de Uso do Solo - Aveiro",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-aveiro",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "60d201730781901de9633251",
+   "slug": "carta-do-regime-de-uso-do-solo-braga",
+   "title": "Carta do Regime de Uso do Solo - Braga",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-braga",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-07-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "braga"
+   ],
+   "read_at": "2026-12-02T12:51:06Z"
+  },
+  {
+   "id": "60d201960781901deb63325f",
+   "slug": "carta-do-regime-de-uso-do-solo-coimbra",
+   "title": "Carta do Regime de Uso do Solo - Coimbra",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-coimbra",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "60d201db0781901dea633278",
+   "slug": "carta-do-regime-de-uso-do-solo-covilha",
+   "title": "Carta do Regime de Uso do Solo - Covilhã",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-covilha",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "covilha"
+   ],
+   "read_at": "2026-12-02T12:51:23Z"
+  },
+  {
+   "id": "60d2021f0781901dea63328e",
+   "slug": "carta-do-regime-de-uso-do-solo-faro",
+   "title": "Carta do Regime de Uso do Solo - Faro",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-faro",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "faro"
+   ],
+   "read_at": "2026-12-02T12:51:17Z"
+  },
+  {
+   "id": "60d201670781901deb63324c",
+   "slug": "carta-do-regime-de-uso-do-solo-leiria",
+   "title": "Carta do Regime de Uso do Solo - Leiria",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-leiria",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "leiria"
+   ],
+   "read_at": "2026-12-02T12:51:30Z"
+  },
+  {
+   "id": "60d201c20781901dea633270",
+   "slug": "carta-do-regime-de-uso-do-solo-lisboa",
+   "title": "Carta do Regime de Uso do Solo - Lisboa",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-lisboa",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "60d201d40781901deb633274",
+   "slug": "carta-do-regime-de-uso-do-solo-porto",
+   "title": "Carta do Regime de Uso do Solo - Porto",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "60d2016b0781901dea63324f",
+   "slug": "carta-do-regime-de-uso-do-solo-porto-de-mos",
+   "title": "Carta do Regime de Uso do Solo - Porto de Mós",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-porto-de-mos",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "60d201c90781901de8633272",
+   "slug": "carta-do-regime-de-uso-do-solo-vila-real",
+   "title": "Carta do Regime de Uso do Solo - Vila Real",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-vila-real",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "vila-real"
+   ],
+   "read_at": "2026-12-02T12:51:31Z"
+  },
+  {
+   "id": "60d201b00781901dea63326a",
+   "slug": "carta-do-regime-de-uso-do-solo-viseu",
+   "title": "Carta do Regime de Uso do Solo - Viseu",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-viseu",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "viseu"
+   ],
+   "read_at": "2026-12-02T12:51:28Z"
+  },
+  {
+   "id": "60d202120781901de9633289",
+   "slug": "carta-do-regime-de-uso-do-solo-evora",
+   "title": "Carta do Regime de Uso do Solo - Évora",
+   "url": "https://dados.gov.pt/datasets/carta-do-regime-de-uso-do-solo-evora",
+   "publisher": "Direção-Geral do Território",
+   "licence": "CC BY",
+   "last_modified": "2026-03-06",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "evora"
+   ],
+   "read_at": "2026-12-02T12:51:15Z"
+  },
+  {
+   "id": "6abe5aa35f7a9a80ba51598f",
+   "slug": "processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "title": "Processos de obras de edificação entrados nas câmaras municipais: contagens mensais por concelho (indicador flatin.pt)",
+   "url": "https://dados.gov.pt/datasets/processos-de-obras-de-edificacao-entrados-nas-camaras-municipais-contagens-mensais-por-concelho-indicador-flatin-pt",
+   "publisher": "Flat In Portugal",
+   "licence": "CC BY",
+   "last_modified": "2026-10-01",
+   "resources": [
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": null,
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6abe87adf25c54149efb608e",
+   "slug": "gestao-de-residuos-niveis-de-enchimento",
+   "title": "Gestão de resíduos - Níveis de enchimento",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-niveis-de-enchimento",
+   "publisher": "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+   "licence": "CC BY",
+   "last_modified": "2026-10-28",
+   "resources": [
+    {
+     "format": null,
+     "filesize": 0,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": 161410,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "json",
+     "filesize": 0,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "evora"
+   ],
+   "read_at": "2026-12-02T12:51:15Z"
+  },
+  {
+   "id": "68f8b714bdff32a7cc0592f3",
+   "slug": "gestao-de-residuos-recolha-de-residuos",
+   "title": "Gestão de resíduos - Recolha de resíduos",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-recolha-de-residuos",
+   "publisher": "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+   "licence": "CC BY",
+   "last_modified": "2026-10-28",
+   "resources": [
+    {
+     "format": null,
+     "filesize": 0,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": 161410,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "json",
+     "filesize": 0,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "evora"
+   ],
+   "read_at": "2026-12-02T12:51:15Z"
+  },
+  {
+   "id": "68f8b4fb3931d355f20592f3",
+   "slug": "gestao-de-residuos-contentores-e-ecopontos",
+   "title": "Gestão de resíduos - contentores e ecopontos",
+   "url": "https://dados.gov.pt/datasets/gestao-de-residuos-contentores-e-ecopontos",
+   "publisher": "Gesamb - Gestão Ambiental e de Resíduos, EIM",
+   "licence": "CC BY",
+   "last_modified": "2026-10-28",
+   "resources": [
+    {
+     "format": null,
+     "filesize": 0,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": 161410,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "json",
+     "filesize": 0,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "evora"
+   ],
+   "read_at": "2026-12-02T12:51:15Z"
+  },
+  {
+   "id": "5ae9c6b9c8d8c9146a44cc72",
+   "slug": "previsao-estado-tempo-para-5-dias-para-lisboa",
+   "title": "Previsão do estado tempo para 5 dias para Lisboa",
+   "url": "https://dados.gov.pt/datasets/previsao-estado-tempo-para-5-dias-para-lisboa",
+   "publisher": "IPMA - Instituto Português do Mar e da Atmosfera",
+   "licence": "CC BY",
+   "last_modified": "2020-07-06",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "654ed595ad389bb4bdbe8817",
+   "slug": "isobatimetria-costeira",
+   "title": "Isobatimetria Costeira",
+   "url": "https://dados.gov.pt/datasets/isobatimetria-costeira",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-09-18",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ogcapi-features",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "678074990d8c63a19c590066",
+   "slug": "modelo-batimerico-aveiro",
+   "title": "Modelo Batimérico - Aveiro",
+   "url": "https://dados.gov.pt/datasets/modelo-batimerico-aveiro",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-11-16",
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wcs",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  },
+  {
+   "id": "67807499a5481dc604590065",
+   "slug": "modelo-batimetrico-ponta-delgada",
+   "title": "Modelo Batimétrico - Ponta Delgada",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-11-16",
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wcs",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "5ae9c692c8d8c9146a44cc66",
+   "slug": "modelo-batimetrico-do-porto-de-lisboa",
+   "title": "Modelo Batimétrico do Porto de Lisboa",
+   "url": "https://dados.gov.pt/datasets/modelo-batimetrico-do-porto-de-lisboa",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "shp",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto",
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "67807499d3ef822d1b59006a",
+   "slug": "rede-hfr-lisboa",
+   "title": "Rede HFR - Lisboa",
+   "url": "https://dados.gov.pt/datasets/rede-hfr-lisboa",
+   "publisher": "Instituto Hidrográfico",
+   "licence": "CC BY",
+   "last_modified": "2026-11-16",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ogcapi-features",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "687044888c1cd0da86630f36",
+   "slug": "capacidade-das-embarcacoes-de-pesca-com-motor-gt-da-frota-nacional",
+   "title": "Capacidade das embarcações de pesca com motor (GT) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/capacidade-das-embarcacoes-de-pesca-com-motor-gt-da-frota-nacional",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687044578c1cd0da86630ef5",
+   "slug": "capacidade-das-embarcacoes-de-pesca-licenciadas-com-motor-gt-da-frota-nacional",
+   "title": "Capacidade das embarcações de pesca licenciadas com motor (GT) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/capacidade-das-embarcacoes-de-pesca-licenciadas-com-motor-gt-da-frota-nacional",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687085a88c1cd0da866330dc",
+   "slug": "capacidade-das-embarcacoes-de-pesca-sem-motor-gt-da-frota-nacional-1",
+   "title": "Capacidade das embarcações de pesca sem motor (GT) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/capacidade-das-embarcacoes-de-pesca-sem-motor-gt-da-frota-nacional-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "68707d9e8c1cd0da86632e29",
+   "slug": "embarcacoes-de-pesca-com-motor-n-o-da-frota-nacional-1",
+   "title": "Embarcações de pesca com motor (N.º) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/embarcacoes-de-pesca-com-motor-n-o-da-frota-nacional-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6870744c8c1cd0da86632ae6",
+   "slug": "embarcacoes-de-pesca-licenciadas-com-motor-n-o-da-frota-nacional-1",
+   "title": "Embarcações de pesca licenciadas com motor (N.º) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/embarcacoes-de-pesca-licenciadas-com-motor-n-o-da-frota-nacional-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687088aa8c1cd0da866331da",
+   "slug": "embarcacoes-de-pesca-licenciadas-sem-motor-n-o-da-frota-nacional-1",
+   "title": "Embarcações de pesca licenciadas sem motor (N.º) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/embarcacoes-de-pesca-licenciadas-sem-motor-n-o-da-frota-nacional-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687058ed8c1cd0da86631ebd",
+   "slug": "embarcacoes-de-pesca-sem-motor-n-o-da-frota-nacional",
+   "title": "Embarcações de pesca sem motor (N.º) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/embarcacoes-de-pesca-sem-motor-n-o-da-frota-nacional",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6870451c8c1cd0da86630ff3",
+   "slug": "movimento-de-mercadorias-t-nos-portos",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-09-10",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687048f18c1cd0da866313ea",
+   "slug": "movimento-de-mercadorias-t-nos-portos-1",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-09-10",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687056c18c1cd0da86631d77",
+   "slug": "movimento-de-mercadorias-t-nos-portos-2",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-2",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-08-21",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687080a18c1cd0da86632f33",
+   "slug": "movimento-de-mercadorias-t-nos-portos-3",
+   "title": "Movimento de mercadorias (t) nos portos",
+   "url": "https://dados.gov.pt/datasets/movimento-de-mercadorias-t-nos-portos-3",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2025-11-21",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6a594dd9e6ffa912ce1d0a98",
+   "slug": "pescadores-matriculados-em-31-de-dezembro-em-portos-nacionais-n-o-0013014",
+   "title": "Pescadores matriculados em 31 de Dezembro em portos nacionais (N.º)",
+   "url": "https://dados.gov.pt/datasets/pescadores-matriculados-em-31-de-dezembro-em-portos-nacionais-n-o-0013014",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-07-11",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6a594dd9e6ffa912ce1d0a94",
+   "slug": "pescadores-matriculados-em-31-de-dezembro-em-portos-nacionais-n-o-0001067",
+   "title": "Pescadores matriculados em 31 de Dezembro em portos nacionais (N.º)",
+   "url": "https://dados.gov.pt/datasets/pescadores-matriculados-em-31-de-dezembro-em-portos-nacionais-n-o-0001067",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-07-11",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687087d18c1cd0da86633194",
+   "slug": "potencia-do-motor-das-embarcacoes-de-pesca-kw-da-frota-nacional-1",
+   "title": "Potência do motor das embarcações de pesca (kW) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/potencia-do-motor-das-embarcacoes-de-pesca-kw-da-frota-nacional-1",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "687043d38c1cd0da86630e3b",
+   "slug": "potencia-do-motor-das-embarcacoes-de-pesca-licenciadas-kw-da-frota-nacional",
+   "title": "Potência do motor das embarcações de pesca licenciadas (kW) da frota nacional",
+   "url": "https://dados.gov.pt/datasets/potencia-do-motor-das-embarcacoes-de-pesca-licenciadas-kw-da-frota-nacional",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-05-28",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "68704dd88c1cd0da866317ea",
+   "slug": "proporcao-de-mercadorias-movimentadas-nos-portos",
+   "title": "Proporção de mercadorias movimentadas (%) nos portos",
+   "url": "https://dados.gov.pt/datasets/proporcao-de-mercadorias-movimentadas-nos-portos",
+   "publisher": "Instituto Nacional de Estatística",
+   "licence": "CC BY",
+   "last_modified": "2026-09-10",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6543c1a9529eba247765fc9f",
+   "slug": "carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000",
+   "title": "Carta Geológica Simplificada das Ilhas da Madeira e do Porto Santo à escala 1:80 000",
+   "url": "https://dados.gov.pt/datasets/carta-geologica-simplificada-das-ilhas-da-madeira-e-do-porto-santo-a-escala-1-80-000",
+   "publisher": "Laboratório Nacional de Energia e Geologia - LNEG",
+   "licence": "CC BY",
+   "last_modified": "2025-12-09",
+   "resources": [
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6543c1a9fb811b843c65fca3",
+   "slug": "carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000",
+   "title": "Carta Geológica da Área Metropolitana de Lisboa à escala 1:100 000",
+   "url": "https://dados.gov.pt/datasets/carta-geologica-da-area-metropolitana-de-lisboa-a-escala-1-100-000",
+   "publisher": "Laboratório Nacional de Energia e Geologia - LNEG",
+   "licence": "CC BY",
+   "last_modified": "2025-06-02",
+   "resources": [
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6543c1a86b6400a88365fca0",
+   "slug": "dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000",
+   "title": "Dados harmonizados da Carta Geológica de Portugal, escala 1:50 000",
+   "url": "https://dados.gov.pt/datasets/dados-harmonizados-da-carta-geologica-de-portugal-escala-1-50-000",
+   "publisher": "Laboratório Nacional de Energia e Geologia - LNEG",
+   "licence": "CC BY",
+   "last_modified": "2026-06-08",
+   "resources": [
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ogcapi-features",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "braga",
+    "coimbra",
+    "faro",
+    "viseu"
+   ],
+   "read_at": "2026-12-02T12:51:06Z"
+  },
+  {
+   "id": "5ae9c61ec8d8c9146b44cc3d",
+   "slug": "carta-de-potencial-solar-de-lisboa",
+   "title": "Carta de potencial solar de Lisboa",
+   "url": "https://dados.gov.pt/datasets/carta-de-potencial-solar-de-lisboa",
+   "publisher": "Lisboa E-Nova",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "tiff",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "png",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "tiff",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6967849390694028d1a246e5",
+   "slug": "gtfs-do-metropolitano-de-lisboa",
+   "title": "GTFS do Metropolitano de Lisboa",
+   "url": "https://dados.gov.pt/datasets/gtfs-do-metropolitano-de-lisboa",
+   "publisher": "Metropolitano de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2026-10-26",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": 659817,
+     "mime": "application/zip"
+    },
+    {
+     "format": "zip",
+     "filesize": 294041,
+     "mime": "application/zip"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "68e799fee803183da9514095",
+   "slug": "eixos-de-via-do-concelho-da-covilha",
+   "title": "Eixos de Via do Concelho da Covilhã",
+   "url": "https://dados.gov.pt/datasets/eixos-de-via-do-concelho-da-covilha",
+   "publisher": "Município da Covilhã",
+   "licence": "CC BY",
+   "last_modified": "2025-10-09",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": 1561706,
+     "mime": "text/csv"
+    }
+   ],
+   "towns_matched_by_name": [
+    "covilha"
+   ],
+   "read_at": "2026-12-02T12:51:23Z"
+  },
+  {
+   "id": "68e7cddf3612b345d0514095",
+   "slug": "boletim-anual-sit-flexi-cim-rc-cantanhede-coimbra",
+   "title": "Boletim anual SIT Flexi - CIM RC (Cantanhede/Coimbra)",
+   "url": "https://dados.gov.pt/datasets/boletim-anual-sit-flexi-cim-rc-cantanhede-coimbra",
+   "publisher": "Município de Cantanhede",
+   "licence": "CC BY",
+   "last_modified": "2025-10-09",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 6260583,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "coimbra"
+   ],
+   "read_at": "2026-12-02T12:51:13Z"
+  },
+  {
+   "id": "5c01cf0476892f6fb316a69b",
+   "slug": "agenda-cultural-de-lisboa",
+   "title": "Agenda Cultural de Lisboa",
+   "url": "https://dados.gov.pt/datasets/agenda-cultural-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "json",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c606c8d8c9146d44cc0b",
+   "slug": "agrupamentos-de-escolas-de-lisboa",
+   "title": "Agrupamentos de Escolas de Lisboa",
+   "url": "https://dados.gov.pt/datasets/agrupamentos-de-escolas-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c60fc8d8c9146b44cc34",
+   "slug": "apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml",
+   "title": "Apoio Financeiro ao abrigo do Regulamento de Atribuição de Apoios pelo Município de Lisboa (RAAML)",
+   "url": "https://dados.gov.pt/datasets/apoio-financeiro-ao-abrigo-do-regulamento-de-atribuicao-de-apoios-pelo-municipio-de-lisboa-raaml",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c628c8d8c9146c44cc2a",
+   "slug": "cm-lisboa-assembleia-municipal",
+   "title": "CM Lisboa - Assembleia Municipal",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-assembleia-municipal",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c629c8d8c9146b44cc43",
+   "slug": "cm-lisboa-atendimento",
+   "title": "CM Lisboa - Atendimento",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-atendimento",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c62ac8d8c9146a44cc41",
+   "slug": "cm-lisboa-empresas-municipais",
+   "title": "CM Lisboa - Empresas Municipais",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-empresas-municipais",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c62ac8d8c9146c44cc2b",
+   "slug": "cm-lisboa-pacos-do-concelho",
+   "title": "CM Lisboa - Paços do Concelho",
+   "url": "https://dados.gov.pt/datasets/cm-lisboa-pacos-do-concelho",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c61ec8d8c9146d44cc17",
+   "slug": "carta-de-tipo-de-solos",
+   "title": "Carta de Tipo de Solos",
+   "url": "https://dados.gov.pt/datasets/carta-de-tipo-de-solos",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "65395279e9beadc6985cc137",
+   "slug": "dashboard-challenge-resultados",
+   "title": "Dashboard Challenge - Resultados",
+   "url": "https://dados.gov.pt/datasets/dashboard-challenge-resultados",
+   "publisher": "Município de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2026-11-30",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c634c8d8c9146d44cc22",
+   "slug": "desporto-entidadesdesportivas",
+   "title": "Desporto Entidades Desportivas",
+   "url": "https://dados.gov.pt/datasets/desporto-entidadesdesportivas",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c63ac8d8c9146b44cc4b",
+   "slug": "efemerides-do-quotidiano-de-lisboa-ate-1920",
+   "title": "Efemérides do quotidiano de Lisboa até 1921",
+   "url": "https://dados.gov.pt/datasets/efemerides-do-quotidiano-de-lisboa-ate-1920",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "ods",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c64cc8d8c9146c44cc3b",
+   "slug": "eventos-e-programas-desportivos-previstos-para-lisboa",
+   "title": "Eventos e Programas Desportivos previstos para Lisboa",
+   "url": "https://dados.gov.pt/datasets/eventos-e-programas-desportivos-previstos-para-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "xls",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c648c8d8c9146d44cc2c",
+   "slug": "espacos-verdes",
+   "title": "Grandes Parques e Jardins de Lisboa",
+   "url": "https://dados.gov.pt/datasets/espacos-verdes",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c674c8d8c9146a44cc5e",
+   "slug": "inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa",
+   "title": "Inquérito à Satisfação com a Rede de Bibliotecas de Lisboa",
+   "url": "https://dados.gov.pt/datasets/inquerito-a-satisfacao-com-a-rede-de-bibliotecas-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6904437d198f429e6f678dbb",
+   "slug": "lisboa-pontos-de-encontro-emergencia",
+   "title": "Lisboa. Pontos de encontro - Emergência",
+   "url": "https://dados.gov.pt/datasets/lisboa-pontos-de-encontro-emergencia",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c688c8d8c9146b44cc65",
+   "slug": "localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1",
+   "title": "Localização e identificação das Casas Religiosas de Lisboa existentes em 2015",
+   "url": "https://dados.gov.pt/datasets/localizacao-e-identificacao-das-casas-religiosas-de-lisboa-existentes-em-2015-1",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c68bc8d8c9146d44cc42",
+   "slug": "lojas-sociais-de-lisboa",
+   "title": "Lojas Sociais de Lisboa",
+   "url": "https://dados.gov.pt/datasets/lojas-sociais-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c68cc8d8c9146b44cc66",
+   "slug": "mappe-mapa-de-potencial-pedonal-de-lisboa",
+   "title": "MAPPe  - Mapa de Potencial Pedonal de Lisboa",
+   "url": "https://dados.gov.pt/datasets/mappe-mapa-de-potencial-pedonal-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "tiff",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c68fc8d8c9146c44cc4e",
+   "slug": "medidas-de-desempenho-do-arquivo-municipal-de-lisboa",
+   "title": "Medidas de Desempenho do Arquivo Municipal de Lisboa",
+   "url": "https://dados.gov.pt/datasets/medidas-de-desempenho-do-arquivo-municipal-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6689f1686e4bd9bc98ed011b",
+   "slug": "monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024",
+   "title": "Monitorização de Parâmetros Ambientais da Cidade de Lisboa - Histórico 15/07/2021 a 15/01/2024",
+   "url": "https://dados.gov.pt/datasets/monitorizacao-de-parametros-ambientais-da-cidade-de-lisboa-historico-15-07-2021-a-15-01-2024",
+   "publisher": "Município de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "pdf",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c685c8d8c9146c44cc4b",
+   "slug": "lis",
+   "title": "Projetos vencedores referentes ao Orçamento Participativo de Lisboa",
+   "url": "https://dados.gov.pt/datasets/lis",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c6b8c8d8c9146c44cc5a",
+   "slug": "premios-valmor-municipal-de-arquitetura-eugenio-dos-santos",
+   "title": "Prémios Valmor/Municipal de Arquitetura/Eugénio dos Santos",
+   "url": "https://dados.gov.pt/datasets/premios-valmor-municipal-de-arquitetura-eugenio-dos-santos",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c6f6c8d8c9146c44cc68",
+   "slug": "toponimia-de-lisboa",
+   "title": "Toponímia de Lisboa",
+   "url": "https://dados.gov.pt/datasets/toponimia-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "geojson",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c6fec8d8c9146b44cc83",
+   "slug": "valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa",
+   "title": "Valores das rendas de habitação social do Município de Lisboa",
+   "url": "https://dados.gov.pt/datasets/valores-das-rendas-de-habitacao-social-do-municipio-de-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-18",
+   "resources": [
+    {
+     "format": "xls",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "5ae9c665c8d8c9146d44cc37",
+   "slug": "indice-de-atropelamentos-em-lisboa",
+   "title": "Índice de Atropelamentos em Lisboa",
+   "url": "https://dados.gov.pt/datasets/indice-de-atropelamentos-em-lisboa",
+   "publisher": "Município de Lisboa",
+   "licence": "CC0",
+   "last_modified": "2026-11-17",
+   "resources": [
+    {
+     "format": "tiff",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "68d51ff04b10187712ea7ce4",
+   "slug": "ponta-delgada-rede-viaria",
+   "title": "Ponta Delgada - Rede Viária",
+   "url": "https://dados.gov.pt/datasets/ponta-delgada-rede-viaria",
+   "publisher": "Município de Ponta Delgada",
+   "licence": "CC BY",
+   "last_modified": "2025-09-25",
+   "resources": [
+    {
+     "format": "dbf",
+     "filesize": 7883306,
+     "mime": "application/vnd.dbf"
+    },
+    {
+     "format": "shx",
+     "filesize": 41892,
+     "mime": "application/x-qgis"
+    },
+    {
+     "format": "xml",
+     "filesize": 16161,
+     "mime": "application/xml"
+    },
+    {
+     "format": "shp",
+     "filesize": 1225908,
+     "mime": "application/x-qgis"
+    },
+    {
+     "format": "sbx",
+     "filesize": 3204,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "sbn",
+     "filesize": 52716,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "prj",
+     "filesize": 396,
+     "mime": "application/octet-stream"
+    },
+    {
+     "format": "cpg",
+     "filesize": 5,
+     "mime": "application/octet-stream"
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "67a5e98fa29548c4521cd5f5",
+   "slug": "localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+   "title": "Localização dos Pontos de Acesso da Rede Porto Free-Wifi",
+   "url": "https://dados.gov.pt/datasets/localizacao-dos-pontos-de-acesso-da-rede-porto-free-wifi",
+   "publisher": "Porto Digital",
+   "licence": "CC0",
+   "last_modified": "2025-10-16",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "67a5e99aa29548c4521cd61a",
+   "slug": "urban-platform-weather-observed",
+   "title": "Registos de meteorologia (rede sensores da Porto Digital)",
+   "url": "https://dados.gov.pt/datasets/urban-platform-weather-observed",
+   "publisher": "Porto Digital",
+   "licence": "CC0",
+   "last_modified": "2026-02-27",
+   "resources": [
+    {
+     "format": "ngsi",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ngsi",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "xlsx",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6af7459426256a8f1531a673",
+   "slug": "plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "title": "Plano de Ordenamento da Orla Costeira (POOC) da ilha de São Miguel - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-miguel-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-11-11",
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "wfs",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "6a698fe4b345214dd62fcd70",
+   "slug": "cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "title": "Cobertura Aerofotográfica da ilha de São Miguel com 8 cm de resolução - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/cobertura-aerofotografica-da-ilha-de-sao-miguel-com-8-cm-de-resolucao-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-10-29",
+   "resources": [],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "6a698fe3b345214dd62fcd6c",
+   "slug": "cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+   "title": "Cobertura Aérea LiDAR da ilha de São Miguel com 15pt/m2 - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-08-04",
+   "resources": [
+    {
+     "format": "remote",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "6a6ae15ab345214dd62fcda7",
+   "slug": "ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa",
+   "title": "Ortofotomapas com resolução 10 cm da ilha de São Miguel - 2024 - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-ilha-de-sao-miguel-2024-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-08-26",
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ogcapi-maps",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "6aaccc5e8da39656303187f8",
+   "slug": "ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores",
+   "title": "Ortofotomapas com resolução 10 cm da área envolvente da Lagoa do Fogo (ilha de São Miguel) - 2021/2024 - Região Autónoma dos Açores",
+   "url": "https://dados.gov.pt/datasets/ortofotomapas-com-resolucao-10-cm-da-area-envolvente-da-lagoa-do-fogo-ilha-de-sao-miguel-2021-2024-regiao-autonoma-dos-acores",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-08-26",
+   "resources": [
+    {
+     "format": "wms",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "ogcapi-maps",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "ponta-delgada"
+   ],
+   "read_at": "2026-12-02T12:51:26Z"
+  },
+  {
+   "id": "653b211fb8a40d00b41529cf",
+   "slug": "area-dos-portos-regiao-autonoma-dos-acores-raa",
+   "title": "Área dos Portos - Região Autónoma dos Açores (RAA)",
+   "url": "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa",
+   "publisher": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "licence": "CC BY",
+   "last_modified": "2026-10-29",
+   "resources": [
+    {
+     "format": "zip",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "porto"
+   ],
+   "read_at": "2026-12-02T12:51:09Z"
+  },
+  {
+   "id": "6964dc9a8573d692792bfe66",
+   "slug": "estacionamento-aml",
+   "title": "Estacionamento amL",
+   "url": "https://dados.gov.pt/datasets/estacionamento-aml",
+   "publisher": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+   "licence": "CC BY",
+   "last_modified": "2026-11-23",
+   "resources": [
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "SCHEMA+JSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "GeoJSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "CSV; CHARSET=UTF-8",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6964dc9a8573d692792bfe67",
+   "slug": "paragens-carris-metropolitana",
+   "title": "Paragens Carris Metropolitana",
+   "url": "https://dados.gov.pt/datasets/paragens-carris-metropolitana",
+   "publisher": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+   "licence": "CC BY",
+   "last_modified": "2026-11-23",
+   "resources": [
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "SCHEMA+JSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "GeoJSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "CSV; CHARSET=UTF-8",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6964dc9a8573d692792bfe65",
+   "slug": "rede-ciclavel-2",
+   "title": "Rede Ciclável",
+   "url": "https://dados.gov.pt/datasets/rede-ciclavel-2",
+   "publisher": "TML - Transportes Metropolitanos de Lisboa, E.M.T., S.A.",
+   "licence": "CC BY",
+   "last_modified": "2026-11-23",
+   "resources": [
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "SCHEMA+JSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "GeoJSON",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "JSON-LD",
+     "filesize": null,
+     "mime": null
+    },
+    {
+     "format": "CSV; CHARSET=UTF-8",
+     "filesize": null,
+     "mime": null
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "688b7383e3219a4d5124d91c",
+   "slug": "atlas-digital",
+   "title": "Atlas Digital",
+   "url": "https://dados.gov.pt/datasets/atlas-digital",
+   "publisher": "Área Metropolitana de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2025-08-07",
+   "resources": [
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    },
+    {
+     "format": "pdf",
+     "filesize": 367,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    },
+    {
+     "format": "pdf",
+     "filesize": 721,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    },
+    {
+     "format": "pdf",
+     "filesize": 1075,
+     "mime": "application/pdf"
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    },
+    {
+     "format": "pdf",
+     "filesize": 461,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "69724d4d4d4ef987e31a72c3",
+   "slug": "plano-de-acao-regional-para-os-territorios-inteligentes-da-area-metropolitana-de-lisboa",
+   "title": "Plano de Ação Regional para os Territórios Inteligentes da Área Metropolitana de Lisboa",
+   "url": "https://dados.gov.pt/datasets/plano-de-acao-regional-para-os-territorios-inteligentes-da-area-metropolitana-de-lisboa",
+   "publisher": "Área Metropolitana de Lisboa",
+   "licence": "ODbL",
+   "last_modified": "2026-01-22",
+   "resources": [
+    {
+     "format": "pdf",
+     "filesize": 1086165,
+     "mime": "application/pdf"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "688388e5662a9029c124d91c",
+   "slug": "rede-de-monitorizacao-e-de-alerta-meteorologico-metropolitano",
+   "title": "Rede de monitorização e de alerta meteorológico metropolitano",
+   "url": "https://dados.gov.pt/datasets/rede-de-monitorizacao-e-de-alerta-meteorologico-metropolitano",
+   "publisher": "Área Metropolitana de Lisboa",
+   "licence": "CC BY",
+   "last_modified": "2025-07-31",
+   "resources": [
+    {
+     "format": "xml",
+     "filesize": null,
+     "mime": "application/json"
+    },
+    {
+     "format": "html",
+     "filesize": null,
+     "mime": "text/html"
+    }
+   ],
+   "towns_matched_by_name": [
+    "lisboa"
+   ],
+   "read_at": "2026-12-02T12:51:20Z"
+  },
+  {
+   "id": "6b008f53fa48b346337ae695",
+   "slug": "sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "title": "Sonar Âncora: indicadores de habitação e necessidade por concelho",
+   "url": "https://dados.gov.pt/datasets/sonar-ancora-indicadores-de-habitacao-e-necessidade-por-concelho",
+   "publisher": "Âncora",
+   "licence": "CC BY",
+   "last_modified": "2026-11-30",
+   "resources": [
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    },
+    {
+     "format": "csv",
+     "filesize": null,
+     "mime": "text/csv"
+    }
+   ],
+   "towns_matched_by_name": [
+    "aveiro"
+   ],
+   "read_at": "2026-12-02T12:51:11Z"
+  }
+ ]
+}

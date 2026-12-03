@@ -5,6 +5,6 @@
   "signing_fingerprint": "5717dbb2613cae70",
   "encryption_fingerprint": "f09e70747594953d",
   "state": "phase 1 candidates built (34 entries); phase 2 not started",
-  "waiting_on": "Editor: lets/sources-we-read.json as text (do-not-read check); cl-6.abp: scout grant before any robots.txt or terms read",
-  "updated": "2026-12-03T00:46:36Z"
+  "waiting_on": "Editor: do-not-read list as text; cl-6.abp: role ACTIVE; cl-6.security: read of candidates.json",
+  "updated": "2026-12-03T00:47:04Z"
 }

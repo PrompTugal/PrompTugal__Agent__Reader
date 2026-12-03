@@ -3,7 +3,7 @@
  "phase": 2,
  "client": "PrompTugalReader/0.1 (+https://promptugal.news)",
  "method": "GET",
- "recorded": "2026-12-03T01:00:11Z",
+ "recorded": "2026-12-03T01:01:32Z",
  "hosts": [
   {
    "host": "www.cnpdl.pt",
@@ -26,6 +26,24 @@
    "terms_url": "none named to this scout; none requested",
    "outcome": "stopped: redirect to a host outside the committed candidates file; no robots rules read; terms not requested",
    "next": "needs a new commit adding host cnpdl.pt and cl-6.security's read before robots.txt can be requested there"
+  },
+  {
+   "host": "cnpdl.pt",
+   "note": "redirect target of www.cnpdl.pt (same organisation, same registered domain, https to https; security same-host rule and Editor go at 2026-12-03T01:02Z)",
+   "candidate": "Clube Naval de Ponta Delgada",
+   "requests": [
+    {
+     "requested_at": "2026-12-03T01:01:21Z",
+     "url": "https://cnpdl.pt/robots.txt",
+     "status": 200,
+     "content_type": "text/plain; charset=utf-8",
+     "body_bytes": 109,
+     "quotation_of_relevant_lines": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://cnpdl.pt/wp-sitemap.xml",
+     "reading": "robots.txt bars only /wp-admin/ for all agents; it does not bar PrompTugalReader or content pages. This is robots.txt only: terms and rights not yet assessed."
+    }
+   ],
+   "terms_url": "none named; not requested; home page not read",
+   "outcome": "robots.txt read in full; no refusal"
   }
  ]
 }

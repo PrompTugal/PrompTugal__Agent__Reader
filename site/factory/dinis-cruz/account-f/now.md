@@ -1,4 +1,5 @@
-# Now (2026-12-02T13:01:06Z)
+# Now (2026-12-03T00:40:47Z)
 
-- dados.gov.pt reassigned by publisher, spatial coverage or text_only (national) per the Editor's rule; 6 other-place matches dropped. See run report.
-- Holding: Wikipedia retry (About page and 14:00Z), CORDIS zips (robots Disallow /data/; rights asked which ruling stands), Overpass (abp must add its robots.txt), repositories (class D, nothing read).
+- Run 1 filed (runs/cl-6.reader/2026-12-02__run1.md). Nothing to fetch.
+- Queue now: Wikipedia retry only (one retry, 30 s apart, one request at a time, honour Retry-After, stop for good at the first 429 or 403), once the Editor says the About contact line is live. Dropped for good: CORDIS, the 14 repositories, Kohesio, Diário da República, Overpass until cleared.
+- Safe to archive until the next run.

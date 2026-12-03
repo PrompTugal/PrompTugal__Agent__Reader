@@ -1,4 +1,4 @@
-# Now (2026-12-03T00:46:01Z)
-- Keys published (037c772).
-- Phase 1 done: lets/scouts/norte/candidates.json, 37 entries, built only from Reader data. 0 network reads.
-- Blocked on: Editor's sources-we-read.json (not readable from here) and cl-6.abp's scout grant for phase 2.
+# Now (2026-12-03T00:50:22Z)
+- Role ACTIVE (abp v1.7.86). Candidates 61b9abe, 41 entries, sent to rights helper 1 as text.
+- Waiting: cl-6.security read of the committed candidates file (P46) before phase 2. No network until then.
+- Phase 2 plan: robots.txt and one terms URL per host, 30 s per host, stop at first refusal, record lines under lets/scouts/norte/.

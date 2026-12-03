@@ -4,7 +4,7 @@
   "role": "region scout, Norte: find candidate sources we could read legally",
   "signing_fingerprint": "41470bee414fa146",
   "encryption_fingerprint": "cf2c77fcfd6cafe3",
-  "state": "phase 1 screened against Editor 95a915f; awaiting abp ACTIVE and security read",
+  "state": "role ACTIVE per Editor (abp v1.7.86); candidates 61b9abe sent to rights helper 1; waiting for security read before phase 2",
   "waiting_on": "Editor: sources-we-read.json text and do-not-read list; cl-6.abp: role ACTIVE; cl-6.security: read of candidates.json",
   "updated": "2026-12-03T00:46:01Z"
 }

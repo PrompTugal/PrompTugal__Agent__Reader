@@ -11,7 +11,7 @@
  ],
  "not_yet_used": [
   "Editor lets/sources-we-read.json at 95a915f received as text on 2026-12-03T00:49:14Z: no Açores host is on its read or do-not-read lists, so no entry here is on the do-not-read list.",
-  "Do-not-read items relevant to Açores: repositorio.uac.pt (UAc repository, robots bars Claude). Never listed or fetched."
+  "Do-not-read items relevant to Açores: repositorio.uac.pt (UAc repository, robots bars Claude); OpenStreetMap via Overpass (not cleared; removed from this list). Never listed or fetched."
  ],
  "gaps": [
   "No regional newspaper, radio station, university (Universidade dos Açores), CCDR-equivalent body, business association or other council home page exists in our data, so none is listed. Names must come from the Editor's list or a later, permitted step, not from memory.",
@@ -294,19 +294,7 @@
    "status": "already read: on the Editor's read list (class A, CC BY-SA 4.0) at the polite rate; a 429 rate limit is not a refusal (Editor, sources-we-read.json 95a915f)",
    "already_read": true,
    "already_refused": false
-  },
-  {
-   "name": "OpenStreetMap (Overpass)",
-   "kind": "open data",
-   "town": "Ponta Delgada / national",
-   "home_url": "https://www.openstreetmap.org/",
-   "home_url_held": true,
-   "why": "Platform already in our Ponta Delgada source list.",
-   "evidence": "lets/ponta-delgada/sources.json",
-   "status": "no route in our data (no_feed); not a news source",
-   "already_read": false,
-   "already_refused": false
   }
  ],
- "updated": "2026-12-03T00:49:14Z"
+ "updated": "2026-12-03T00:50:19Z"
 }

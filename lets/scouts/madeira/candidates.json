@@ -37,7 +37,7 @@
       "terms": "not yet confirmed"
     }
   ],
-  "do_not_read_check": "not done: the Editor's lets/sources-we-read.json is not in this repository. No candidate here is known to be on the do-not-read list; the check is pending.",
+  "do_not_read_check": "done 2026-12-03 against lets/sources-we-read.json at PrompTugal__Agent__Editor 95a915f (text from the Editor): no candidate host is on the do-not-read list. The UMa repository (digituma.uma.pt) is do not read (robots bars Claude) and is not a candidate.",
   "candidates": [
     {
       "name": "Banco Internacional do Funchal",
@@ -51,7 +51,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Pestana Hotel Group",
@@ -65,7 +65,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Empresa de Cervejas da Madeira",
@@ -79,7 +79,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Club Sports Madeira",
@@ -93,7 +93,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "E-Borealis",
@@ -107,7 +107,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "CD Nacional Funchal",
@@ -121,7 +121,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Empresa de Eletricidade da Madeira",
@@ -135,7 +135,7 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Frente MarFunchal",
@@ -149,7 +149,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "VastBlue Innovations",
@@ -163,7 +163,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Digitais Studio",
@@ -177,7 +177,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola Secundária Francisco Franco",
@@ -191,7 +191,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Instituto Superior de Administração e Línguas da Madeira",
@@ -205,7 +205,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Colégio Esperança",
@@ -219,7 +219,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Mosteiro Novo",
@@ -233,7 +233,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Hospício da Princesa Dona Maria Amélia",
@@ -247,7 +247,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola Secundária Jaime Moniz",
@@ -261,7 +261,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Jardim Botânico da Madeira",
@@ -275,7 +275,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Externato Comercial de Jofre Ramalho",
@@ -289,7 +289,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola Profissional de Hotelaria e Turismo da Madeira",
@@ -303,7 +303,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Quinta das Brotas",
@@ -317,7 +317,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Monte Palace Tropical Garden",
@@ -331,7 +331,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
@@ -345,7 +345,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Orquestra de Sopros do Conservatório - Escola Profissional das Artes da Madeira Engenheiro Luiz Peter Clode",
@@ -359,7 +359,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola da Ladeira",
@@ -373,7 +373,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola Superior de Enfermagem de São José de Cluny",
@@ -387,7 +387,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Banda Distrital do Funchal \"Os Guerrilhas\"",
@@ -401,7 +401,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Banda Municipal do Funchal",
@@ -415,7 +415,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Edifício na rua das Mercês, n.º 41",
@@ -429,7 +429,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Edifício na calçada do Pico, n.º 14",
@@ -443,7 +443,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Quinta do Leme",
@@ -457,7 +457,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Universidade da Madeira",
@@ -467,11 +467,11 @@
       "home_url_as_held": null,
       "wikidata": "https://www.wikidata.org/entity/Q1434847",
       "held_in": "lets/funchal/companies.json (Wikidata, CC0)",
-      "why_it_matters": "Regional public university; likely news, research and events pages. Core candidate.",
+      "why_it_matters": "Regional public university; likely news, research and events pages. Core candidate. Home URL not held; its repository digituma.uma.pt is do not read, so only a main site, if cleared, can be a candidate.",
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Seminário Diocesano do Funchal",
@@ -485,7 +485,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Madeira Interactive Technologies Institute",
@@ -499,7 +499,7 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Madeira Tecnopolo",
@@ -513,7 +513,7 @@
       "priority": "high",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Escola Maria Eugénia de Canavial",
@@ -527,7 +527,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Colégio de Alfredo Bettencourt da Câmara",
@@ -541,7 +541,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Colégio dos Jesuítas do Funchal",
@@ -555,7 +555,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Colégio de São Luís",
@@ -569,7 +569,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Centro de Estudos de História do Atlântico",
@@ -583,7 +583,7 @@
       "priority": "medium",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     },
     {
       "name": "Convento de Santa Clara",
@@ -597,7 +597,7 @@
       "priority": "low",
       "already_read": "Wikidata record only (the organisation's own site has not been read)",
       "already_refused": false,
-      "editor_list_status": "unchecked: waiting for lets/sources-we-read.json text from the Editor"
+      "editor_list_status": "checked against Editor 95a915f: not on the read list and not on the do-not-read list"
     }
   ],
   "national_datasets_covering_madeira": [
@@ -629,5 +629,12 @@
       "Regional open data portal, if one exists",
       "Autoridade Portuária / airport and ferry operators"
     ]
-  }
+  },
+  "do_not_read_noted": [
+    "digituma.uma.pt (UMa repository, robots bars Claude)"
+  ],
+  "stories_using_area": [
+    "s08 (Funchal's research map)",
+    "s14 (an AI company on Funchal's map)"
+  ]
 }

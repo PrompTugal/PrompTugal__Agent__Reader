@@ -1,0 +1,17 @@
+User-agent: *
+
+# WP Defender - Begin
+Disallow: /f0e381d79ce2b020
+# WP Defender - End
+
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://apel.pt/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

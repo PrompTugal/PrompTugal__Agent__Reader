@@ -35,8 +35,7 @@ Read 2026-12-03T01:00:21Z: http://www.portuscalecruises.pt/robots.txt -> 503
 503 text/plain: "upstream connect error or disconnect/reset before headers". No robots.txt held; stopped.
 
 ## www.apel.pt (Associação Portuguesa de Editores e Livreiros)
-Read 2026-12-03T01:00:37Z: http://www.apel.pt/robots.txt -> 301
-http answered 301 to https://www.apel.pt/robots.txt; the https request then answered 301 to https://apel.pt/robots.txt, a different host not in our file. Stopped, not followed.
+Read 2026-12-03T01:00:37Z: http://www.apel.pt/robots.txt -> 301 to https://www.apel.pt/robots.txt (same host); 2026-12-03T01:01:17Z that answered 301, Location https://apel.pt/robots.txt (https to https, only "www." removed: same host under Security's rule of 01:01Z). Followed once at 2026-12-03T01:02:25Z: https://apel.pt/robots.txt -> 200 text/plain. Lines: "User-agent: *" / "Disallow: /f0e381d79ce2b020" (WP Defender block) / "Disallow: /wp-admin/" / "Allow: /wp-admin/admin-ajax.php"; Yoast block "User-agent: *" / "Disallow:" (empty); Sitemap https://apel.pt/sitemap_index.xml. Disallow naming us: none. Copy: apel.pt.robots.txt.
 
 ## dreamia.pt (Dreamia)
 Read 2026-12-03T01:00:38Z: http://dreamia.pt/robots.txt -> 301

@@ -580,7 +580,7 @@
    "already_read": false,
    "already_refused": false,
    "editor_list_checked": true,
-   "evidence": "Editor message 2026-12-03T01:25Z",
+   "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
    "basis": "Editor"
   },
   {
@@ -593,7 +593,7 @@
    "already_read": false,
    "already_refused": false,
    "editor_list_checked": true,
-   "evidence": "Editor message 2026-12-03T01:25Z",
+   "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
    "basis": "Editor"
   },
   {
@@ -606,7 +606,7 @@
    "already_read": false,
    "already_refused": true,
    "editor_list_checked": true,
-   "evidence": "Editor message 2026-12-03T01:25Z",
+   "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
    "basis": "Editor"
   },
   {
@@ -619,7 +619,7 @@
    "already_read": false,
    "already_refused": true,
    "editor_list_checked": true,
-   "evidence": "Editor message 2026-12-03T01:25Z",
+   "evidence": "Editor message received 2026-12-03T00:49Z (sent time mis-stated as 01:25Z by the Editor)",
    "basis": "Editor"
   }
  ],

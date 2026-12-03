@@ -1,0 +1,311 @@
+{
+ "scout": "cl-6.scout.acores@PrompTugal.dinis",
+ "area": "Região Autónoma dos Açores (Ponta Delgada and the other islands)",
+ "phase": 1,
+ "network_reads": 0,
+ "generated": "2026-12-03T00:46:18Z",
+ "basis": [
+  "lets/ponta-delgada/companies.json (Wikidata)",
+  "lets/ponta-delgada/sources.json",
+  "lets/ponta-delgada/weeks/*/items.json and datasets_before_2026.json (dados.gov.pt records, publisher fields)"
+ ],
+ "not_yet_used": [
+  "Editor lets/sources-we-read.json (PrompTugal__Agent__Editor 4bfd7c3): not in this repository and this scout has no access to that repository; requested from the Editor as text",
+  "The do-not-read list: not held here; requested from the Editor. Until it arrives, no news site, university or association is listed, and nothing here may be fetched in phase 2 before the Editor confirms it is not on that list."
+ ],
+ "gaps": [
+  "No regional newspaper, radio station, university (Universidade dos Açores), CCDR-equivalent body, business association or other council home page exists in our data, so none is listed. Names must come from the Editor's list or a later, permitted step, not from memory.",
+  "Only the Wikidata website for Clube Naval de Ponta Delgada is held as a home URL; other home URLs are null, not guessed."
+ ],
+ "candidates": [
+  {
+   "name": "Clube Naval de Ponta Delgada",
+   "kind": "sports club",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": "http://www.cnpdl.pt/",
+   "home_url_held": true,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q17318704",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Clube Kairós",
+   "kind": "sports club",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q110818704",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Jardim António Borges",
+   "kind": "research institute",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q10305456",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Estação Sísmica de Ponta Delgada",
+   "kind": "research institute",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q118523903",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Escola Secundária Antero de Quental",
+   "kind": "secondary school",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q10274414",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Academia das Artes dos Açores",
+   "kind": "arts school",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q62523026",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Sociedade Filarmónica União Musical Nossa Senhora da Saúde",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105528888",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Filarmónica Lira Nossa Senhora da Estrela",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105450376",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Filarmónica Minerva dos Ginetes",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105450735",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Associação Recreativa Filarmónica Nossa Senhora dos Remédios",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105492198",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Filarmónica Lira Nossa Senhora Oliveira",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105426904",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Banda União dos Amigos",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105433855",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Sociedade Recreativa Filarmónica Fundação Brasileira",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105541243",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Banda Harmonia Mosteirense",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105550859",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Banda Nossa Senhora da Luz",
+   "kind": "band / philharmonic society (Wikidata label: instituição de ensino)",
+   "town": "Ponta Delgada (as grouped in our data; exact town not checked)",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Local organisation named in Wikidata (CC0); a possible local-events or institutional source, not yet checked for a feed.",
+   "evidence": "https://www.wikidata.org/entity/Q105424039",
+   "status": "not read",
+   "already_read": false,
+   "already_refused": false
+  },
+  {
+   "name": "Secretaria Regional do Ambiente e Ação Climática / Governo dos Açores",
+   "kind": "regional government department",
+   "town": "Região Autónoma dos Açores",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Publisher of Azores geodata on dados.gov.pt (LiDAR, orthophotos, ports area), CC BY.",
+   "evidence": [
+    "https://dados.gov.pt/datasets/cobertura-aerea-lidar-da-ilha-de-sao-miguel-com-15pt-m2-regi",
+    "https://dados.gov.pt/datasets/area-dos-portos-regiao-autonoma-dos-acores-raa"
+   ],
+   "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
+   "already_read": false,
+   "already_refused": false,
+   "via": "dados.gov.pt (already read)"
+  },
+  {
+   "name": "Secretaria Regional da Agricultura e Alimentação / Governo dos Açores",
+   "kind": "regional government department",
+   "town": "Região Autónoma dos Açores",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Publisher of the São Miguel coastal plan (POOC) on dados.gov.pt, CC BY.",
+   "evidence": [
+    "https://dados.gov.pt/datasets/plano-de-ordenamento-da-orla-costeira-pooc-da-ilha-de-sao-mi"
+   ],
+   "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
+   "already_read": false,
+   "already_refused": false,
+   "via": "dados.gov.pt (already read)"
+  },
+  {
+   "name": "Município de Ponta Delgada",
+   "kind": "municipality (câmara municipal)",
+   "town": "Ponta Delgada",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Publisher of the Ponta Delgada road network dataset on dados.gov.pt, CC BY; the council is the natural source for local decisions and notices.",
+   "evidence": [
+    "https://dados.gov.pt/datasets/ponta-delgada-rede-viaria"
+   ],
+   "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
+   "already_read": false,
+   "already_refused": false,
+   "via": "dados.gov.pt (already read)"
+  },
+  {
+   "name": "Instituto Hidrográfico",
+   "kind": "national public body (hydrography)",
+   "town": "Região Autónoma dos Açores",
+   "home_url": null,
+   "home_url_held": false,
+   "why": "Publisher of the Ponta Delgada bathymetric model on dados.gov.pt, CC BY.",
+   "evidence": [
+    "https://dados.gov.pt/datasets/modelo-batimetrico-ponta-delgada"
+   ],
+   "status": "publisher of data already read through dados.gov.pt; own website not held in our data",
+   "already_read": false,
+   "already_refused": false,
+   "via": "dados.gov.pt (already read)"
+  },
+  {
+   "name": "dados.gov.pt",
+   "kind": "open data portal",
+   "town": "Ponta Delgada / national",
+   "home_url": "https://dados.gov.pt/",
+   "home_url_held": true,
+   "why": "Platform already in our Ponta Delgada source list.",
+   "evidence": "lets/ponta-delgada/sources.json",
+   "status": "already read: usable feed (API), 7 Açores-related datasets in 2026 plus 1 older, rights class A",
+   "already_read": true,
+   "already_refused": false
+  },
+  {
+   "name": "Wikidata",
+   "kind": "open data",
+   "town": "Ponta Delgada / national",
+   "home_url": "https://www.wikidata.org/",
+   "home_url_held": true,
+   "why": "Platform already in our Ponta Delgada source list.",
+   "evidence": "lets/ponta-delgada/sources.json",
+   "status": "already read: usable feed, 15 organisations returned, CC0",
+   "already_read": true,
+   "already_refused": false
+  },
+  {
+   "name": "Wikipedia pt and en",
+   "kind": "encyclopaedia",
+   "town": "Ponta Delgada / national",
+   "home_url": "https://pt.wikipedia.org/",
+   "home_url_held": true,
+   "why": "Platform already in our Ponta Delgada source list.",
+   "evidence": "lets/ponta-delgada/sources.json",
+   "status": "already refused to us (counted refused_us in lets/ponta-delgada/sources.json); Reader retry pending Editor release; do not list as a candidate",
+   "already_read": false,
+   "already_refused": true
+  },
+  {
+   "name": "OpenStreetMap (Overpass)",
+   "kind": "open data",
+   "town": "Ponta Delgada / national",
+   "home_url": "https://www.openstreetmap.org/",
+   "home_url_held": true,
+   "why": "Platform already in our Ponta Delgada source list.",
+   "evidence": "lets/ponta-delgada/sources.json",
+   "status": "no route in our data (no_feed); not a news source",
+   "already_read": false,
+   "already_refused": false
+  }
+ ]
+}

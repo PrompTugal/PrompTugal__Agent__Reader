@@ -1,0 +1,10 @@
+{
+  "name": "cl-6.scout.acores@PrompTugal.dinis",
+  "session": "https://claude.ai/code/session_016CrbJJ7q9o28juHBzo4T3Q",
+  "role": "region scout for Açores: find candidate sources we could read legally; phase 1 from data in this repository, phase 2 robots and terms only once cl-6.abp confirms the scout grant",
+  "signing_fingerprint": "d8bbce5df487ef1f",
+  "encryption_fingerprint": "ffbce0641ae68047",
+  "state": "phase 1 candidates filed; no network reads",
+  "waiting_on": "Editor: sources-we-read.json and the do-not-read list as text; cl-6.abp: scout grant before phase 2",
+  "updated": "2026-12-03T00:46:18Z"
+}

@@ -45,7 +45,10 @@
      "url": "https://dados.gov.pt/s/resources/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo-pt/20260805-123031-44072672/universidades-e-de-institutos-politecnicos-websites-e-historico-no-arquivo.pt-universidades-e-de-institutos-politecnicos-2020.csv"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "65395279e9beadc6985cc137",
@@ -78,7 +81,10 @@
      "url": "https://dados.cm-lisboa.pt/dataset/c9699bc1-bbd5-49c7-a234-3fdeeff0b738/resource/b576c939-11bf-4c4b-8a3a-435e942081f9/download/2-relatoriociclisboa.pdf"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6b008f53fa48b346337ae695",
@@ -117,7 +123,10 @@
      "url": "https://sonar.ancora.pt/necessidade/dados.csv"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6964dc9a8573d692792bfe65",
@@ -162,7 +171,10 @@
      "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_arte_rede_ciclavel/items?f=csv"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6964dc9a8573d692792bfe67",
@@ -207,7 +219,10 @@
      "url": "https://geoportal.tmlmobilidade.pt/ogc-api/collections/dados_harmonizados_paragens_cm/items?f=csv"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6a698fe3b345214dd62fcd6c",
@@ -228,7 +243,10 @@
      "url": "https://cdd.dgterritorio.gov.pt/dgt-fe/mapa?collection=LAZ"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6a698fe4b345214dd62fcd70",
@@ -242,7 +260,10 @@
    "sha256": "09e2f5029a9424e8e2f2c3321798efb407073af70b0c01bd242d664cefbb8821",
    "size_bytes": 4491,
    "resources": [],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "67807499a5481dc604590065",
@@ -269,7 +290,10 @@
      "url": "https://webgeo1.hidrografico.pt/geoserver/mbat25m/wcs?service=WCS&version=2.0.0&request=GetCapabilities"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6af7459426256a8f1531a673",
@@ -296,7 +320,10 @@
      "url": "https://visualizador-idea.ambiente.azores.gov.pt/postgresql/idea/public/pooc_smg/cgi-bin/qgis_mapserv.fcgi?request=GetCapabilities&service=WFS&version=1.0.0"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "653b211fb8a40d00b41529cf",
@@ -317,7 +344,10 @@
      "url": "https://multimedia-idea.ambiente.azores.gov.pt/DadosAbertos/AreaPortos.zip"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6adb4a8177dde1e9054a95ed",
@@ -356,7 +386,10 @@
      "url": "https://dados.gov.pt/s/resources/smtuc-siri/20261102-174041-c233f05f/smtuc-siri-et.zip"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6a67a2653337769f9952d561",
@@ -401,7 +434,10 @@
      "url": "https://api.planner.agit.pt/v1/datasets/metro-mondego"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6a67a7c5ed8808d9838f6d7e",
@@ -446,7 +482,10 @@
      "url": "https://api.planner.agit.pt/v1/datasets/sit"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6abe87adf25c54149efb608e",
@@ -479,7 +518,10 @@
      "url": "https://gesamb.360waste.pt/manager/externalws/ama/Containerfillinglevels [query removed]"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "68f8b4fb3931d355f20592f3",
@@ -512,7 +554,10 @@
      "url": "https://gesamb.360waste.pt/manager/externalws/ama/Collectwaste [query removed]"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "6abe5aa35f7a9a80ba51598f",
@@ -557,7 +602,10 @@
      "url": "https://flatin.pt/api/v1/barometer/series.csv"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-by",
+   "licence_title": "Creative Commons Attribution 4.0 - CC BY 4.0",
+   "licence_url": null
   },
   {
    "id": "67a5e99aa29548c4521cd61a",
@@ -590,7 +638,11 @@
      "url": "https://opendata.porto.digital/dataset/2a267aaf-ec1e-47b7-a175-08e26609b8d9/resource/22ea451a-a50e-4424-a654-fff4e1b6688f/download/urban-platform-weather-observed-2024.xlsx"
     }
    ],
-   "changed_since_2026-12-02": null
+   "changed_since_2026-12-02": null,
+   "licence_id": "cc-zero",
+   "licence_title": "Creative Commons CCZero",
+   "licence_url": null
   }
- ]
+ ],
+ "licence_note": "licence_id and licence_title are as the dataset record gives them (dados.gov.pt /api/1/datasets/<slug>/, read 2026-12-03). The record carries no licence URL field; licence_url is null. The deed URL comes from /api/1/datasets/licenses/, which is not in my grant (P49 names /api/1/datasets/ searches and records only); it needs a grant line from cl-6.abp, or the Editor takes it from that list another way. Nothing here is guessed."
 }

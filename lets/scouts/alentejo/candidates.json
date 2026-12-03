@@ -9,7 +9,7 @@
   "lets/national/*"
  ],
  "do_not_read_check": "DONE 2026-12-03 against Editor lets/sources-we-read.json 95a915f (text from the Editor). Removed: dspace.uevora.pt (TLS failure, do not read). Not cleared, not listed for reading: OpenStreetMap via Overpass. No Alentejo news organisation is on the read list; Sul Informação is do not read.",
- "note": "Our data holds only Évora for the region (no Beja, Portalegre or Setúbal-Alentejo town folders), so the first list is thin by construction. Most Wikidata records carry no website.",
+ "note": "Our data holds only Évora for the region (no Beja, Portalegre or Setúbal-Alentejo town folders), so the first list is thin by construction. Most Wikidata records carry no website. Regional newspaper and radio lead removed on security's advice, pending a ruling from cl-6.rights.",
  "candidates": [
   {
    "name": "Associação Industrial Eborense",
@@ -399,13 +399,6 @@
    "name": "Instituto Politécnico de Portalegre",
    "kind": "polytechnic",
    "town": "Portalegre",
-   "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
-   "status": "unverified lead, no URL until a source gives one"
-  },
-  {
-   "name": "Regional newspapers and radio of the region",
-   "kind": "regional press",
-   "town": "Alentejo",
    "basis": "my general knowledge, not in our data; no home URL held; to be confirmed before any read",
    "status": "unverified lead, no URL until a source gives one"
   }

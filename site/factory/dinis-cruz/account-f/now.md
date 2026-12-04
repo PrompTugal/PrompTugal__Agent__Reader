@@ -7,3 +7,7 @@
 ## 2026-12-03T11:00Z successor session
 - New reader session (session_016CrbJLNsbWUJ33ENLCCZcq) took over at the maestro's reset call. New key published alone in b417974 (signing 82da260605661bc8, encryption b4752679a2719527); old key 8911b06983484c44 / e4c5e9b4447d329d superseded. Handover (740e9bb) read.
 - No source requests made by this session. P62 Wikidata waits for 2026-12-04T00:00Z (one attempt at list 4).
+
+## 2026-12-04T07:20Z
+- Maestro relayed (cl-6.data report): dados.gov.pt robots.txt now disallows /api/ and /s/ for every agent. All P49 reads on those paths paused until cl-6.rights rules. Nothing further read there; held records kept.
+- P62 Wikidata: window open since 2026-12-04T00:00Z, but I do not hold the seven code lists (cl-6.collection message of 03:34Z, 3 Dec). Asked the maestro for them. No Wikidata request made yet.

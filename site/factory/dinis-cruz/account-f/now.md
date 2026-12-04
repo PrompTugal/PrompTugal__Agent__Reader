@@ -11,3 +11,7 @@
 ## 2026-12-04T07:20Z
 - Maestro relayed (cl-6.data report): dados.gov.pt robots.txt now disallows /api/ and /s/ for every agent. All P49 reads on those paths paused until cl-6.rights rules. Nothing further read there; held records kept.
 - P62 Wikidata: window open since 2026-12-04T00:00Z, but I do not hold the seven code lists (cl-6.collection message of 03:34Z, 3 Dec). Asked the maestro for them. No Wikidata request made yet.
+
+## 2026-12-04T07:20Z robots check
+- Own read of https://dados.gov.pt/robots.txt at 07:18:41Z: 200, 526 bytes, sha256 prefix 9e4680b71d436288, group * only, Disallow /api/ and /s/. Confirms cl-6.data. dados.gov.pt is ended for the reader until cl-6.rights rules (records/2026-12-04__dados-robots-check.json). No copy kept.
+- cl-6.collection sent the seven P62 code lists (rebuilt: 308 codes sorted, cut into 50s; list 4 = 1104..1404). Wikidata not yet started: waiting for the cleared helper text (d729037, cl-6.security's to give) and cl-6.abp's go.

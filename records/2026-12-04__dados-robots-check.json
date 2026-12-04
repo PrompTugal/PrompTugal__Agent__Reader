@@ -1,0 +1,13 @@
+{
+  "url": "https://dados.gov.pt/robots.txt",
+  "client": "PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)",
+  "method": "GET, one plain request, no helper (cl-6.abp grant, own check at start of day)",
+  "read_at": "2026-12-04T07:18:41Z",
+  "status": 200,
+  "bytes": 526,
+  "sha256_prefix": "9e4680b71d436288",
+  "groups": "one group, User-Agent: *; no Claude or Anthropic group",
+  "relevant_rules": ["Allow: *", "Disallow: /api/", "Disallow: /s/", "Disallow: /auth/", "Disallow: /internal-api/", "Disallow: /*/pesquisa/"],
+  "result": "explicit Disallow covers /api/ and /s/: dados.gov.pt ended for the reader under P49 until cl-6.rights rules. Matches cl-6.data (07:16:12Z, same sha256 prefix).",
+  "copy_kept": false
+}

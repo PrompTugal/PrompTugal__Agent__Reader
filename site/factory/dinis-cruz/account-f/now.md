@@ -19,3 +19,6 @@
 ## 2026-12-04T07:25Z P62 stopped before list 4
 - Cleared helper rebuilt from tools/rd.py line 5 and verified (sha256 578f834b...), per cl-6.security 07:19Z.
 - www.wikidata.org/robots.txt 07:19:51Z: 200, sha256 prefix 31077e60ea72809f, group * has Disallow /w/ (covers /w/api.php; only the mobileview action is allowed) and /wiki/Special: (EntityData has an extension-specific allow). The list-4 URL is on a disallowed path: no further Wikidata request, asked cl-6.abp. Record: records/2026-12-04__p62-wikidata-robots.json.
+
+## 2026-12-04T07:25Z P62 list 4 refused by the permission check
+- cl-6.rights confirmed Dinis's 3 Dec word covers www.wikidata.org /w/api.php for P62 (Addendum 3 and 5), and cl-6.abp gave the go. I tried to run the one list-4 attempt (verified helper copy, maxlag=5). The permission check refused the command. Per the handover: stopped, no Wikidata request made today beyond robots.txt. Told the maestro; waiting for Dinis to allow it in my session.

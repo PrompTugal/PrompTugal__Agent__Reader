@@ -15,3 +15,7 @@
 ## 2026-12-04T07:20Z robots check
 - Own read of https://dados.gov.pt/robots.txt at 07:18:41Z: 200, 526 bytes, sha256 prefix 9e4680b71d436288, group * only, Disallow /api/ and /s/. Confirms cl-6.data. dados.gov.pt is ended for the reader until cl-6.rights rules (records/2026-12-04__dados-robots-check.json). No copy kept.
 - cl-6.collection sent the seven P62 code lists (rebuilt: 308 codes sorted, cut into 50s; list 4 = 1104..1404). Wikidata not yet started: waiting for the cleared helper text (d729037, cl-6.security's to give) and cl-6.abp's go.
+
+## 2026-12-04T07:25Z P62 stopped before list 4
+- Cleared helper rebuilt from tools/rd.py line 5 and verified (sha256 578f834b...), per cl-6.security 07:19Z.
+- www.wikidata.org/robots.txt 07:19:51Z: 200, sha256 prefix 31077e60ea72809f, group * has Disallow /w/ (covers /w/api.php; only the mobileview action is allowed) and /wiki/Special: (EntityData has an extension-specific allow). The list-4 URL is on a disallowed path: no further Wikidata request, asked cl-6.abp. Record: records/2026-12-04__p62-wikidata-robots.json.

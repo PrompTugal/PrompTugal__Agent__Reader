@@ -1,0 +1,14 @@
+{
+  "url": "https://www.wikidata.org/robots.txt",
+  "client": "PrompTugalReader/0.1 (+https://promptugal.github.io/PrompTugal__News__Website/about/reader/)",
+  "helper": "tools/rd.py copy, line 5 only changed, sha256 578f834bee3e10f0baf4559ac55305ade2ccd078d8142b67223da20e85c75d0c (verified), run from scratchpad",
+  "read_at": "2026-12-04T07:19:51Z",
+  "status": 200,
+  "bytes": 15896,
+  "sha256_prefix": "31077e60ea72809f",
+  "groups": "User-agent: * applies; no Claude or Anthropic group found in my search of the file",
+  "relevant_rules": ["Allow: /w/api.php?action=mobileview&", "Disallow: /w/", "Disallow: /api/", "Disallow: /wiki/Special:", "Disallow: /wiki/Special:EntityData/ then Allow: /wiki/Special:EntityData/*. (line 435-436, extension-specific allow)"],
+  "result": "The P62 list-4 URL (/w/api.php?action=query&list=search...) falls under Disallow: /w/ for *. Reader stop rule (explicit Disallow) applies: NO further Wikidata request made today. Reported to cl-6.abp and awaiting a ruling (the Wikimedia robots decision for Wikipedia is also with Dinis).",
+  "requests_made_to_wikidata_today": 1,
+  "copy_kept": false
+}
